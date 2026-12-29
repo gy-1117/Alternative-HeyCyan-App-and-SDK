@@ -115,6 +115,20 @@ internal class QuestionMicrophone(
     override suspend fun recordQuestion(onsetTimeoutMs: Long, followUp: Boolean, earlyStart: EarlyStartListener?): CapturedQuestion =
         capture(onsetTimeoutMs, voiceOnly = true, transcribe = false, cue = if (followUp) followUpCue() else null, earlyStart = earlyStart, followUp = followUp)
 
+    /** AI Hub uses on-device STT, but keeps the audio file alive as the flow's recording key. */
+    override suspend fun recordQuestionForTranscript(
+        onsetTimeoutMs: Long,
+        followUp: Boolean,
+        earlyStart: EarlyStartListener?,
+    ): CapturedQuestion = capture(
+        onsetTimeoutMs,
+        voiceOnly = true,
+        transcribe = true,
+        cue = if (followUp) followUpCue() else null,
+        earlyStart = earlyStart,
+        followUp = followUp,
+    )
+
     /** The closing beep has played and the recording's session (with the headset/SCO route) is closed. */
     override suspend fun awaitRouteReleased() {
         closingBeep?.join()
@@ -470,9 +484,10 @@ internal class QuestionMicrophone(
         return try {
             val text = OfflineQuestionTranscriber(appContext).transcribe(recorded, languageTag())
             if (text != null) {
-                recorded.delete()
+                // Transcript-aware brains need the recording path as a stable turn key until the flow deletes it.
+                if (transcribe != true) recorded.delete()
                 Log.i("ImageQuestionAudio", "On-device transcript ready chars=${text.length}")
-                CapturedQuestion(text, true)
+                CapturedQuestion(text, true, recorded.absolutePath.takeIf { transcribe == true })
             } else {
                 Log.i("ImageQuestionAudio", "On-device STT failed/unavailable; handing original audio to model")
                 CapturedQuestion(null, true, recorded.absolutePath)
