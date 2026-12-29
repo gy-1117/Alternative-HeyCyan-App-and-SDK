@@ -6,6 +6,7 @@ import android.view.WindowManager
 import com.fersaiyan.cyanbridge.MainActivity
 import com.fersaiyan.cyanbridge.R
 import com.fersaiyan.cyanbridge.agent.LocalModelTestDestination
+import com.fersaiyan.cyanbridge.ai.hub.AiHubDestination
 import com.fersaiyan.cyanbridge.integrations.knowledge.KnowledgeIntegrationsDestination
 import com.fersaiyan.cyanbridge.plugins.mentra.MentraMiniappsDestination
 import com.fersaiyan.cyanbridge.plugins.orallesion.OralLesionBenchDestination
