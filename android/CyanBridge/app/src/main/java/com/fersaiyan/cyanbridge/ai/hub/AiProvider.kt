@@ -29,3 +29,29 @@ interface AiProvider {
 
     suspend fun ask(request: AiRequest): AiResponse
 }
+
+
+/** Preferences shared by the AI Hub screen and the glasses question pipeline. */
+object AiHubPreferences {
+    private const val PREFERENCES = "m02s_ai_hub"
+    private const val KEY_PROVIDER = "selected_provider"
+    private const val KEY_PROMPT = "system_prompt"
+    private const val KEY_USE_FOR_GLASSES = "use_for_glasses_questions"
+    private const val DEFAULT_PROMPT =
+        "답변은 한국어로 간결하고 정확하게 해주세요. 보이는 사물이나 상황을 설명할 때 불확실한 내용은 추측이라고 밝혀주세요."
+
+    fun useForGlassesQuestions(context: android.content.Context): Boolean =
+        context.getSharedPreferences(PREFERENCES, android.content.Context.MODE_PRIVATE)
+            .getBoolean(KEY_USE_FOR_GLASSES, false)
+
+    fun selectedProvider(context: android.content.Context): AiProviderId {
+        val value = context.getSharedPreferences(PREFERENCES, android.content.Context.MODE_PRIVATE)
+            .getString(KEY_PROVIDER, AiProviderId.GEMINI.name)
+        return runCatching { AiProviderId.valueOf(value ?: AiProviderId.GEMINI.name) }
+            .getOrDefault(AiProviderId.GEMINI)
+    }
+
+    fun systemPrompt(context: android.content.Context): String =
+        context.getSharedPreferences(PREFERENCES, android.content.Context.MODE_PRIVATE)
+            .getString(KEY_PROMPT, DEFAULT_PROMPT) ?: DEFAULT_PROMPT
+}
