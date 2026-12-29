@@ -1,0 +1,72 @@
+name: M02S AI Hub APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - m02s-ai-hub
+    paths:
+      - .github/workflows/m02s-ai-hub-apk.yml
+      - android/CyanBridge/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: m02s-ai-hub-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-debug-apk:
+    name: Build installable Galaxy APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out source and required submodule
+        uses: actions/checkout@v4
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        with:
+          submodules: recursive
+          lfs: false
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build components
+        run: |
+          sdkmanager --install \
+            "platforms;android-37-ext1" \
+            "platforms;android-36" \
+            "build-tools;36.0.0" \
+            "ndk;27.2.12479018" \
+            "cmake;3.22.1"
+
+      - name: Configure Gradle caching
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build ARM64 debug APK
+        working-directory: android/CyanBridge
+        env:
+          # Keep the hosted runner within its memory budget; the Galaxy target is ARM64.
+          JAVA_TOOL_OPTIONS: -Xmx4g
+        run: |
+          ./gradlew --no-daemon --stacktrace --max-workers=2 \
+            -Porg.gradle.jvmargs="-Xmx4g -XX:+UseParallelGC -Dfile.encoding=UTF-8" \
+            -Pkotlin.daemon.jvmargs="-Xmx2g -XX:+UseParallelGC" \
+            -PtestAbi=arm64-v8a \
+            :app:assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: m02s-ai-hub-debug-arm64
+          path: android/CyanBridge/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
