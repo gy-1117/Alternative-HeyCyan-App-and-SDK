@@ -75,6 +75,22 @@ bash tools/hil/build_debug_fast.sh :app:assembleDebug :app:testDebugUnitTest \
 Regular `./gradlew` builds keep their usual output locations. `-PtestAbi` also
 limits the native llama runtime to the selected ABI.
 
+### Build a phone-installable AI Hub APK with GitHub Actions
+
+The `m02s-ai-hub` branch includes a GitHub Actions workflow named **M02S AI Hub APK**.
+It builds an ARM64 debug APK for modern Galaxy phones whenever Android sources change,
+and can also be started manually from the repository's Actions tab.
+
+1. Open the repository's **Actions** tab.
+2. Select **M02S AI Hub APK** and choose **Run workflow** when starting it manually.
+3. Open the completed run and download the `m02s-ai-hub-debug-arm64` artifact.
+4. Extract the ZIP and install the APK on the phone. Android may ask to allow installation
+   from the browser or file manager used to open it.
+
+This is a debug build for personal testing, not a signed public release. The workflow targets
+ARM64 only (the architecture used by current Galaxy phones) to keep the native build smaller.
+A release APK and a persistent signing key are a separate finalization step.
+
 ### Livestream integration
 
 EyeVue and HeyCyan expose a shared local RTSP feed at
