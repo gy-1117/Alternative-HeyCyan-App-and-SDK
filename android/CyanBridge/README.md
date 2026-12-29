@@ -89,6 +89,7 @@ and can also be started manually from the repository's Actions tab.
 
 This is a debug build for personal testing, not a signed public release. The workflow targets
 ARM64 only (the architecture used by current Galaxy phones) to keep the native build smaller.
+It installs the Android 37.1 SDK platform required by this project's compile SDK configuration.
 A release APK and a persistent signing key are a separate finalization step.
 
 ### Livestream integration
