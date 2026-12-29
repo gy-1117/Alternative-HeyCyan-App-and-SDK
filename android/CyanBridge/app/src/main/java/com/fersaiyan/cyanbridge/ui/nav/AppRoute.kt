@@ -61,6 +61,7 @@ enum class AppRoute(
     val singleTask: Boolean = false,
     val softInputMode: Int = WindowManager.LayoutParams.SOFT_INPUT_ADJUST_UNSPECIFIED,
 ) {
+    AI_HUB(labelText = "M02S AI Hub"),
     APPEARANCE(labelText = "Appearance"),
     KNOWLEDGE_INTEGRATIONS(labelText = "Obsidian sync"),
     PENDING_ACTIONS(labelText = "Pending actions"),
