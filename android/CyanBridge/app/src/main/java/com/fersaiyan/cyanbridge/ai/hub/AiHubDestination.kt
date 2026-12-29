@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -40,6 +41,7 @@ class AiHubDestination : NavScreen() {
     private var openAiKey by mutableStateOf("")
     private var anthropicKey by mutableStateOf("")
     private var systemPrompt by mutableStateOf(DEFAULT_PROMPT)
+    private var useForGlassesQuestions by mutableStateOf(false)
     private var testPrompt by mutableStateOf("안녕하세요. 간단히 자기소개해 주세요.")
     private var responseText by mutableStateOf("")
     private var status by mutableStateOf("API 키와 기본 프롬프트를 설정할 수 있습니다.")
@@ -53,6 +55,7 @@ class AiHubDestination : NavScreen() {
         openAiKey = secrets.get(AiProviderId.OPENAI).orEmpty()
         anthropicKey = secrets.get(AiProviderId.ANTHROPIC).orEmpty()
         systemPrompt = preferences.getString(KEY_PROMPT, DEFAULT_PROMPT) ?: DEFAULT_PROMPT
+        useForGlassesQuestions = preferences.getBoolean(KEY_USE_FOR_GLASSES, false)
 
         setContent {
             Column(
@@ -81,6 +84,21 @@ class AiHubDestination : NavScreen() {
                         Text(provider.displayName)
                     }
                 }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Checkbox(
+                        checked = useForGlassesQuestions,
+                        onCheckedChange = { useForGlassesQuestions = it },
+                    )
+                    Text("안경 버튼 질문에 선택한 AI 사용")
+                }
+                Text(
+                    "켜면 안경에서 사진 질문을 할 때 위에서 선택한 AI가 답변합니다. 음성 질문이 텍스트로 인식되지 않은 경우에는 기존 질문 경로를 유지합니다.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
 
                 Text("API 키", style = MaterialTheme.typography.titleMedium)
                 OutlinedTextField(
@@ -188,6 +206,7 @@ class AiHubDestination : NavScreen() {
             preferences.edit()
                 .putString(KEY_PROVIDER, selectedProvider.name)
                 .putString(KEY_PROMPT, systemPrompt)
+                .putBoolean(KEY_USE_FOR_GLASSES, useForGlassesQuestions)
                 .apply()
             status = "설정을 저장했습니다. API 키는 Android Keystore 기반으로 암호화해 보관합니다."
         }.onFailure {
@@ -199,6 +218,7 @@ class AiHubDestination : NavScreen() {
         const val PREFERENCES = "m02s_ai_hub"
         const val KEY_PROVIDER = "selected_provider"
         const val KEY_PROMPT = "system_prompt"
+        const val KEY_USE_FOR_GLASSES = "use_for_glasses_questions"
         const val DEFAULT_PROMPT = "답변은 한국어로 간결하고 정확하게 해주세요. 보이는 사물이나 상황을 설명할 때 불확실한 내용은 추측이라고 밝혀주세요."
     }
 }
