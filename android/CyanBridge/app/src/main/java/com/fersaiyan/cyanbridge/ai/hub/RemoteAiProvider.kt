@@ -28,6 +28,11 @@ internal class RemoteAiProvider(
     }
 
     private fun askGemini(request: AiRequest): AiResponse {
+        val contents = JSONArray()
+        request.history.forEach { turn ->
+            val role = if (turn.role == "assistant") "model" else "user"
+            contents.put(JSONObject().put("role", role).put("parts", JSONArray().put(JSONObject().put("text", turn.text))))
+        }
         val parts = JSONArray().put(JSONObject().put("text", request.prompt))
         request.imageBytes?.let { bytes ->
             parts.put(
@@ -39,8 +44,8 @@ internal class RemoteAiProvider(
                 ),
             )
         }
-        val body = JSONObject()
-            .put("contents", JSONArray().put(JSONObject().put("role", "user").put("parts", parts)))
+        contents.put(JSONObject().put("role", "user").put("parts", parts))
+        val body = JSONObject().put("contents", contents)
         if (request.systemPrompt.isNotBlank()) {
             body.put(
                 "system_instruction",
@@ -75,6 +80,9 @@ internal class RemoteAiProvider(
         if (request.systemPrompt.isNotBlank()) {
             messages.put(JSONObject().put("role", "system").put("content", request.systemPrompt))
         }
+        request.history.forEach { turn ->
+            messages.put(JSONObject().put("role", turn.role).put("content", turn.text))
+        }
         messages.put(JSONObject().put("role", "user").put("content", content))
         val response = post(
             "https://api.openai.com/v1/chat/completions",
@@ -99,13 +107,18 @@ internal class RemoteAiProvider(
                 ),
             )
         }
+        val messages = JSONArray()
+        request.history.forEach { turn ->
+            messages.put(JSONObject().put("role", turn.role).put("content", turn.text))
+        }
+        messages.put(JSONObject().put("role", "user").put("content", content))
         val response = post(
             "https://api.anthropic.com/v1/messages",
             JSONObject()
                 .put("model", "claude-haiku-4-5-20251001")
                 .put("max_tokens", 1024)
                 .put("system", request.systemPrompt)
-                .put("messages", JSONArray().put(JSONObject().put("role", "user").put("content", content))),
+                .put("messages", messages),
             mapOf("x-api-key" to apiKey, "anthropic-version" to "2023-06-01"),
         )
         val blocks = response.getJSONArray("content")
