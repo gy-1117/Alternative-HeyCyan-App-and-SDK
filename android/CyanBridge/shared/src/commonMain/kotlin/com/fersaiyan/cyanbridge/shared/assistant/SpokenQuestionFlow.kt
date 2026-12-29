@@ -37,6 +37,13 @@ interface SpokenQuestionMicrophone {
     suspend fun recordQuestion(onsetTimeoutMs: Long, followUp: Boolean = false, earlyStart: EarlyStartListener?): CapturedQuestion =
         recordQuestion(onsetTimeoutMs, followUp)
 
+    /** Records and returns an on-device transcript while retaining the recording until the flow consumes it. */
+    suspend fun recordQuestionForTranscript(
+        onsetTimeoutMs: Long,
+        followUp: Boolean = false,
+        earlyStart: EarlyStartListener? = null,
+    ): CapturedQuestion = recordQuestion(onsetTimeoutMs, followUp, earlyStart)
+
     fun deleteRecording(audioPath: String)
 
     /**
@@ -72,6 +79,12 @@ interface SpokenQuestionBrain {
 
     /** True when the model keeps the conversation open between turns (Android: local LiteRT sessions). */
     val keepsConversation: Boolean
+
+    /** True when this brain consumes on-device speech transcripts instead of raw microphone recordings. */
+    val requiresTranscript: Boolean get() = false
+
+    /** Associates a captured transcript with the recording key passed to the brain methods. */
+    fun onTranscriptCaptured(audioPath: String, transcript: String) = Unit
 
     /**
      * The decision turn: the recording with the route-tag instructions; [onToken] gets the streamed reply. [images] is
@@ -307,7 +320,9 @@ class SpokenQuestionFlow(
         var audioPath: String? = null
         val early = if (settings.earlyStart && brain.prefillBeforeVerdict) EarlyStart() else null
         try {
-            val captured = if (early != null) {
+            val captured = if (brain.requiresTranscript) {
+                microphone.recordQuestionForTranscript(settings.questionOnsetMs, earlyStart = early)
+            } else if (early != null) {
                 microphone.recordQuestion(settings.questionOnsetMs, earlyStart = early)
             } else {
                 microphone.recordQuestion(settings.questionOnsetMs)
@@ -322,12 +337,13 @@ class SpokenQuestionFlow(
                     speech.say(captured.error)
                     return
                 }
-                !captured.heardSpeech || audioPath == null -> {
+                !captured.heardSpeech || audioPath == null || (brain.requiresTranscript && captured.text.isNullOrBlank()) -> {
                     early?.discard("not_heard")
                     speech.sayNotHeard()
                     return
                 }
             }
+            if (brain.requiresTranscript) brain.onTranscriptCaptured(audioPath!!, captured.text!!)
             val sessions = brain.keepsConversation
             val continueSession = sessions && SpokenConversation.canContinue(clock())
             if (!continueSession) SpokenConversation.reset()
@@ -504,10 +520,15 @@ class SpokenQuestionFlow(
                 events.emit("follow-up", "stopped after ${SpokenFollowUps.MAX_IN_A_ROW} in a row")
                 break
             }
-            val followUp = microphone.recordQuestion(settings.followUpWindowMs, followUp = true)
+            val followUp = if (brain.requiresTranscript) {
+                microphone.recordQuestionForTranscript(settings.followUpWindowMs, followUp = true)
+            } else {
+                microphone.recordQuestion(settings.followUpWindowMs, followUp = true)
+            }
             recording(followUp.audioPath)
             audio = followUp.audioPath ?: break
-            if (followUp.error != null || !followUp.heardSpeech) break
+            if (followUp.error != null || !followUp.heardSpeech || (brain.requiresTranscript && followUp.text.isNullOrBlank())) break
+            if (brain.requiresTranscript) brain.onTranscriptCaptured(audio, followUp.text!!)
             continued = true
             turn++
         }
