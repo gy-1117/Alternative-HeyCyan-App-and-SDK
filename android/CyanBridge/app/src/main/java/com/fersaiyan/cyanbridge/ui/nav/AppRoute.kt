@@ -115,6 +115,7 @@ enum class AppRoute(
         .putExtra(EXTRA_ROUTE, name)
 
     internal fun createScreen(): NavScreen = when (this) {
+        AI_HUB -> AiHubDestination()
         APPEARANCE -> AppearanceDestination()
         KNOWLEDGE_INTEGRATIONS -> KnowledgeIntegrationsDestination()
         PENDING_ACTIONS -> PendingActionsDestination()
