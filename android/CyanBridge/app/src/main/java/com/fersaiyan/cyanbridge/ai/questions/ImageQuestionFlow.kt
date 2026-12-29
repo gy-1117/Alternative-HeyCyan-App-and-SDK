@@ -540,7 +540,7 @@ internal class ImageQuestionFlow(
         // (or photo-only questions). Raw microphone recordings continue through the existing audio-capable
         // provider path until each remote provider supports the app's audio contract.
         if (
-            !externalAutomation &&
+            !external.usesExternalAssistantUi() &&
             AiHubPreferences.useForGlassesQuestions(context) &&
             (audioPath == null || !userQuestion.isNullOrBlank())
         ) {
