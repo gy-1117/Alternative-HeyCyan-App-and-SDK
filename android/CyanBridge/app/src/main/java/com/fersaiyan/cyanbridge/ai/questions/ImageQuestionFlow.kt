@@ -8,6 +8,10 @@ import android.widget.Toast
 import com.fersaiyan.cyanbridge.shared.ai.RelayStreamException
 import androidx.core.content.ContextCompat
 import com.fersaiyan.cyanbridge.agent.ProSubscriptionAiPrefs
+import com.fersaiyan.cyanbridge.ai.hub.AiHubPreferences
+import com.fersaiyan.cyanbridge.ai.hub.AiHubSecrets
+import com.fersaiyan.cyanbridge.ai.hub.AiRequest
+import com.fersaiyan.cyanbridge.ai.hub.RemoteAiProvider
 import com.fersaiyan.cyanbridge.ai.image.GlassesQuestionTestHooks
 import com.fersaiyan.cyanbridge.ai.image.ImageQuestionSource
 import com.fersaiyan.cyanbridge.ai.image.ImageQuestionSourcePolicy
@@ -532,6 +536,23 @@ internal class ImageQuestionFlow(
             return
         }
 
+        // The optional AI Hub route is deliberately limited to photo questions with a transcript
+        // (or photo-only questions). Raw microphone recordings continue through the existing audio-capable
+        // provider path until each remote provider supports the app's audio contract.
+        if (
+            !externalAutomation &&
+            AiHubPreferences.useForGlassesQuestions(context) &&
+            (audioPath == null || !userQuestion.isNullOrBlank())
+        ) {
+            triggerAiHubImageQuery(
+                imagePath = imagePath,
+                audioPath = audioPath,
+                resolvedPrompt = resolvedPrompt,
+                onReplySpoken = onReplySpoken,
+            )
+            return
+        }
+
         val internalProvider = AssistantQuestionRouting.imageQuestionProvider(
             route = route(),
             recordedQuestion = audioPath != null,
@@ -563,6 +584,52 @@ internal class ImageQuestionFlow(
         } finally {
             imageQueryInProgress.set(false)
             foreground.finish()
+        }
+    }
+
+    /** Sends a captured photo to the provider selected in AI Hub, then speaks its answer. */
+    private fun triggerAiHubImageQuery(
+        imagePath: String,
+        audioPath: String?,
+        resolvedPrompt: ResolvedImageQuestionPrompt,
+        onReplySpoken: (() -> Unit)?,
+    ) {
+        val providerId = AiHubPreferences.selectedProvider(env.context)
+        val apiKey = AiHubSecrets(env.context).get(providerId).orEmpty()
+        val onSpeechCompleted: () -> Unit = {
+            foreground.finish()
+            onReplySpoken?.invoke()
+        }
+        CoroutineScope(Dispatchers.IO).launch {
+            try {
+                require(apiKey.isNotBlank()) {
+                    "${providerId.displayName} API 키를 AI Hub에서 먼저 저장해 주세요."
+                }
+                val photo = File(imagePath)
+                require(photo.isFile && photo.length() in 1..10_000_000) {
+                    "사진 파일을 읽을 수 없거나 크기가 너무 큽니다."
+                }
+                val response = RemoteAiProvider(providerId, apiKey).ask(
+                    AiRequest(
+                        prompt = resolvedPrompt.text,
+                        systemPrompt = AiHubPreferences.systemPrompt(env.context),
+                        imageBytes = photo.readBytes(),
+                        mimeType = "image/jpeg",
+                    ),
+                )
+                val answer = response.text.ifBlank { "AI가 답변을 반환하지 않았습니다." }
+                env.runOnUiThread { speaker.speakVision(answer, onDone = onSpeechCompleted) }
+            } catch (error: Exception) {
+                val message = error.localizedMessage?.take(180)
+                    ?.takeIf { it.isNotBlank() } ?: "알 수 없는 오류"
+                Log.e("AIHijack", "AI Hub image request failed: $message", error)
+                env.runOnUiThread {
+                    speaker.speakVision("AI 요청에 실패했습니다. $message", onDone = onSpeechCompleted)
+                }
+            } finally {
+                audioPath?.let { File(it).delete() }
+                imageQueryInProgress.set(false)
+            }
         }
     }
 
