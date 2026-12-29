@@ -102,7 +102,7 @@ internal class RemoteAiProvider(
         val response = post(
             "https://api.anthropic.com/v1/messages",
             JSONObject()
-                .put("model", "claude-3-5-haiku-latest")
+                .put("model", "claude-haiku-4-5-20251001")
                 .put("max_tokens", 1024)
                 .put("system", request.systemPrompt)
                 .put("messages", JSONArray().put(JSONObject().put("role", "user").put("content", content))),
@@ -112,7 +112,7 @@ internal class RemoteAiProvider(
         val text = (0 until blocks.length()).mapNotNull { blocks.optJSONObject(it) }
             .filter { it.optString("type") == "text" }
             .joinToString("\n") { it.optString("text") }
-        return AiResponse(text = text, model = "claude-3-5-haiku-latest")
+        return AiResponse(text = text, model = "claude-haiku-4-5-20251001")
     }
 
     private fun post(
