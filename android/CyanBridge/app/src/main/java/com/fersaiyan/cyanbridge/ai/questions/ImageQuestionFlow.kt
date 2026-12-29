@@ -606,7 +606,7 @@ internal class ImageQuestionFlow(
                     "${providerId.displayName} API 키를 AI Hub에서 먼저 저장해 주세요."
                 }
                 val photo = File(imagePath)
-                require(photo.isFile && photo.length() in 1..10_000_000) {
+                require(photo.isFile && photo.length() in 1L..10_000_000L) {
                     "사진 파일을 읽을 수 없거나 크기가 너무 큽니다."
                 }
                 val response = RemoteAiProvider(providerId, apiKey).ask(
