@@ -12,11 +12,18 @@ enum class AiProviderId(val displayName: String) {
     ANTHROPIC("Anthropic"),
 }
 
+/** One prior text turn in a provider-neutral conversation. */
+data class AiChatTurn(
+    val role: String,
+    val text: String,
+)
+
 data class AiRequest(
     val prompt: String,
     val systemPrompt: String = "",
     val imageBytes: ByteArray? = null,
     val mimeType: String? = null,
+    val history: List<AiChatTurn> = emptyList(),
 )
 
 data class AiResponse(
