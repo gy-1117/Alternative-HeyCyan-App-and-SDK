@@ -20,6 +20,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardOptions
@@ -38,6 +40,8 @@ class AiHubDestination : NavScreen() {
     private var openAiKey by mutableStateOf("")
     private var anthropicKey by mutableStateOf("")
     private var systemPrompt by mutableStateOf(DEFAULT_PROMPT)
+    private var testPrompt by mutableStateOf("안녕하세요. 간단히 자기소개해 주세요.")
+    private var responseText by mutableStateOf("")
     private var status by mutableStateOf("API 키와 기본 프롬프트를 설정할 수 있습니다.")
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -116,6 +120,24 @@ class AiHubDestination : NavScreen() {
                     label = { Text("AI에게 항상 적용할 지침") },
                 )
 
+                Text("AI 연결 테스트", style = MaterialTheme.typography.titleMedium)
+                OutlinedTextField(
+                    value = testPrompt,
+                    onValueChange = { testPrompt = it },
+                    modifier = Modifier.fillMaxWidth(),
+                    label = { Text("테스트 질문") },
+                )
+                Button(
+                    onClick = ::runAiTest,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text("선택한 AI에게 질문 보내기")
+                }
+                if (responseText.isNotBlank()) {
+                    Text("AI 응답", style = MaterialTheme.typography.titleSmall)
+                    Text(responseText, style = MaterialTheme.typography.bodyMedium)
+                }
+
                 Button(
                     onClick = ::saveSettings,
                     modifier = Modifier.fillMaxWidth(),
@@ -130,6 +152,30 @@ class AiHubDestination : NavScreen() {
                 }
                 Text(status, style = MaterialTheme.typography.bodySmall)
                 Spacer(Modifier.height(8.dp))
+            }
+        }
+    }
+
+    private fun runAiTest() {
+        val key = secrets.get(selectedProvider).orEmpty()
+        if (key.isBlank()) {
+            status = "${selectedProvider.displayName} API 키를 입력하고 먼저 설정을 저장해 주세요."
+            return
+        }
+        status = "선택한 AI 서비스에 요청 중입니다..."
+        lifecycleScope.launch {
+            runCatching {
+                RemoteAiProvider(selectedProvider, key).ask(
+                    AiRequest(
+                        prompt = testPrompt,
+                        systemPrompt = systemPrompt,
+                    ),
+                )
+            }.onSuccess { response ->
+                responseText = response.text
+                status = "연결 성공 · ${response.model ?: selectedProvider.displayName}"
+            }.onFailure { error ->
+                status = "요청 실패: ${error.localizedMessage ?: "알 수 없는 오류"}"
             }
         }
     }
