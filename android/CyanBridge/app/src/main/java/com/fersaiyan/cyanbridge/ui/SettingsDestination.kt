@@ -13,6 +13,13 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.material3.FloatingActionButton
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.OutlinedTextField
@@ -140,12 +147,20 @@ class SettingsDestination : NavScreen(), SettingsScreenActions {
         }
         refreshSettingsUi()
         setContent {
-            SettingsScreen(
-                state = settingsUiState,
-                expandedSections = expandedSections,
-                onToggleSection = ::toggleSection,
-                actions = this@SettingsDestination,
-            )
+            Box(modifier = Modifier.fillMaxSize()) {
+                SettingsScreen(
+                    state = settingsUiState,
+                    expandedSections = expandedSections,
+                    onToggleSection = ::toggleSection,
+                    actions = this@SettingsDestination,
+                )
+                FloatingActionButton(
+                    onClick = { startActivity(AppRoute.AI_HUB.intent(this@SettingsDestination)) },
+                    modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
+                ) {
+                    Text("AI Hub")
+                }
+            }
         }
     }
 
