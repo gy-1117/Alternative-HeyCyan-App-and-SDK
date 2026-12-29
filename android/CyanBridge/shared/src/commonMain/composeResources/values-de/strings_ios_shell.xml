@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">Die Einstellungen der Brille konnten nicht gelesen werden.</string>
     <string name="ios_shell_live_walking_aid">Gemini Live ist aus, solange die Gehhilfe läuft.</string>
     <string name="ios_shell_update_title">Update verfügbar</string>
-    <string name="ios_shell_update_message">CyanBridge %1$s ist im App Store. Du hast %2$s.</string>
+    <string name="ios_shell_update_message">LensLink %1$s ist im App Store. Du hast %2$s.</string>
     <string name="ios_shell_update_open">App Store öffnen</string>
     <string name="ios_shell_update_later">Später</string>
     <string name="ios_shell_faq_local_models">Tippe in den Einstellungen auf Lokale Modelle konfigurieren, wähle ein Modell und lade es auf dieses iPhone.</string>

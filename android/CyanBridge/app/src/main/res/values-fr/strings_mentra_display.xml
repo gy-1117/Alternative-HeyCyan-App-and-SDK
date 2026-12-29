@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">Effacer l\'affichage</string>
     <string name="mentra_display_forward_notifications_on">Transfert des notifications en cours</string>
     <string name="mentra_display_forward_notifications_off">Transférer les notifications</string>
-    <string name="mentra_display_test_text">CyanBridge est connecté à %1$s.\nLes réponses de l\'assistant et les notifications s\'affichent ici.</string>
-    <string name="mentra_display_notification_access_needed">Autorisez l\'accès de CyanBridge aux notifications pour transférer les notifications du téléphone vers %1$s.</string>
+    <string name="mentra_display_test_text">LensLink est connecté à %1$s.\nLes réponses de l\'assistant et les notifications s\'affichent ici.</string>
+    <string name="mentra_display_notification_access_needed">Autorisez l\'accès de LensLink aux notifications pour transférer les notifications du téléphone vers %1$s.</string>
 </resources>

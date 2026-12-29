@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">CyanBridge</string>
+    <string name="app_name">LensLink</string>
     <string name="language_system_default">Predeterminado del sistema</string>
     <string name="language_selection_title">Elige el idioma de la aplicación</string>
     <string name="action_cancel">Cancelar</string>
@@ -20,21 +20,21 @@
     <string name="walking_aid_not_connected">Walking Aid: Gafas no conectadas. Conecta tus gafas primero.</string>
     <string name="walking_aid_meeting_active">Walking Aid: Grabación de reunión activa. Detén la reunión antes de activar Walking Aid.</string>
     <string name="meta_diagnostics_title">Diagnóstico de Meta Ray-Ban</string>
-    <string name="meta_diagnostics_description">CyanBridge recopilará el estado reciente de Meta DAT, los errores, los detalles del dispositivo y las entradas filtradas de logcat para investigar el problema.</string>
+    <string name="meta_diagnostics_description">LensLink recopilará el estado reciente de Meta DAT, los errores, los detalles del dispositivo y las entradas filtradas de logcat para investigar el problema.</string>
     <string name="nav_transcriptions_recordings">Medios</string>
     <string name="text_10">Emparejar por BT</string>
     <string name="text_11">Registrar listener de informes</string>
     <string name="text_16">Mostrar información del servidor OTA</string>
     <string name="text_17">Probar OTA en modo pull (writeIpToSoc)</string>
 
-    <string name="battery_opt_title">Mantener CyanBridge en ejecución</string>
+    <string name="battery_opt_title">Mantener LensLink en ejecución</string>
     <string name="battery_opt_not_supported">Los ajustes de optimización de batería no están disponibles en esta versión de Android.</string>
     <string name="battery_opt_cant_open_settings">No se han podido abrir los ajustes en este dispositivo.</string>
 
 
 
     <string name="onboarding_accessibility_disclosure_title">Información sobre el acceso a Accesibilidad</string>
-    <string name="onboarding_accessibility_disclosure_body">CyanBridge no tiene un servicio de accesibilidad propio. La Memoria de pantalla y el agente local funcionan a través de Tasker y AutoInput: el servicio de accesibilidad de AutoInput lee el texto y la estructura de la interfaz de la aplicación que aparece en tu pantalla y permite que el agente local toque, escriba, se desplace y navegue en tu nombre. Tú activas la accesibilidad de AutoInput; CyanBridge nunca la activa. El contenido de la pantalla se almacena localmente para la Memoria de pantalla. Cuando pides algo al agente local, el proveedor de IA que hayas elegido puede procesar el contenido actual de la pantalla, incluido un proveedor en la nube si eliges uno. Las capturas de pantalla son opcionales y están desactivadas de forma predeterminada. Se activan en el perfil de Tasker de CyanBridge Local Agent; a partir de entonces, cada captura de planificación se envía al planificador que hayas elegido, incluido un planificador en la nube o Pro. Las aplicaciones que bloquees en Tasker se omiten. Puedes desactivar la accesibilidad de AutoInput, la Memoria de pantalla o el agente local en cualquier momento.</string>
+    <string name="onboarding_accessibility_disclosure_body">LensLink no tiene un servicio de accesibilidad propio. La Memoria de pantalla y el agente local funcionan a través de Tasker y AutoInput: el servicio de accesibilidad de AutoInput lee el texto y la estructura de la interfaz de la aplicación que aparece en tu pantalla y permite que el agente local toque, escriba, se desplace y navegue en tu nombre. Tú activas la accesibilidad de AutoInput; LensLink nunca la activa. El contenido de la pantalla se almacena localmente para la Memoria de pantalla. Cuando pides algo al agente local, el proveedor de IA que hayas elegido puede procesar el contenido actual de la pantalla, incluido un proveedor en la nube si eliges uno. Las capturas de pantalla son opcionales y están desactivadas de forma predeterminada. Se activan en el perfil de Tasker de LensLink Local Agent; a partir de entonces, cada captura de planificación se envía al planificador que hayas elegido, incluido un planificador en la nube o Pro. Las aplicaciones que bloquees en Tasker se omiten. Puedes desactivar la accesibilidad de AutoInput, la Memoria de pantalla o el agente local en cualquier momento.</string>
     <string name="meta_pairing_title">Emparejar gafas Meta</string>
 
 
@@ -47,8 +47,8 @@
     <string name="donation_intro_open_button">Abrir formulario de tarjeta de Asaas</string>
     <string name="meta_registration_channel_name">Conexión de las gafas Meta</string>
     <string name="meta_registration_lost_title">Gafas Meta desconectadas</string>
-    <string name="meta_registration_lost_dev_mode_text">CyanBridge ya no está conectado en Meta AI. Probablemente se desactivó el modo de desarrollador. Vuelve a activarlo en Meta AI y registra CyanBridge de nuevo.</string>
-    <string name="meta_registration_lost_invite_text">CyanBridge ya no está conectado en Meta AI. Mantén el modo de desarrollador desactivado y registra CyanBridge de nuevo.</string>
+    <string name="meta_registration_lost_dev_mode_text">LensLink ya no está conectado en Meta AI. Probablemente se desactivó el modo de desarrollador. Vuelve a activarlo en Meta AI y registra LensLink de nuevo.</string>
+    <string name="meta_registration_lost_invite_text">LensLink ya no está conectado en Meta AI. Mantén el modo de desarrollador desactivado y registra LensLink de nuevo.</string>
     <string name="meta_registration_register_again">Registrar de nuevo</string>
     <string name="voice_profile_status_none">Sin configurar.</string>
     <string name="voice_profile_status_enrolled">Configurado el %1$s.</string>
@@ -59,7 +59,7 @@
     <string name="voice_profile_delete_body">Esto elimina de este teléfono tus frases grabadas y las plantillas de tu voz.</string>
     <string name="voice_profile_delete_confirm">Eliminar</string>
     <string name="plugin_voices_section">Voces</string>
-    <string name="plugin_voice_profile_hint">Configura un perfil de voz para que CyanBridge distinga tu voz de la de otras personas.</string>
+    <string name="plugin_voice_profile_hint">Configura un perfil de voz para que LensLink distinga tu voz de la de otras personas.</string>
     <string name="plugin_voice_profile_setup">Configurar perfil de voz</string>
     <string name="translator_own_voice_note">Tu propia voz no se traduce.</string>
     <string name="captions_own_voice_note">Tu propia voz no se subtitula.</string>

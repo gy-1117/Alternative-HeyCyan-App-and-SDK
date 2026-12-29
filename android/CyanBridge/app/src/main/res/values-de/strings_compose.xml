@@ -25,7 +25,7 @@ Neueste Version: %2$s</string>
     <string name="compose_local_agent_provider_description">KI-Anbieter und lokale Modelle werden in den Einstellungen verwaltet.</string>
     <string name="compose_open_settings">Einstellungen öffnen</string>
     <string name="compose_local_agent_screenshot_planning">Planung mit Screenshots</string>
-    <string name="compose_local_agent_screenshot_description">Screenshots sind standardmäßig aus. Damit der Planer den Bildschirm sieht, setzen Sie im Tasker-Profil „CyanBridge Local Agent“ die Variable CB_LocalAgentScreenshot auf 1. Tasker sendet dann mit jeder Beobachtung einen Screenshot, und CyanBridge löscht ihn nach dem Planungsschritt. Bei einem Cloud- oder Pro-Planer wird der Screenshot an diesen Anbieter gesendet.</string>
+    <string name="compose_local_agent_screenshot_description">Screenshots sind standardmäßig aus. Damit der Planer den Bildschirm sieht, setzen Sie im Tasker-Profil „LensLink Local Agent“ die Variable CB_LocalAgentScreenshot auf 1. Tasker sendet dann mit jeder Beobachtung einen Screenshot, und LensLink löscht ihn nach dem Planungsschritt. Bei einem Cloud- oder Pro-Planer wird der Screenshot an diesen Anbieter gesendet.</string>
     <string name="compose_local_agent_screenshot_status">Screenshot-Status: %1$s</string>
     <string name="compose_local_agent_runtime_safety">Laufzeit und Sicherheit</string>
     <string name="compose_local_agent_runtime_description">Der Agent kann zugängliche App-Oberflächen prüfen, tippen, Text eingeben, Felder absenden, scrollen und Apps öffnen. Anrufe, SMS und E-Mails öffnen den nativen Wähler oder Verfasser und gelten gemäß Standardrichtlinie als risikoreich. Telefonsteuerung und Screenshotplanung werden bei gesperrtem oder inaktivem Telefon beendet.</string>
@@ -48,7 +48,7 @@ Neueste Version: %2$s</string>
     <string name="compose_grant_access">Zugriff gewähren</string>
     <string name="compose_shizuku_status">Shizuku-Status: %1$s</string>
     <string name="compose_local_agent_notification">Benachrichtigungen vorlesen</string>
-    <string name="compose_local_agent_notification_description">Mit Benachrichtigungszugriff kann CyanBridge eingehenden WhatsApp-Benachrichtigungstext vorlesen, solange das Telefon entsperrt ist. Die WhatsApp-Datenbank wird nie gelesen und Benachrichtigungen werden bei gesperrtem Telefon nicht angesagt.</string>
+    <string name="compose_local_agent_notification_description">Mit Benachrichtigungszugriff kann LensLink eingehenden WhatsApp-Benachrichtigungstext vorlesen, solange das Telefon entsperrt ist. Die WhatsApp-Datenbank wird nie gelesen und Benachrichtigungen werden bei gesperrtem Telefon nicht angesagt.</string>
     <string name="compose_notification_access">Benachrichtigungszugriff</string>
     <string name="compose_read_whatsapp_aloud">WhatsApp-Benachrichtigungen vorlesen</string>
     <string name="compose_action_status">Status</string>

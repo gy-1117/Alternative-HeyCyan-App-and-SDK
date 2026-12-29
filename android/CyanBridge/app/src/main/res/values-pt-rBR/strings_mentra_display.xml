@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">Limpar tela</string>
     <string name="mentra_display_forward_notifications_on">Encaminhando notificações</string>
     <string name="mentra_display_forward_notifications_off">Encaminhar notificações</string>
-    <string name="mentra_display_test_text">O CyanBridge está conectado a %1$s.\nAs respostas do assistente e as notificações aparecem aqui.</string>
-    <string name="mentra_display_notification_access_needed">Permita que o CyanBridge acesse as notificações para encaminhar as notificações do celular a %1$s.</string>
+    <string name="mentra_display_test_text">O LensLink está conectado a %1$s.\nAs respostas do assistente e as notificações aparecem aqui.</string>
+    <string name="mentra_display_notification_access_needed">Permita que o LensLink acesse as notificações para encaminhar as notificações do celular a %1$s.</string>
 </resources>

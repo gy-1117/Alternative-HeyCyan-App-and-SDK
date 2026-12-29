@@ -12,9 +12,9 @@
     <string name="fw_offer_failed_body">Обновление не завершилось. Держите очки заряженными и рядом с телефоном, затем подключите их снова, чтобы повторить.</string>
     <string name="fw_offer_ok">ОК</string>
     <string name="fw_offer_sent_title">Обновление отправлено</string>
-    <string name="fw_offer_sent_body">Очки получили обновление и перезагружаются. CyanBridge подтвердит новую версию, когда они снова подключатся.</string>
+    <string name="fw_offer_sent_body">Очки получили обновление и перезагружаются. LensLink подтвердит новую версию, когда они снова подключатся.</string>
     <string name="ios_fw_offer_accept">Принять риск и обновить</string>
-    <string name="ios_fw_offer_keep_open">Держите CyanBridge открытым на экране до завершения.</string>
+    <string name="ios_fw_offer_keep_open">Держите LensLink открытым на экране до завершения.</string>
     <string name="ios_fw_update_running">Обновление очков</string>
-    <string name="ios_fw_update_reopen">Снова откройте CyanBridge и держите его на экране до конца обновления.</string>
+    <string name="ios_fw_update_reopen">Снова откройте LensLink и держите его на экране до конца обновления.</string>
 </resources>

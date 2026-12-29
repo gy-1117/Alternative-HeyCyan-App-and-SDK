@@ -19,7 +19,7 @@
     <string name="glasses_update_done_detail">Tus gafas tienen la nueva versión.</string>
     <string name="glasses_update_unconfirmed_detail">Tus gafas recibieron la actualización, pero aún no han informado de la nueva versión. Mantenlas encendidas y vuelve a conectarlas para comprobarlo.</string>
     <string name="glasses_update_battery_low">Carga primero las gafas al menos hasta el %1$s (ahora %2$s).</string>
-    <string name="glasses_update_battery_unknown">CyanBridge no pudo leer la batería de las gafas. La actualización necesita al menos el %1$s.</string>
+    <string name="glasses_update_battery_unknown">LensLink no pudo leer la batería de las gafas. La actualización necesita al menos el %1$s.</string>
     <string name="glasses_update_failed_download">No se pudo descargar la actualización. Comprueba tu conexión a internet y vuelve a conectar las gafas para intentarlo de nuevo.</string>
     <string name="glasses_update_failed_wifi_off">El Wi-Fi está desactivado. Actívalo y vuelve a conectar las gafas para intentarlo de nuevo.</string>
     <string name="glasses_update_failed_wifi">El teléfono no pudo llegar a las gafas por Wi-Fi. Mantenlas cerca y vuelve a conectarlas para intentarlo de nuevo.</string>

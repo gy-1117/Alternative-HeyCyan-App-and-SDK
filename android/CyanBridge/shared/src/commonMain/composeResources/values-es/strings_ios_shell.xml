@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">No se pudieron leer los ajustes de las gafas.</string>
     <string name="ios_shell_live_walking_aid">Gemini Live está desactivado mientras funciona el Asistente de Caminata.</string>
     <string name="ios_shell_update_title">Actualización disponible</string>
-    <string name="ios_shell_update_message">CyanBridge %1$s está en el App Store. Tienes la versión %2$s.</string>
+    <string name="ios_shell_update_message">LensLink %1$s está en el App Store. Tienes la versión %2$s.</string>
     <string name="ios_shell_update_open">Abrir el App Store</string>
     <string name="ios_shell_update_later">Más tarde</string>
     <string name="ios_shell_faq_local_models">En Ajustes, toca Configurar modelos locales, elige un modelo y descárgalo en este iPhone.</string>

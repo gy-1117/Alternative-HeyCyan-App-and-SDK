@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">无法读取眼镜的设置。</string>
     <string name="ios_shell_live_walking_aid">行走辅助运行时，Gemini Live 会关闭。</string>
     <string name="ios_shell_update_title">有可用更新</string>
-    <string name="ios_shell_update_message">App Store 上有 CyanBridge %1$s。你当前的版本是 %2$s。</string>
+    <string name="ios_shell_update_message">App Store 上有 LensLink %1$s。你当前的版本是 %2$s。</string>
     <string name="ios_shell_update_open">打开 App Store</string>
     <string name="ios_shell_update_later">以后再说</string>
     <string name="ios_shell_faq_local_models">在“设置”中点按“配置本地模型”，选择一个模型并下载到这台 iPhone。</string>

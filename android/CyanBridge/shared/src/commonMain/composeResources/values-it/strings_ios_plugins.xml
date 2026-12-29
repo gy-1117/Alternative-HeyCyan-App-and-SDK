@@ -15,18 +15,18 @@
     <string name="walk_said_photos_instead">Il video non funziona. Uso le foto, quindi gli avvisi arriveranno più tardi.</string>
     <string name="walk_said_not_connected">Walking Aid è spento: i tuoi occhiali non sono connessi.</string>
     <string name="walk_said_downloading">Walking Aid non è ancora pronto. È in download. Riprova tra qualche minuto.</string>
-    <string name="walk_said_not_ready">Walking Aid non è pronto. Apri CyanBridge per completare la configurazione.</string>
+    <string name="walk_said_not_ready">Walking Aid non è pronto. Apri LensLink per completare la configurazione.</string>
     <string name="walk_said_failed">Walking Aid si è fermato per un problema. Avvialo di nuovo.</string>
     <string name="walk_said_no_camera">Walking Aid non può avviarsi: questi occhiali non hanno la fotocamera.</string>
     <string name="walk_said_meeting">Walking Aid non può avviarsi mentre si registra una riunione.</string>
     <string name="ios_plugin_coming_soon">Presto disponibile su iPhone.</string>
     <string name="ios_meeting_paused">In pausa: un'altra app o una chiamata usa il microfono</string>
     <string name="ios_meeting_paused_title">Registrazione della riunione in pausa</string>
-    <string name="ios_meeting_paused_body">Apri CyanBridge per continuare a registrare.</string>
+    <string name="ios_meeting_paused_body">Apri LensLink per continuare a registrare.</string>
     <string name="walk_starting">Avvio la fotocamera. Ti dirò quando riesco a vedere.</string>
     <string name="walk_started">Ora riesco a vedere. Walking Aid è attivo.</string>
-    <string name="walk_paused_locked">Walking Aid è in pausa perché CyanBridge non è sullo schermo. Ora non posso avvisarti. Sblocca l'iPhone e apri CyanBridge per continuare.</string>
-    <string name="walk_open_app">Sblocca l'iPhone e apri CyanBridge per avviare Walking Aid.</string>
+    <string name="walk_paused_locked">Walking Aid è in pausa perché LensLink non è sullo schermo. Ora non posso avvisarti. Sblocca l'iPhone e apri LensLink per continuare.</string>
+    <string name="walk_open_app">Sblocca l'iPhone e apri LensLink per avviare Walking Aid.</string>
     <string name="walk_downloaded">Walking Aid è pronto. Ora puoi avviarlo.</string>
     <string name="walk_download_failed">Impossibile scaricare Walking Aid. Controlla la connessione a internet e riprova.</string>
     <string name="walk_model_title">Rilevatore di oggetti</string>
@@ -41,7 +41,7 @@
     <string name="walk_camera_photos">Foto</string>
     <string name="walk_camera_video_help">Il video in diretta ti avvisa prima. L'iPhone si collega al Wi-Fi degli occhiali e iOS può chiederti conferma.</string>
     <string name="walk_camera_photos_help">Una foto ogni pochi secondi. Gli avvisi arrivano più tardi e le cose veloci possono sfuggire.</string>
-    <string name="walk_iphone_limits">Walking Aid funziona solo con CyanBridge sullo schermo e l'iPhone sbloccato. Ti dice quando smette di vedere. Non controlla gradini e cordoli tramite la profondità. Non sostituisce mai il bastone o il cane guida.</string>
+    <string name="walk_iphone_limits">Walking Aid funziona solo con LensLink sullo schermo e l'iPhone sbloccato. Ti dice quando smette di vedere. Non controlla gradini e cordoli tramite la profondità. Non sostituisce mai il bastone o il cane guida.</string>
     <string name="walk_sign_reader">Leggi le insegne degli autobus</string>
     <plurals name="walk_object_person"><item quantity="one">persona</item><item quantity="other">persone</item></plurals>
     <plurals name="walk_object_bicycle"><item quantity="one">bicicletta</item><item quantity="other">biciclette</item></plurals>

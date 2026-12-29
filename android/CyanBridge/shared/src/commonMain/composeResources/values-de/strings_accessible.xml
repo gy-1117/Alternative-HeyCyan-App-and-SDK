@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="a11y_purpose_title">Wie wirst du CyanBridge nutzen?</string>
+    <string name="a11y_purpose_title">Wie wirst du LensLink nutzen?</string>
     <string name="a11y_purpose_vision">Ich bin blind oder sehbehindert</string>
     <string name="a11y_purpose_standard">Ich sehe gut</string>
-    <string name="a11y_home_title">CyanBridge</string>
+    <string name="a11y_home_title">LensLink</string>
     <string name="a11y_status_connected">Brille %1$s verbunden.</string>
     <string name="a11y_status_battery">Akku %1$d Prozent.</string>
     <string name="a11y_status_connecting">Verbindung wird hergestellt…</string>
@@ -46,7 +46,7 @@
     <string name="a11y_help_answers_title">Antworten</string>
     <string name="a11y_help_answers">Die letzte Antwort steht auf dem Startbildschirm. „Laut wiederholen“ spielt sie in der Brille erneut ab. „Alle Antworten“ speichert die letzten 30.</string>
     <string name="a11y_help_ai_title">Künstliche Intelligenz</string>
-    <string name="a11y_help_ai">Die CyanBridge-Cloud antwortet über das Internet und benötigt ein Pro-Konto. „Auf diesem Handy“ funktioniert ohne Internet, nichts verlässt das Handy, und es braucht ein heruntergeladenes Modell.</string>
+    <string name="a11y_help_ai">Die LensLink-Cloud antwortet über das Internet und benötigt ein Pro-Konto. „Auf diesem Handy“ funktioniert ohne Internet, nichts verlässt das Handy, und es braucht ein heruntergeladenes Modell.</string>
     <string name="a11y_help_models_title">Modelle und Speicher</string>
     <string name="a11y_help_models">Jedes Modell gibt an, wie viel Speicher (RAM) es benötigt. Wähle eines, das zu deinem Handy passt; das empfohlene ist markiert.</string>
     <string name="a11y_help_processor_title">Prozessor: GPU, CPU oder NPU</string>
@@ -54,9 +54,9 @@
     <string name="a11y_help_pro_title">Pro-Abo</string>
     <string name="a11y_help_pro">Tippe unter „KI und Abo“ auf „Pro abonnieren“, um die Tarife zu sehen und dich anzumelden.</string>
     <string name="a11y_help_phone_title">Handy in der Tasche</string>
-    <string name="a11y_help_phone">Öffne CyanBridge einmal, nachdem du das Handy eingeschaltet hast. Danach kannst du es sperren und in der Tasche lassen.</string>
+    <string name="a11y_help_phone">Öffne LensLink einmal, nachdem du das Handy eingeschaltet hast. Danach kannst du es sperren und in der Tasche lassen.</string>
     <string name="a11y_help_privacy_title">Datenschutz</string>
-    <string name="a11y_help_privacy">Deine Antwort auf „Wie wirst du CyanBridge nutzen?“ bleibt nur auf diesem Handy. Du kannst sie unter „Einstellungen“, „Barrierefreier Modus“ ändern.</string>
+    <string name="a11y_help_privacy">Deine Antwort auf „Wie wirst du LensLink nutzen?“ bleibt nur auf diesem Handy. Du kannst sie unter „Einstellungen“, „Barrierefreier Modus“ ändern.</string>
     <string name="a11y_search_title">Meine Brille verbinden</string>
     <string name="a11y_search_running">Suche läuft…</string>
     <string name="a11y_search_none">Keine Brille gefunden.</string>
@@ -69,7 +69,7 @@
     <string name="a11y_type_title">Was ist dieses Gerät?</string>
     <string name="a11y_type_audio">Ohrhörer oder Audiobrille</string>
     <string name="a11y_settings_ai">Künstliche Intelligenz</string>
-    <string name="a11y_provider_cloud">CyanBridge-Cloud</string>
+    <string name="a11y_provider_cloud">LensLink-Cloud</string>
     <string name="a11y_provider_local">Auf diesem Handy</string>
     <string name="a11y_provider_tasker">Tasker</string>
     <string name="a11y_settings_local_models">Modelle auf diesem Handy</string>
@@ -161,7 +161,7 @@
     <string name="a11y_notice_no_photo">Die Brille hat das Foto nicht gesendet.</string>
     <string name="a11y_notice_answer_failed">Die KI hat nicht geantwortet. Versuche es erneut.</string>
     <string name="a11y_help_audio_title">Brillenaudio</string>
-    <string name="a11y_help_audio">CyanBridge verbindet die Brille von selbst, aber ihr Ton und Mikrofon müssen einmal mit dem Handy gekoppelt werden: Einstellungen, Bluetooth, auf den Namen der Brille tippen. Ohne Kopplung hört das Handymikrofon deine Frage und die Antwort wird auf dem Handy abgespielt.</string>
+    <string name="a11y_help_audio">LensLink verbindet die Brille von selbst, aber ihr Ton und Mikrofon müssen einmal mit dem Handy gekoppelt werden: Einstellungen, Bluetooth, auf den Namen der Brille tippen. Ohne Kopplung hört das Handymikrofon deine Frage und die Antwort wird auf dem Handy abgespielt.</string>
     <string name="a11y_action_live">Live-Modus</string>
     <string name="a11y_settings_live">Live-Modus</string>
     <string name="a11y_live_first_photo">Nur das erste Foto</string>

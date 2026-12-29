@@ -3,7 +3,7 @@
     <string name="mentra_miniapps_title">Miniapps da Mentra</string>
     <string name="mentra_miniapps_listening">Um miniapp está ouvindo a fala</string>
     <string name="mentra_miniapps_stop_all">Parar miniapps</string>
-    <string name="mentra_miniapps_intro">Miniapps são pequenos apps para óculos inteligentes, criados com o SDK aberto da Mentra. O CyanBridge os executa nos óculos que você selecionou: o texto vai para o display deles, e eles ouvem o microfone do celular ou dos óculos se você permitir. Recursos que exigem uma conta Mentra ou a nuvem da Mentra (tradução, fotos, mapas) não estão disponíveis.</string>
+    <string name="mentra_miniapps_intro">Miniapps são pequenos apps para óculos inteligentes, criados com o SDK aberto da Mentra. O LensLink os executa nos óculos que você selecionou: o texto vai para o display deles, e eles ouvem o microfone do celular ou dos óculos se você permitir. Recursos que exigem uma conta Mentra ou a nuvem da Mentra (tradução, fotos, mapas) não estão disponíveis.</string>
     <string name="mentra_miniapps_trust_note">Um miniapp é código do seu publicador. O sandbox dele não acessa seus arquivos nem outros apps, mas ele pode enviar à internet o que ouve ou o que você digita nele. Instale apenas miniapps em que você confia.</string>
     <string name="mentra_miniapps_url_label">URL do miniapp</string>
     <string name="mentra_miniapps_url_hint">https://example.com/my-miniapp/</string>
@@ -46,7 +46,7 @@
     <string name="mentra_miniapps_permission_title">%1$s pede</string>
     <string name="mentra_miniapps_permission_required">Obrigatória</string>
     <string name="mentra_miniapps_permission_optional">Opcional</string>
-    <string name="mentra_miniapps_permission_unsupported">Ainda não disponível no CyanBridge; concedê-la não muda nada.</string>
+    <string name="mentra_miniapps_permission_unsupported">Ainda não disponível no LensLink; concedê-la não muda nada.</string>
     <string name="mentra_miniapps_allow">Permitir selecionadas</string>
     <string name="mentra_miniapps_cancel">Cancelar</string>
     <string name="mentra_miniapps_back">Voltar</string>

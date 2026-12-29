@@ -21,7 +21,7 @@
     <string name="plugin_keep_running_off_hint">Выкл.: останавливается само через %1$d мин.</string>
     <string name="plugin_session_auto_stopped">%1$s: остановлено через %2$d мин.</string>
     <string name="plugin_voices_section">Голоса</string>
-    <string name="plugin_voice_profile_hint">Настройте голосовой профиль, чтобы CyanBridge отличал ваш голос от голосов других людей.</string>
+    <string name="plugin_voice_profile_hint">Настройте голосовой профиль, чтобы LensLink отличал ваш голос от голосов других людей.</string>
     <string name="plugin_voice_profile_setup">Настроить голосовой профиль</string>
     <string name="translator_own_voice_note">Ваш собственный голос не переводится.</string>
     <string name="captions_own_voice_note">Ваш собственный голос не попадает в субтитры.</string>
@@ -81,7 +81,7 @@
     <string name="plugin_remind_me_delete">Удалить</string>
     <string name="plugin_remind_me_spoken_reminder">Напоминание: %1$s.</string>
     <string name="plugin_remind_me_save_to">Сохранять напоминания со временем в</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (произносятся в очках)</string>
+    <string name="plugin_remind_me_target_app">LensLink (произносятся в очках)</string>
     <string name="plugin_voice_name_walk">Помощник при ходьбе</string>
     <string name="plugin_voice_name_captions">Субтитры</string>
     <string name="plugin_voice_name_translate">Переводчик</string>
@@ -92,8 +92,8 @@
     <string name="plugin_voice_already_on">%1$s уже включено.</string>
     <string name="plugin_voice_turn_on_first">Сначала включите %1$s в разделе «Плагины».</string>
     <string name="plugin_voice_unsupported">%1$s не работает с этими очками.</string>
-    <string name="plugin_voice_needs_mic">Откройте CyanBridge и разрешите микрофон для %1$s.</string>
-    <string name="plugin_voice_finish_setup">Откройте %1$s в CyanBridge один раз, чтобы завершить настройку.</string>
+    <string name="plugin_voice_needs_mic">Откройте LensLink и разрешите микрофон для %1$s.</string>
+    <string name="plugin_voice_finish_setup">Откройте %1$s в LensLink один раз, чтобы завершить настройку.</string>
     <string name="plugin_voice_failed">Извините, %1$s не запустилось.</string>
     <string name="plugin_voice_no_task">Я не расслышал задачу. Повторите, пожалуйста.</string>
     <string name="plugin_voice_notes_summary">Готовлю заметки встречи.</string>

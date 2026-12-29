@@ -3,10 +3,10 @@
     <string name="memomind_webplugins_entry">Plugins Web</string>
     <string name="memomind_webplugins_title">Plugins Web MemoMind</string>
     <string name="memomind_webplugins_install">Installer un .mmpkg</string>
-    <string name="memomind_webplugins_trust_note">Les plugins Web sont des pages web écrites par leur développeur. CyanBridge ne peut pas vérifier qui a créé un paquet (MemoMind ne publie aucune clé de signature). N\'installez que des plugins de confiance : chacun s\'exécute dans un bac à sable et n\'obtient que les autorisations que vous accordez.</string>
+    <string name="memomind_webplugins_trust_note">Les plugins Web sont des pages web écrites par leur développeur. LensLink ne peut pas vérifier qui a créé un paquet (MemoMind ne publie aucune clé de signature). N\'installez que des plugins de confiance : chacun s\'exécute dans un bac à sable et n\'obtient que les autorisations que vous accordez.</string>
     <string name="memomind_webplugins_empty">Aucun plugin Web installé. Créez-en un avec le PhoneSDK de MemoMind et installez son fichier .mmpkg.</string>
     <string name="memomind_webplugins_not_connected">MemoMind n\'est pas connecté. Les plugins s\'ouvrent quand même, mais l\'affichage, les messages des lunettes et le microphone nécessitent les lunettes.</string>
-    <string name="memomind_webplugins_bridge_missing">Le plugin Web Bridge ne s\'exécute pas sur les lunettes. Seule l\'application MemoMind officielle peut démarrer les plugins des lunettes : démarrez-y Web Bridge (ou le plugin de lunettes propre au plugin), forcez l\'arrêt de l\'application officielle, puis reconnectez CyanBridge. D\'ici là, le texte des plugins va au téléprompteur natif, et les images, les trames et les boutons des lunettes sont indisponibles.</string>
+    <string name="memomind_webplugins_bridge_missing">Le plugin Web Bridge ne s\'exécute pas sur les lunettes. Seule l\'application MemoMind officielle peut démarrer les plugins des lunettes : démarrez-y Web Bridge (ou le plugin de lunettes propre au plugin), forcez l\'arrêt de l\'application officielle, puis reconnectez LensLink. D\'ici là, le texte des plugins va au téléprompteur natif, et les images, les trames et les boutons des lunettes sont indisponibles.</string>
     <string name="memomind_webplugins_bridge_running">Web Bridge s\'exécute sur les lunettes.</string>
     <string name="memomind_webplugins_version">Version %1$s · %2$s</string>
     <string name="memomind_webplugins_needs_glasses_plugin">Nécessite le plugin de lunettes %1$s, que seule l\'application MemoMind officielle peut installer et démarrer.</string>
@@ -37,7 +37,7 @@
     <string name="memomind_webplugins_close">Fermer le plugin</string>
     <string name="memomind_webplugins_crashed">La page du plugin s\'est arrêtée de façon inattendue.</string>
     <string name="memomind_webplugins_perm_storage">Conserver ses propres petites données enregistrées</string>
-    <string name="memomind_webplugins_perm_files">Ouvrir les fichiers que vous choisissez (non disponible dans CyanBridge)</string>
+    <string name="memomind_webplugins_perm_files">Ouvrir les fichiers que vous choisissez (non disponible dans LensLink)</string>
     <string name="memomind_webplugins_perm_display">Dessiner sur l\'affichage des lunettes</string>
     <string name="memomind_webplugins_perm_device_info">Lire le modèle, le firmware et la batterie des lunettes</string>
     <string name="memomind_webplugins_perm_device_events">Recevoir les boutons et les gestes de tête des lunettes</string>
@@ -45,5 +45,5 @@
     <string name="memomind_webplugins_perm_audio_capture">Enregistrer depuis le microphone des lunettes</string>
     <string name="memomind_webplugins_perm_audio_playback">Jouer du son sur le téléphone</string>
     <string name="memomind_webplugins_perm_network">Utiliser Internet</string>
-    <string name="memomind_webplugins_perm_location">Utiliser votre position (non disponible dans CyanBridge)</string>
+    <string name="memomind_webplugins_perm_location">Utiliser votre position (non disponible dans LensLink)</string>
 </resources>

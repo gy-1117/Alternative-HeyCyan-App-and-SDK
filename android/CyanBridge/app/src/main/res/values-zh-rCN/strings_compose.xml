@@ -25,7 +25,7 @@
     <string name="compose_local_agent_provider_description">AI 提供商和本地模型配置在设置中管理。</string>
     <string name="compose_open_settings">打开设置</string>
     <string name="compose_local_agent_screenshot_planning">截图规划</string>
-    <string name="compose_local_agent_screenshot_description">截图默认关闭。要让规划器看到屏幕，请在 CyanBridge Local Agent 的 Tasker 配置文件中将 Tasker 变量 CB_LocalAgentScreenshot 设为 1。之后 Tasker 会在每次观察时发送一张截图，CyanBridge 会在规划步骤结束后将其删除。如果使用云端或 Pro 规划器，截图会发送给该提供商。</string>
+    <string name="compose_local_agent_screenshot_description">截图默认关闭。要让规划器看到屏幕，请在 LensLink Local Agent 的 Tasker 配置文件中将 Tasker 变量 CB_LocalAgentScreenshot 设为 1。之后 Tasker 会在每次观察时发送一张截图，LensLink 会在规划步骤结束后将其删除。如果使用云端或 Pro 规划器，截图会发送给该提供商。</string>
     <string name="compose_local_agent_screenshot_status">截图状态：%1$s</string>
     <string name="compose_local_agent_runtime_safety">运行时和安全</string>
     <string name="compose_local_agent_runtime_description">代理可以检查可访问的应用界面、点击、输入、提交表单、滚动和打开应用。通话、短信和电子邮件会打开系统拨号器或编辑器，按照默认批准策略属于高风险操作。手机锁定或不活动时，手机控制和截图规划会停止。</string>
@@ -48,7 +48,7 @@
     <string name="compose_grant_access">授予访问权限</string>
     <string name="compose_shizuku_status">Shizuku 状态：%1$s</string>
     <string name="compose_local_agent_notification">朗读通知</string>
-    <string name="compose_local_agent_notification_description">获得通知访问权限后，CyanBridge 可以在手机解锁时朗读收到的 WhatsApp 通知文本。它不会读取 WhatsApp 数据库，也不会在手机锁定时播报通知。</string>
+    <string name="compose_local_agent_notification_description">获得通知访问权限后，LensLink 可以在手机解锁时朗读收到的 WhatsApp 通知文本。它不会读取 WhatsApp 数据库，也不会在手机锁定时播报通知。</string>
     <string name="compose_notification_access">通知访问权限</string>
     <string name="compose_read_whatsapp_aloud">朗读 WhatsApp 通知</string>
     <string name="compose_action_status">状态</string>

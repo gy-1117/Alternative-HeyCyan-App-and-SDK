@@ -8,5 +8,5 @@
     <string name="free_cloud_offer_qwen">Qwen 0.8B herunterladen (kleiner, %1$s GB)</string>
     <string name="free_cloud_offer_trial">30-tägige kostenlose Testphase starten</string>
     <string name="free_cloud_offer_later">Später</string>
-    <string name="relay_free_cloud_daily_limit">Du hast die %1$d kostenlosen Cloud-Antworten für heute verbraucht. Lade in CyanBridge ein lokales Modell herunter, um weiter kostenlos zu fragen, oder starte die kostenlose Testphase.</string>
+    <string name="relay_free_cloud_daily_limit">Du hast die %1$d kostenlosen Cloud-Antworten für heute verbraucht. Lade in LensLink ein lokales Modell herunter, um weiter kostenlos zu fragen, oder starte die kostenlose Testphase.</string>
 </resources>

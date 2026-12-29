@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">Les lunettes n’ont pas démarré leur caméra à temps. Vérifiez leur batterie et réessayez.</string>
     <string name="i18n_ios_live_video_error_interrupted">La vidéo s’est arrêtée car les lunettes se sont déconnectées ou ont servi à autre chose.</string>
     <string name="i18n_ios_live_video_error_no_video">Aucune vidéo n’est arrivée des lunettes. Restez près d’elles et réessayez.</string>
-    <string name="i18n_ios_live_video_local_network">Autorisez CyanBridge à utiliser le réseau local dans Réglages de l’iPhone, Confidentialité et sécurité, Réseau local.</string>
+    <string name="i18n_ios_live_video_local_network">Autorisez LensLink à utiliser le réseau local dans Réglages de l’iPhone, Confidentialité et sécurité, Réseau local.</string>
     <string name="i18n_ios_live_video_no_mobile_data">Cet iPhone n’a pas de données mobiles, donc les fonctions en ligne ne marchent pas avant la fin de la vidéo.</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live utilise cette vidéo.</string>
     <string name="i18n_ios_live_video_picture">Vidéo en direct des lunettes</string>

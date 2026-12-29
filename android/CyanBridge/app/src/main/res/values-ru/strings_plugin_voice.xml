@@ -11,8 +11,8 @@
     <string name="plugin_voice_already_on">%1$s уже включено.</string>
     <string name="plugin_voice_turn_on_first">Сначала включите %1$s в разделе «Плагины».</string>
     <string name="plugin_voice_unsupported">%1$s не работает с этими очками.</string>
-    <string name="plugin_voice_needs_mic">Откройте CyanBridge и разрешите микрофон для %1$s.</string>
-    <string name="plugin_voice_finish_setup">Откройте %1$s в CyanBridge один раз, чтобы завершить настройку.</string>
+    <string name="plugin_voice_needs_mic">Откройте LensLink и разрешите микрофон для %1$s.</string>
+    <string name="plugin_voice_finish_setup">Откройте %1$s в LensLink один раз, чтобы завершить настройку.</string>
     <string name="plugin_voice_failed">Извините, %1$s не запустилось.</string>
     <string name="plugin_voice_no_task">Я не расслышал задачу. Повторите, пожалуйста.</string>
     <string name="plugin_voice_notes_summary">Готовлю заметки встречи.</string>
@@ -42,7 +42,7 @@
     <string name="plugin_remind_me_tap_alarm">Нажмите, чтобы поставить будильник на %1$s</string>
     <string name="plugin_remind_me_tap_timer">Нажмите, чтобы запустить таймер</string>
     <string name="plugin_remind_me_save_to">Сохранять напоминания со временем в</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (произносятся в очках)</string>
+    <string name="plugin_remind_me_target_app">LensLink (произносятся в очках)</string>
     <string name="plugin_remind_me_target_calendar">Мой календарь</string>
     <string name="plugin_remind_me_no_calendar">Не найден календарь, в который можно добавлять события.</string>
     <string name="plugin_remind_me_exact_label">Напоминать точно вовремя</string>

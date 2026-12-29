@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">Aktivierung fehlgeschlagen</string>
     <string name="ios_heycyan_failed_message">Die Brille hat die Aktivierung nicht angenommen. Prüfen Sie, ob Ihr iPhone Datum und Uhrzeit automatisch einstellt, verbinden Sie die Brille erneut und versuchen Sie es noch einmal.</string>
     <string name="ios_heycyan_unavailable_title">Brille muss online aktiviert werden</string>
-    <string name="ios_heycyan_unavailable_message">Diese Brille sperrt Fotos, Videos und die Medienübertragung, bis sie online aktiviert ist. Die Aktivierung ist in dieser Version von CyanBridge nicht verfügbar. Bluetooth-Audio funktioniert weiterhin.</string>
+    <string name="ios_heycyan_unavailable_message">Diese Brille sperrt Fotos, Videos und die Medienübertragung, bis sie online aktiviert ist. Die Aktivierung ist in dieser Version von LensLink nicht verfügbar. Bluetooth-Audio funktioniert weiterhin.</string>
     <string name="ios_heycyan_no_address_message">Diese Brille muss online aktiviert werden, hat aber die dafür nötige Bluetooth-Adresse nicht gemeldet. Starten Sie die Brille neu, verbinden Sie sie erneut und versuchen Sie es noch einmal.</string>
     <string name="ios_heycyan_connection_title">Aktivierung nicht abgeschlossen</string>
     <string name="ios_heycyan_connection_message">Prüfen Sie Ihre Internetverbindung, halten Sie die Brille in der Nähe, verbinden Sie sie erneut und versuchen Sie es noch einmal.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">Die Medienübertragung läuft. Fragen Sie noch einmal, wenn sie fertig ist.</string>
     <string name="ios_heycyan_service_title">Das sieht nach einer %1$s-Brille aus</string>
     <string name="ios_heycyan_service_unknown_title">Das ist keine HeyCyan-Brille</string>
-    <string name="ios_heycyan_service_reason">Sie ist als HeyCyan eingerichtet, hat aber nicht den Bluetooth-Dienst dieser Brillen und ignoriert deshalb die Befehle von CyanBridge.</string>
+    <string name="ios_heycyan_service_reason">Sie ist als HeyCyan eingerichtet, hat aber nicht den Bluetooth-Dienst dieser Brillen und ignoriert deshalb die Befehle von LensLink.</string>
     <string name="ios_heycyan_service_switch_message">Wechseln Sie zu %1$s, um sie zu synchronisieren.</string>
     <string name="ios_heycyan_service_switch">Zu %1$s wechseln</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge erkennt dieses Modell noch nicht, deshalb funktioniert die Medienübertragung damit nicht.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink erkennt dieses Modell noch nicht, deshalb funktioniert die Medienübertragung damit nicht.</string>
     <string name="ios_heycyan_not_now">Nicht jetzt</string>
     <string name="ios_heycyan_ok">OK</string>
     <string name="ios_heycyan_live_connect">Verbinden Sie zuerst Ihre HeyCyan-Brille.</string>
-    <string name="ios_heycyan_live_foreground">Lassen Sie CyanBridge auf dem Bildschirm geöffnet, um das Video zu starten.</string>
+    <string name="ios_heycyan_live_foreground">Lassen Sie LensLink auf dem Bildschirm geöffnet, um das Video zu starten.</string>
     <string name="ios_heycyan_live_no_hotspot">Die Brille hat ihr Video-WLAN nicht gestartet. Starten Sie sie neu und versuchen Sie es noch einmal.</string>
     <string name="ios_heycyan_live_join_failed">Das iPhone konnte dem WLAN %1$s der Brille nicht beitreten. Bestätigen Sie die Frage des iPhone und versuchen Sie es noch einmal.</string>
     <string name="ios_heycyan_live_lost">Die Verbindung zur Brille ist abgebrochen.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">Der Akku der Brille ist für die Synchronisierung zu schwach (30 % oder weniger). Laden Sie sie auf und synchronisieren Sie dann noch einmal.</string>
     <string name="ios_heycyan_moyoung_busy">Die Brille ist noch beschäftigt. Nach einer Synchronisierung braucht sie bis zu einer Minute. Warten Sie kurz und versuchen Sie es noch einmal.</string>
     <string name="ios_heycyan_moyoung_phone_full">Ihr Telefon ist fast voll, deshalb wurde die Synchronisierung beendet. Die übrigen Dateien sind noch auf der Brille. Geben Sie Speicherplatz frei und synchronisieren Sie noch einmal.</string>
-    <string name="ios_heycyan_moyoung_not_stored">Heruntergeladen, aber nicht gespeichert: %1$s. CyanBridge behält eine Kopie und versucht es bei der nächsten Synchronisierung noch einmal.</string>
+    <string name="ios_heycyan_moyoung_not_stored">Heruntergeladen, aber nicht gespeichert: %1$s. LensLink behält eine Kopie und versucht es bei der nächsten Synchronisierung noch einmal.</string>
 </resources>

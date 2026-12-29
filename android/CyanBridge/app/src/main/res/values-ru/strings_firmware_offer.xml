@@ -13,13 +13,13 @@
     <string name="fw_offer_failed_body">Обновление не завершилось. Держите очки заряженными и рядом с телефоном, затем подключите их снова, чтобы повторить.</string>
     <string name="fw_offer_ok">ОК</string>
     <string name="fw_offer_sent_title">Обновление отправлено</string>
-    <string name="fw_offer_sent_body">Очки получили обновление и перезагружаются. CyanBridge подтвердит новую версию, когда они снова подключатся.</string>
+    <string name="fw_offer_sent_body">Очки получили обновление и перезагружаются. LensLink подтвердит новую версию, когда они снова подключатся.</string>
     <string name="fw_offer_battery_title">Сначала зарядите очки</string>
-    <string name="fw_offer_battery_body">Заряд очков: %1$d%%. Для обновления нужно не меньше %2$d%%. CyanBridge предложит обновление снова, когда заряда будет достаточно.</string>
-    <string name="fw_offer_battery_unknown_body">CyanBridge не удалось узнать заряд очков. Для обновления нужно не меньше %1$d%%. CyanBridge предложит обновление снова, когда заряда будет достаточно.</string>
+    <string name="fw_offer_battery_body">Заряд очков: %1$d%%. Для обновления нужно не меньше %2$d%%. LensLink предложит обновление снова, когда заряда будет достаточно.</string>
+    <string name="fw_offer_battery_unknown_body">LensLink не удалось узнать заряд очков. Для обновления нужно не меньше %1$d%%. LensLink предложит обновление снова, когда заряда будет достаточно.</string>
     <!-- The camera chip's offer; the results are the same. -->
     <string name="fw_camera_offer_title">Обновить очки?</string>
-    <string name="fw_camera_offer_body">С этой прошивкой CyanBridge Livestream работает стабильнее, пока вы говорите. Это займёт несколько минут. Держите очки рядом. В это время можно пользоваться другими приложениями.</string>
+    <string name="fw_camera_offer_body">С этой прошивкой LensLink Livestream работает стабильнее, пока вы говорите. Это займёт несколько минут. Держите очки рядом. В это время можно пользоваться другими приложениями.</string>
     <string name="fw_camera_offer_yes">Да</string>
     <string name="fw_camera_offer_later">Напомнить позже</string>
     <string name="fw_camera_offer_wifi_off">Включите Wi-Fi для этого обновления.</string>

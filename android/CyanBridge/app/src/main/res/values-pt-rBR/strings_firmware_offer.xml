@@ -13,13 +13,13 @@
     <string name="fw_offer_failed_body">A atualização não terminou. Mantenha os óculos carregados e perto do celular e conecte-os de novo para tentar outra vez.</string>
     <string name="fw_offer_ok">OK</string>
     <string name="fw_offer_sent_title">Atualização enviada</string>
-    <string name="fw_offer_sent_body">Os óculos receberam a atualização e estão reiniciando. O CyanBridge confirma a nova versão quando eles se reconectarem.</string>
+    <string name="fw_offer_sent_body">Os óculos receberam a atualização e estão reiniciando. O LensLink confirma a nova versão quando eles se reconectarem.</string>
     <string name="fw_offer_battery_title">Carregue os óculos primeiro</string>
-    <string name="fw_offer_battery_body">Os óculos estão com %1$d%%. A atualização precisa de pelo menos %2$d%%. O CyanBridge oferece de novo quando a bateria estiver pronta.</string>
-    <string name="fw_offer_battery_unknown_body">O CyanBridge não conseguiu ler a bateria dos óculos. A atualização precisa de pelo menos %1$d%%. O CyanBridge oferece de novo quando a bateria estiver pronta.</string>
+    <string name="fw_offer_battery_body">Os óculos estão com %1$d%%. A atualização precisa de pelo menos %2$d%%. O LensLink oferece de novo quando a bateria estiver pronta.</string>
+    <string name="fw_offer_battery_unknown_body">O LensLink não conseguiu ler a bateria dos óculos. A atualização precisa de pelo menos %1$d%%. O LensLink oferece de novo quando a bateria estiver pronta.</string>
     <!-- The camera chip's offer; the results are the same. -->
     <string name="fw_camera_offer_title">Atualizar seus óculos?</string>
-    <string name="fw_camera_offer_body">Este firmware da CyanBridge deixa o Livestream mais estável enquanto você fala. Leva alguns minutos. Mantenha os óculos por perto. Você pode usar outros apps enquanto isso.</string>
+    <string name="fw_camera_offer_body">Este firmware da LensLink deixa o Livestream mais estável enquanto você fala. Leva alguns minutos. Mantenha os óculos por perto. Você pode usar outros apps enquanto isso.</string>
     <string name="fw_camera_offer_yes">Sim</string>
     <string name="fw_camera_offer_later">Lembrar mais tarde</string>
     <string name="fw_camera_offer_wifi_off">Ative o Wi-Fi para esta atualização.</string>

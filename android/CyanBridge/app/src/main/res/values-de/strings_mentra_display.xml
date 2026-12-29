@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">Anzeige leeren</string>
     <string name="mentra_display_forward_notifications_on">Benachrichtigungen werden weitergeleitet</string>
     <string name="mentra_display_forward_notifications_off">Benachrichtigungen weiterleiten</string>
-    <string name="mentra_display_test_text">CyanBridge ist mit %1$s verbunden.\nAntworten des Assistenten und Benachrichtigungen erscheinen hier.</string>
-    <string name="mentra_display_notification_access_needed">Erlauben Sie CyanBridge den Benachrichtigungszugriff, um Handy-Benachrichtigungen an %1$s weiterzuleiten.</string>
+    <string name="mentra_display_test_text">LensLink ist mit %1$s verbunden.\nAntworten des Assistenten und Benachrichtigungen erscheinen hier.</string>
+    <string name="mentra_display_notification_access_needed">Erlauben Sie LensLink den Benachrichtigungszugriff, um Handy-Benachrichtigungen an %1$s weiterzuleiten.</string>
 </resources>

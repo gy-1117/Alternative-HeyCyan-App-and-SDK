@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">Las gafas no encendieron la cámara a tiempo. Revisa su batería e inténtalo de nuevo.</string>
     <string name="i18n_ios_live_video_error_interrupted">El vídeo se detuvo porque las gafas se desconectaron o se usaron para otra tarea.</string>
     <string name="i18n_ios_live_video_error_no_video">No llegó vídeo de las gafas. Quédate cerca de ellas e inténtalo de nuevo.</string>
-    <string name="i18n_ios_live_video_local_network">Permite que CyanBridge use la red local en Ajustes del iPhone, Privacidad y seguridad, Red local.</string>
+    <string name="i18n_ios_live_video_local_network">Permite que LensLink use la red local en Ajustes del iPhone, Privacidad y seguridad, Red local.</string>
     <string name="i18n_ios_live_video_no_mobile_data">Este iPhone no tiene datos móviles ahora, así que las funciones en línea no funcionan hasta que pare el vídeo.</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live está usando este vídeo.</string>
     <string name="i18n_ios_live_video_picture">Vídeo en directo de las gafas</string>

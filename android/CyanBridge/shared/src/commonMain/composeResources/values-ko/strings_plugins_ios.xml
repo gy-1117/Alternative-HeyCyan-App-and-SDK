@@ -21,7 +21,7 @@
     <string name="plugin_keep_running_off_hint">꺼짐: %1$d분 후 저절로 멈춰요.</string>
     <string name="plugin_session_auto_stopped">%1$s %2$d분 후에 멈췄어요.</string>
     <string name="plugin_voices_section">목소리</string>
-    <string name="plugin_voice_profile_hint">음성 프로필을 설정하면 CyanBridge가 내 목소리와 다른 사람의 목소리를 구분합니다.</string>
+    <string name="plugin_voice_profile_hint">음성 프로필을 설정하면 LensLink가 내 목소리와 다른 사람의 목소리를 구분합니다.</string>
     <string name="plugin_voice_profile_setup">음성 프로필 설정</string>
     <string name="translator_own_voice_note">내 목소리는 번역하지 않습니다.</string>
     <string name="captions_own_voice_note">내 목소리는 자막으로 표시하지 않습니다.</string>
@@ -81,7 +81,7 @@
     <string name="plugin_remind_me_delete">삭제</string>
     <string name="plugin_remind_me_spoken_reminder">알림: %1$s.</string>
     <string name="plugin_remind_me_save_to">시간이 있는 알림 저장 위치</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (안경에서 읽어 줌)</string>
+    <string name="plugin_remind_me_target_app">LensLink (안경에서 읽어 줌)</string>
     <string name="plugin_voice_name_walk">걷기 보조</string>
     <string name="plugin_voice_name_captions">자막</string>
     <string name="plugin_voice_name_translate">번역기</string>
@@ -92,8 +92,8 @@
     <string name="plugin_voice_already_on">%1$s 이미 켜져 있어요.</string>
     <string name="plugin_voice_turn_on_first">먼저 플러그인에서 %1$s 켜 주세요.</string>
     <string name="plugin_voice_unsupported">%1$s 이 안경에서 작동하지 않아요.</string>
-    <string name="plugin_voice_needs_mic">CyanBridge를 열고 %1$s에 마이크를 허용해 주세요.</string>
-    <string name="plugin_voice_finish_setup">CyanBridge에서 %1$s 한 번 열어 설정을 마쳐 주세요.</string>
+    <string name="plugin_voice_needs_mic">LensLink를 열고 %1$s에 마이크를 허용해 주세요.</string>
+    <string name="plugin_voice_finish_setup">LensLink에서 %1$s 한 번 열어 설정을 마쳐 주세요.</string>
     <string name="plugin_voice_failed">죄송해요, %1$s 시작되지 않았어요.</string>
     <string name="plugin_voice_no_task">할 일을 못 알아들었어요. 다시 말해 주세요.</string>
     <string name="plugin_voice_notes_summary">회의 노트를 만들고 있어요.</string>

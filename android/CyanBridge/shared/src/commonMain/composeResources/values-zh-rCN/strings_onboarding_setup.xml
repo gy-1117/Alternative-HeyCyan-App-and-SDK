@@ -1,6 +1,6 @@
 <resources>
     <string name="onboarding_glasses_connection_title">连接眼镜</string>
-    <string name="onboarding_glasses_connection_desc">允许 CyanBridge 查找并连接附近的眼镜。</string>
+    <string name="onboarding_glasses_connection_desc">允许 LensLink 查找并连接附近的眼镜。</string>
     <string name="onboarding_glasses_connection_details">蓝牙仅用于查找眼镜并与其通信。您也可以稍后再允许。</string>
     <string name="onboarding_local_model_title">选择设备端 AI</string>
     <string name="onboarding_local_model_desc">选择一个模型。它会在您完成设置时在后台下载。它的回答免费且不限次数；准备好之前，您每天有 10 次免费云端回答。</string>
@@ -18,7 +18,7 @@
     <string name="onboarding_device_ram">本设备：%1$s GB 内存</string>
     <string name="onboarding_ram_warning_title">内存有限</string>
     <string name="onboarding_bluetooth_skip_title">不开启蓝牙并继续？</string>
-    <string name="onboarding_bluetooth_skip_body">你可以稍后再授予此权限。在此之前，CyanBridge 将无法查找、配对或连接你的眼镜。</string>
+    <string name="onboarding_bluetooth_skip_body">你可以稍后再授予此权限。在此之前，LensLink 将无法查找、配对或连接你的眼镜。</string>
     <string name="onboarding_bluetooth_skip_confirm">仍然继续</string>
     <string name="onboarding_bluetooth_skip_cancel">返回</string>
     <string name="onboarding_find_glasses">查找可用的眼镜</string>

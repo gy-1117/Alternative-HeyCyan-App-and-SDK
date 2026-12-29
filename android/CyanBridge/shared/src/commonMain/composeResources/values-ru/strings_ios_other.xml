@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">Ответы ассистента появляются на очках.</string>
     <string name="ios_other_display_show_test">Показать тестовый текст</string>
     <string name="ios_other_display_clear">Очистить дисплей</string>
-    <string name="ios_other_display_test_text">CyanBridge подключён к %1$s. Ответы ассистента появляются здесь.</string>
+    <string name="ios_other_display_test_text">LensLink подключён к %1$s. Ответы ассистента появляются здесь.</string>
 </resources>

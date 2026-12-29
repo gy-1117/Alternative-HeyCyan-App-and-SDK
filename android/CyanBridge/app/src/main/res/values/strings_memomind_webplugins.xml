@@ -3,10 +3,10 @@
     <string name="memomind_webplugins_entry">Web plugins</string>
     <string name="memomind_webplugins_title">MemoMind Web plugins</string>
     <string name="memomind_webplugins_install">Install .mmpkg</string>
-    <string name="memomind_webplugins_trust_note">Web plugins are web pages written by their developer. CyanBridge cannot verify who made a package (MemoMind publishes no signing keys). Install only plugins you trust: each runs in a sandbox and gets only the permissions you allow.</string>
+    <string name="memomind_webplugins_trust_note">Web plugins are web pages written by their developer. LensLink cannot verify who made a package (MemoMind publishes no signing keys). Install only plugins you trust: each runs in a sandbox and gets only the permissions you allow.</string>
     <string name="memomind_webplugins_empty">No Web plugins installed. Build one with the MemoMind PhoneSDK and install its .mmpkg file.</string>
     <string name="memomind_webplugins_not_connected">MemoMind is not connected. Plugins still open, but the display, glasses messages and the microphone need the glasses.</string>
-    <string name="memomind_webplugins_bridge_missing">The Web Bridge plugin is not running on the glasses. Only the official MemoMind app can start glasses plugins: start Web Bridge (or the plugin\'s own glasses plugin) there, force-stop the official app, then reconnect CyanBridge. Until then, plugin text goes to the native teleprompter, and images, frames and glasses buttons are unavailable.</string>
+    <string name="memomind_webplugins_bridge_missing">The Web Bridge plugin is not running on the glasses. Only the official MemoMind app can start glasses plugins: start Web Bridge (or the plugin\'s own glasses plugin) there, force-stop the official app, then reconnect LensLink. Until then, plugin text goes to the native teleprompter, and images, frames and glasses buttons are unavailable.</string>
     <string name="memomind_webplugins_bridge_running">Web Bridge is running on the glasses.</string>
     <string name="memomind_webplugins_version">Version %1$s · %2$s</string>
     <string name="memomind_webplugins_needs_glasses_plugin">Needs the glasses plugin %1$s, which only the official MemoMind app can install and start.</string>
@@ -37,7 +37,7 @@
     <string name="memomind_webplugins_close">Close plugin</string>
     <string name="memomind_webplugins_crashed">The plugin page stopped unexpectedly.</string>
     <string name="memomind_webplugins_perm_storage">Keep its own small saved data</string>
-    <string name="memomind_webplugins_perm_files">Open files you pick (not available in CyanBridge)</string>
+    <string name="memomind_webplugins_perm_files">Open files you pick (not available in LensLink)</string>
     <string name="memomind_webplugins_perm_display">Draw on the glasses display</string>
     <string name="memomind_webplugins_perm_device_info">Read the glasses model, firmware and battery</string>
     <string name="memomind_webplugins_perm_device_events">Receive glasses buttons and head gestures</string>
@@ -45,5 +45,5 @@
     <string name="memomind_webplugins_perm_audio_capture">Record from the glasses microphone</string>
     <string name="memomind_webplugins_perm_audio_playback">Play sound on the phone</string>
     <string name="memomind_webplugins_perm_network">Use the internet</string>
-    <string name="memomind_webplugins_perm_location">Use your location (not available in CyanBridge)</string>
+    <string name="memomind_webplugins_perm_location">Use your location (not available in LensLink)</string>
 </resources>

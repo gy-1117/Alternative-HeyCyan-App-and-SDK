@@ -19,7 +19,7 @@
     <string name="glasses_update_done_detail">안경에 새 버전이 설치되었습니다.</string>
     <string name="glasses_update_unconfirmed_detail">안경이 업데이트를 받았지만 아직 새 버전을 알리지 않았습니다. 안경을 켜 두고 다시 연결해 확인하세요.</string>
     <string name="glasses_update_battery_low">먼저 안경을 %1$s 이상 충전하세요(현재 %2$s).</string>
-    <string name="glasses_update_battery_unknown">CyanBridge가 안경 배터리를 읽지 못했습니다. 업데이트하려면 %1$s 이상이어야 합니다.</string>
+    <string name="glasses_update_battery_unknown">LensLink가 안경 배터리를 읽지 못했습니다. 업데이트하려면 %1$s 이상이어야 합니다.</string>
     <string name="glasses_update_failed_download">업데이트를 다운로드하지 못했습니다. 인터넷 연결을 확인한 다음 안경을 다시 연결해 시도하세요.</string>
     <string name="glasses_update_failed_wifi_off">Wi-Fi가 꺼져 있습니다. Wi-Fi를 켠 다음 안경을 다시 연결해 시도하세요.</string>
     <string name="glasses_update_failed_wifi">휴대전화가 Wi-Fi로 안경에 연결하지 못했습니다. 안경을 가까이 두고 다시 연결해 시도하세요.</string>

@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">안경 카메라가 제때 켜지지 않았습니다. 안경 배터리를 확인하고 다시 시도해 주세요.</string>
     <string name="i18n_ios_live_video_error_interrupted">안경 연결이 끊겼거나 다른 작업에 필요해서 영상이 중지되었습니다.</string>
     <string name="i18n_ios_live_video_error_no_video">안경에서 영상이 오지 않았습니다. 안경 가까이에서 다시 시도해 주세요.</string>
-    <string name="i18n_ios_live_video_local_network">iPhone 설정의 개인정보 보호 및 보안, 로컬 네트워크에서 CyanBridge를 허용해 주세요.</string>
+    <string name="i18n_ios_live_video_local_network">iPhone 설정의 개인정보 보호 및 보안, 로컬 네트워크에서 LensLink를 허용해 주세요.</string>
     <string name="i18n_ios_live_video_no_mobile_data">지금 이 iPhone에는 모바일 데이터가 없어 영상이 끝날 때까지 온라인 기능이 작동하지 않습니다.</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live가 이 영상을 사용하고 있습니다.</string>
     <string name="i18n_ios_live_video_picture">안경의 실시간 영상</string>

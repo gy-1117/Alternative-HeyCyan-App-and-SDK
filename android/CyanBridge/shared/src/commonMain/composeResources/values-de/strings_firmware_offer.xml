@@ -12,9 +12,9 @@
     <string name="fw_offer_failed_body">Das Update wurde nicht abgeschlossen. Halten Sie die Brille geladen und in der Nähe Ihres Handys und verbinden Sie sie erneut, um es noch einmal zu versuchen.</string>
     <string name="fw_offer_ok">OK</string>
     <string name="fw_offer_sent_title">Update gesendet</string>
-    <string name="fw_offer_sent_body">Deine Brille hat das Update erhalten und startet neu. CyanBridge bestätigt die neue Version, sobald sie wieder verbunden ist.</string>
+    <string name="fw_offer_sent_body">Deine Brille hat das Update erhalten und startet neu. LensLink bestätigt die neue Version, sobald sie wieder verbunden ist.</string>
     <string name="ios_fw_offer_accept">Risiko akzeptieren und aktualisieren</string>
-    <string name="ios_fw_offer_keep_open">Lass CyanBridge bis zum Ende auf dem Bildschirm geöffnet.</string>
+    <string name="ios_fw_offer_keep_open">Lass LensLink bis zum Ende auf dem Bildschirm geöffnet.</string>
     <string name="ios_fw_update_running">Deine Brille wird aktualisiert</string>
-    <string name="ios_fw_update_reopen">Öffne CyanBridge wieder und lass es bis zum Ende des Updates auf dem Bildschirm.</string>
+    <string name="ios_fw_update_reopen">Öffne LensLink wieder und lass es bis zum Ende des Updates auf dem Bildschirm.</string>
 </resources>

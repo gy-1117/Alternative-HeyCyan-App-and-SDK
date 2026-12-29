@@ -1,18 +1,18 @@
 <resources>
     <!-- First-run setup steps shown by the shared flow (iOS); Android keeps its own copies in app/res. -->
     <string name="onboarding_glasses_connection_title">Connect Your Glasses</string>
-    <string name="onboarding_glasses_connection_desc">Allow CyanBridge to find and connect to your nearby glasses.</string>
+    <string name="onboarding_glasses_connection_desc">Allow LensLink to find and connect to your nearby glasses.</string>
     <string name="onboarding_glasses_connection_details">Bluetooth is used only to find and talk to your glasses. You can also allow it later.</string>
     <string name="onboarding_local_model_title">Choose Your On-Device AI</string>
     <string name="onboarding_local_model_desc">Pick a model. It downloads in the background while you finish setup. Its answers are free and unlimited; until it's ready, you get 10 free cloud answers a day.</string>
     <string name="onboarding_device_ram">This device: %1$s GB RAM</string>
     <string name="onboarding_ram_warning_title">Limited memory</string>
     <string name="onboarding_ram_too_low">This phone has %1$s GB of memory. On-phone AI needs at least 4 GB, so glasses questions are answered in the cloud, with 10 free answers a day.</string>
-    <string name="onboarding_open_source_title">Welcome to CyanBridge</string>
+    <string name="onboarding_open_source_title">Welcome to LensLink</string>
     <string name="onboarding_open_source_desc">Everything is ready. Connect your glasses and explore.</string>
     <string name="onboarding_open_source_details">CyanBridge is open source. You can read the code, report problems or help on GitHub.</string>
     <string name="onboarding_bluetooth_skip_title">Continue without Bluetooth?</string>
-    <string name="onboarding_bluetooth_skip_body">You can grant this permission later. Until then, CyanBridge will not be able to find, pair with, or connect to your glasses.</string>
+    <string name="onboarding_bluetooth_skip_body">You can grant this permission later. Until then, LensLink will not be able to find, pair with, or connect to your glasses.</string>
     <string name="onboarding_bluetooth_skip_confirm">Continue anyway</string>
     <string name="onboarding_bluetooth_skip_cancel">Go back</string>
     <string name="onboarding_find_glasses">Find available glasses</string>

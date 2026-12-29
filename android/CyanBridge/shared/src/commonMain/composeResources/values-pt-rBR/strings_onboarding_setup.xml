@@ -1,17 +1,17 @@
 <resources>
     <string name="onboarding_glasses_connection_title">Conecte seus óculos</string>
-    <string name="onboarding_glasses_connection_desc">Permita que o CyanBridge encontre e conecte seus óculos próximos.</string>
+    <string name="onboarding_glasses_connection_desc">Permita que o LensLink encontre e conecte seus óculos próximos.</string>
     <string name="onboarding_glasses_connection_details">O Bluetooth é usado só para encontrar e se comunicar com seus óculos. Você também pode permitir depois.</string>
     <string name="onboarding_local_model_title">Escolha sua IA no dispositivo</string>
     <string name="onboarding_local_model_desc">Escolha um modelo. Ele baixa em segundo plano enquanto você termina a configuração. As respostas dele são grátis e ilimitadas; até ficar pronto, você tem 10 respostas grátis na nuvem por dia.</string>
     <string name="onboarding_device_ram">Este aparelho: %1$s GB de RAM</string>
     <string name="onboarding_ram_warning_title">Memória limitada</string>
     <string name="onboarding_ram_too_low">Este celular tem %1$s GB de memória. A IA no celular precisa de pelo menos 4 GB, então as perguntas dos óculos são respondidas na nuvem, com 10 respostas grátis por dia.</string>
-    <string name="onboarding_open_source_title">Boas-vindas ao CyanBridge</string>
+    <string name="onboarding_open_source_title">Boas-vindas ao LensLink</string>
     <string name="onboarding_open_source_desc">Tudo pronto. Conecte seus óculos e explore.</string>
     <string name="onboarding_open_source_details">O CyanBridge é de código aberto. Você pode ler o código, relatar problemas ou ajudar no GitHub.</string>
     <string name="onboarding_bluetooth_skip_title">Continuar sem Bluetooth?</string>
-    <string name="onboarding_bluetooth_skip_body">Você poderá conceder essa permissão posteriormente. Até lá, o CyanBridge não conseguirá encontrar, emparelhar nem conectar seus óculos.</string>
+    <string name="onboarding_bluetooth_skip_body">Você poderá conceder essa permissão posteriormente. Até lá, o LensLink não conseguirá encontrar, emparelhar nem conectar seus óculos.</string>
     <string name="onboarding_bluetooth_skip_confirm">Continuar mesmo assim</string>
     <string name="onboarding_bluetooth_skip_cancel">Voltar</string>
     <string name="onboarding_find_glasses">Procurar óculos disponíveis</string>

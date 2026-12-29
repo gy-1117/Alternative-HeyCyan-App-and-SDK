@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">助手的回答会显示在眼镜上。</string>
     <string name="ios_other_display_show_test">显示测试文字</string>
     <string name="ios_other_display_clear">清除显示</string>
-    <string name="ios_other_display_test_text">CyanBridge 已连接到 %1$s。助手的回答会显示在这里。</string>
+    <string name="ios_other_display_test_text">LensLink 已连接到 %1$s。助手的回答会显示在这里。</string>
 </resources>

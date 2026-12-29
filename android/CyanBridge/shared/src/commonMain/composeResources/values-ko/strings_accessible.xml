@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="a11y_purpose_title">CyanBridge를 어떻게 사용하시나요?</string>
+    <string name="a11y_purpose_title">LensLink를 어떻게 사용하시나요?</string>
     <string name="a11y_purpose_vision">시각장애가 있거나 저시력입니다</string>
     <string name="a11y_purpose_standard">저는 잘 보입니다</string>
-    <string name="a11y_home_title">CyanBridge</string>
+    <string name="a11y_home_title">LensLink</string>
     <string name="a11y_status_connected">%1$s 안경이 연결되었습니다.</string>
     <string name="a11y_status_battery">배터리 %1$d퍼센트.</string>
     <string name="a11y_status_connecting">연결하는 중…</string>
@@ -46,7 +46,7 @@
     <string name="a11y_help_answers_title">답변</string>
     <string name="a11y_help_answers">마지막 답변은 홈 화면에 있습니다. 소리 내어 다시 듣기를 누르면 안경에서 다시 재생됩니다. 모든 답변에는 최근 30개가 보관됩니다.</string>
     <string name="a11y_help_ai_title">인공지능</string>
-    <string name="a11y_help_ai">CyanBridge 클라우드는 인터넷으로 답변하며 Pro 계정이 필요합니다. 이 휴대전화는 인터넷 없이 작동하고 아무것도 휴대전화 밖으로 나가지 않으며 다운로드한 모델이 필요합니다.</string>
+    <string name="a11y_help_ai">LensLink 클라우드는 인터넷으로 답변하며 Pro 계정이 필요합니다. 이 휴대전화는 인터넷 없이 작동하고 아무것도 휴대전화 밖으로 나가지 않으며 다운로드한 모델이 필요합니다.</string>
     <string name="a11y_help_models_title">모델과 메모리</string>
     <string name="a11y_help_models">각 모델에는 필요한 메모리(RAM)가 표시되어 있습니다. 휴대전화에 맞는 모델을 선택하세요. 권장 모델에는 표시가 있습니다.</string>
     <string name="a11y_help_processor_title">프로세서: GPU, CPU 또는 NPU</string>
@@ -54,9 +54,9 @@
     <string name="a11y_help_pro_title">Pro 구독</string>
     <string name="a11y_help_pro">AI 및 구독에서 Pro 구독하기를 탭하면 요금제를 보고 로그인할 수 있습니다.</string>
     <string name="a11y_help_phone_title">주머니 속 휴대전화</string>
-    <string name="a11y_help_phone">휴대전화를 켠 후 CyanBridge를 한 번 여세요. 그러면 화면을 잠그고 주머니에 넣어 둘 수 있습니다.</string>
+    <string name="a11y_help_phone">휴대전화를 켠 후 LensLink를 한 번 여세요. 그러면 화면을 잠그고 주머니에 넣어 둘 수 있습니다.</string>
     <string name="a11y_help_privacy_title">개인정보 보호</string>
-    <string name="a11y_help_privacy">CyanBridge를 어떻게 사용하시나요에 대한 답변은 이 휴대전화에만 저장됩니다. 설정의 접근성 모드에서 변경할 수 있습니다.</string>
+    <string name="a11y_help_privacy">LensLink를 어떻게 사용하시나요에 대한 답변은 이 휴대전화에만 저장됩니다. 설정의 접근성 모드에서 변경할 수 있습니다.</string>
     <string name="a11y_search_title">내 안경 연결</string>
     <string name="a11y_search_running">검색하는 중…</string>
     <string name="a11y_search_none">안경을 찾을 수 없습니다.</string>
@@ -69,7 +69,7 @@
     <string name="a11y_type_title">어떤 기기인가요?</string>
     <string name="a11y_type_audio">이어버드 또는 오디오 안경</string>
     <string name="a11y_settings_ai">인공지능</string>
-    <string name="a11y_provider_cloud">CyanBridge 클라우드</string>
+    <string name="a11y_provider_cloud">LensLink 클라우드</string>
     <string name="a11y_provider_local">이 휴대전화</string>
     <string name="a11y_provider_tasker">Tasker</string>
     <string name="a11y_settings_local_models">이 휴대전화의 모델</string>
@@ -151,7 +151,7 @@
     <string name="a11y_notice_no_photo">안경에서 사진을 보내지 않았습니다.</string>
     <string name="a11y_notice_answer_failed">AI가 답변하지 않았습니다. 다시 시도하세요.</string>
     <string name="a11y_help_audio_title">안경 오디오</string>
-    <string name="a11y_help_audio">CyanBridge는 안경을 자동으로 연결하지만, 안경의 소리와 마이크는 휴대전화에서 한 번 페어링해야 합니다. 설정, Bluetooth에서 안경 이름을 탭하세요. 페어링하지 않으면 휴대전화 마이크가 질문을 듣고 답변도 휴대전화에서 재생됩니다.</string>
+    <string name="a11y_help_audio">LensLink는 안경을 자동으로 연결하지만, 안경의 소리와 마이크는 휴대전화에서 한 번 페어링해야 합니다. 설정, Bluetooth에서 안경 이름을 탭하세요. 페어링하지 않으면 휴대전화 마이크가 질문을 듣고 답변도 휴대전화에서 재생됩니다.</string>
     <string name="a11y_action_live">라이브 모드</string>
     <string name="a11y_settings_live">라이브 모드</string>
     <string name="a11y_live_first_photo">첫 번째 사진만</string>

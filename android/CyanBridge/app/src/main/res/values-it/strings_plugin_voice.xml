@@ -11,8 +11,8 @@
     <string name="plugin_voice_already_on">%1$s è già attivo.</string>
     <string name="plugin_voice_turn_on_first">Prima attiva %1$s in Plugin.</string>
     <string name="plugin_voice_unsupported">%1$s non funziona con questi occhiali.</string>
-    <string name="plugin_voice_needs_mic">Apri CyanBridge e consenti il microfono per %1$s.</string>
-    <string name="plugin_voice_finish_setup">Apri %1$s in CyanBridge una volta per completare la configurazione.</string>
+    <string name="plugin_voice_needs_mic">Apri LensLink e consenti il microfono per %1$s.</string>
+    <string name="plugin_voice_finish_setup">Apri %1$s in LensLink una volta per completare la configurazione.</string>
     <string name="plugin_voice_failed">Spiacente, %1$s non è partito.</string>
     <string name="plugin_voice_no_task">Non ho capito il compito. Ripetilo, per favore.</string>
     <string name="plugin_voice_notes_summary">Preparo le note della riunione.</string>
@@ -42,7 +42,7 @@
     <string name="plugin_remind_me_tap_alarm">Tocca per impostare la sveglia delle %1$s</string>
     <string name="plugin_remind_me_tap_timer">Tocca per avviare il timer</string>
     <string name="plugin_remind_me_save_to">Salva i promemoria con orario in</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (detto negli occhiali)</string>
+    <string name="plugin_remind_me_target_app">LensLink (detto negli occhiali)</string>
     <string name="plugin_remind_me_target_calendar">Il mio calendario</string>
     <string name="plugin_remind_me_no_calendar">Nessun calendario in cui aggiungere eventi è stato trovato.</string>
     <string name="plugin_remind_me_exact_label">Promemoria all\'ora esatta</string>

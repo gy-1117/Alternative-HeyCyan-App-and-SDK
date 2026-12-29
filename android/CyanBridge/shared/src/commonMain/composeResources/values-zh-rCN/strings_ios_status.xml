@@ -9,5 +9,5 @@
     <string name="ios_status_model_ready_title">模型已就绪</string>
     <string name="ios_status_model_ready_text">%1$s 已下载，可以使用了。</string>
     <string name="ios_status_model_failed_title">模型下载失败</string>
-    <string name="ios_status_model_failed_text">%1$s 未下载完成。打开 CyanBridge 重试。</string>
+    <string name="ios_status_model_failed_text">%1$s 未下载完成。打开 LensLink 重试。</string>
 </resources>

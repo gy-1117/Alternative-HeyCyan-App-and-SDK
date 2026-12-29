@@ -3,10 +3,10 @@
     <string name="memomind_webplugins_entry">Plugin Web</string>
     <string name="memomind_webplugins_title">Plugin Web MemoMind</string>
     <string name="memomind_webplugins_install">Installa .mmpkg</string>
-    <string name="memomind_webplugins_trust_note">I plugin Web sono pagine web scritte dal loro sviluppatore. CyanBridge non può verificare chi ha creato un pacchetto (MemoMind non pubblica chiavi di firma). Installa solo plugin di cui ti fidi: ognuno viene eseguito in una sandbox e riceve solo i permessi che consenti.</string>
+    <string name="memomind_webplugins_trust_note">I plugin Web sono pagine web scritte dal loro sviluppatore. LensLink non può verificare chi ha creato un pacchetto (MemoMind non pubblica chiavi di firma). Installa solo plugin di cui ti fidi: ognuno viene eseguito in una sandbox e riceve solo i permessi che consenti.</string>
     <string name="memomind_webplugins_empty">Nessun plugin Web installato. Creane uno con MemoMind PhoneSDK e installa il suo file .mmpkg.</string>
     <string name="memomind_webplugins_not_connected">MemoMind non è connesso. I plugin si aprono comunque, ma display, messaggi degli occhiali e microfono richiedono gli occhiali.</string>
-    <string name="memomind_webplugins_bridge_missing">Il plugin Web Bridge non è in esecuzione sugli occhiali. Solo l\'app MemoMind ufficiale può avviare i plugin degli occhiali: avvia lì Web Bridge (o il plugin per occhiali del plugin stesso), forza l\'arresto dell\'app ufficiale, poi riconnetti CyanBridge. Fino ad allora il testo dei plugin va al teleprompter nativo, e immagini, frame e pulsanti degli occhiali non sono disponibili.</string>
+    <string name="memomind_webplugins_bridge_missing">Il plugin Web Bridge non è in esecuzione sugli occhiali. Solo l\'app MemoMind ufficiale può avviare i plugin degli occhiali: avvia lì Web Bridge (o il plugin per occhiali del plugin stesso), forza l\'arresto dell\'app ufficiale, poi riconnetti LensLink. Fino ad allora il testo dei plugin va al teleprompter nativo, e immagini, frame e pulsanti degli occhiali non sono disponibili.</string>
     <string name="memomind_webplugins_bridge_running">Web Bridge è in esecuzione sugli occhiali.</string>
     <string name="memomind_webplugins_version">Versione %1$s · %2$s</string>
     <string name="memomind_webplugins_needs_glasses_plugin">Richiede il plugin per occhiali %1$s, che solo l\'app MemoMind ufficiale può installare e avviare.</string>
@@ -37,7 +37,7 @@
     <string name="memomind_webplugins_close">Chiudi plugin</string>
     <string name="memomind_webplugins_crashed">La pagina del plugin si è interrotta all\'improvviso.</string>
     <string name="memomind_webplugins_perm_storage">Conservare i propri piccoli dati salvati</string>
-    <string name="memomind_webplugins_perm_files">Aprire i file che scegli (non disponibile in CyanBridge)</string>
+    <string name="memomind_webplugins_perm_files">Aprire i file che scegli (non disponibile in LensLink)</string>
     <string name="memomind_webplugins_perm_display">Disegnare sul display degli occhiali</string>
     <string name="memomind_webplugins_perm_device_info">Leggere modello, firmware e batteria degli occhiali</string>
     <string name="memomind_webplugins_perm_device_events">Ricevere pulsanti e gesti della testa degli occhiali</string>
@@ -45,5 +45,5 @@
     <string name="memomind_webplugins_perm_audio_capture">Registrare dal microfono degli occhiali</string>
     <string name="memomind_webplugins_perm_audio_playback">Riprodurre suoni sul telefono</string>
     <string name="memomind_webplugins_perm_network">Usare internet</string>
-    <string name="memomind_webplugins_perm_location">Usare la tua posizione (non disponibile in CyanBridge)</string>
+    <string name="memomind_webplugins_perm_location">Usare la tua posizione (non disponibile in LensLink)</string>
 </resources>

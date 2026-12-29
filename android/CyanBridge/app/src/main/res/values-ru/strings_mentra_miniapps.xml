@@ -3,7 +3,7 @@
     <string name="mentra_miniapps_title">Мини-приложения Mentra</string>
     <string name="mentra_miniapps_listening">Мини-приложение слушает речь</string>
     <string name="mentra_miniapps_stop_all">Остановить мини-приложения</string>
-    <string name="mentra_miniapps_intro">Мини-приложения — это небольшие приложения для умных очков, созданные на открытом SDK Mentra. CyanBridge запускает их на выбранных вами очках: текст выводится на дисплей, а микрофон телефона или очков они слышат, если вы разрешите. Функции, требующие аккаунта Mentra или облака Mentra (перевод, фото, карты), недоступны.</string>
+    <string name="mentra_miniapps_intro">Мини-приложения — это небольшие приложения для умных очков, созданные на открытом SDK Mentra. LensLink запускает их на выбранных вами очках: текст выводится на дисплей, а микрофон телефона или очков они слышат, если вы разрешите. Функции, требующие аккаунта Mentra или облака Mentra (перевод, фото, карты), недоступны.</string>
     <string name="mentra_miniapps_trust_note">Мини-приложение — это код его издателя. Его песочница не имеет доступа к вашим файлам и другим приложениям, но оно может отправлять в интернет всё, что слышит или что вы в него вводите. Устанавливайте только мини-приложения, которым доверяете.</string>
     <string name="mentra_miniapps_url_label">URL мини-приложения</string>
     <string name="mentra_miniapps_url_hint">https://example.com/my-miniapp/</string>
@@ -46,7 +46,7 @@
     <string name="mentra_miniapps_permission_title">%1$s запрашивает</string>
     <string name="mentra_miniapps_permission_required">Обязательно</string>
     <string name="mentra_miniapps_permission_optional">Необязательно</string>
-    <string name="mentra_miniapps_permission_unsupported">Пока недоступно в CyanBridge; выдача разрешения ничего не изменит.</string>
+    <string name="mentra_miniapps_permission_unsupported">Пока недоступно в LensLink; выдача разрешения ничего не изменит.</string>
     <string name="mentra_miniapps_allow">Разрешить выбранное</string>
     <string name="mentra_miniapps_cancel">Отмена</string>
     <string name="mentra_miniapps_back">Назад</string>

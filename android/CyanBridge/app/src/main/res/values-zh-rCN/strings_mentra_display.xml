@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">清除显示</string>
     <string name="mentra_display_forward_notifications_on">正在转发通知</string>
     <string name="mentra_display_forward_notifications_off">转发通知</string>
-    <string name="mentra_display_test_text">CyanBridge 已连接到 %1$s。\n助手回答和通知会显示在这里。</string>
-    <string name="mentra_display_notification_access_needed">请允许 CyanBridge 访问通知，以便将手机通知转发到 %1$s。</string>
+    <string name="mentra_display_test_text">LensLink 已连接到 %1$s。\n助手回答和通知会显示在这里。</string>
+    <string name="mentra_display_notification_access_needed">请允许 LensLink 访问通知，以便将手机通知转发到 %1$s。</string>
 </resources>

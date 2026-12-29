@@ -3,7 +3,7 @@
     <string name="mentra_miniapps_title">Mentra 迷你应用</string>
     <string name="mentra_miniapps_listening">有迷你应用正在监听语音</string>
     <string name="mentra_miniapps_stop_all">停止迷你应用</string>
-    <string name="mentra_miniapps_intro">迷你应用是基于 Mentra 开放 SDK 开发的智能眼镜小应用。CyanBridge 会在你选择的眼镜上运行它们：文字会显示在眼镜屏幕上，如果你允许，它们还能听到手机或眼镜麦克风的声音。需要 Mentra 账号或 Mentra 云端的功能（翻译、照片、地图）不可用。</string>
+    <string name="mentra_miniapps_intro">迷你应用是基于 Mentra 开放 SDK 开发的智能眼镜小应用。LensLink 会在你选择的眼镜上运行它们：文字会显示在眼镜屏幕上，如果你允许，它们还能听到手机或眼镜麦克风的声音。需要 Mentra 账号或 Mentra 云端的功能（翻译、照片、地图）不可用。</string>
     <string name="mentra_miniapps_trust_note">迷你应用是其发布者提供的代码。其沙盒无法访问你的文件或其他应用，但可以将它听到的内容或你输入的内容发送到互联网。请仅安装你信任的迷你应用。</string>
     <string name="mentra_miniapps_url_label">迷你应用网址</string>
     <string name="mentra_miniapps_url_hint">https://example.com/my-miniapp/</string>
@@ -46,7 +46,7 @@
     <string name="mentra_miniapps_permission_title">%1$s 请求</string>
     <string name="mentra_miniapps_permission_required">必需</string>
     <string name="mentra_miniapps_permission_optional">可选</string>
-    <string name="mentra_miniapps_permission_unsupported">CyanBridge 尚不支持；授予此权限不会有任何变化。</string>
+    <string name="mentra_miniapps_permission_unsupported">LensLink 尚不支持；授予此权限不会有任何变化。</string>
     <string name="mentra_miniapps_allow">允许所选项</string>
     <string name="mentra_miniapps_cancel">取消</string>
     <string name="mentra_miniapps_back">返回</string>

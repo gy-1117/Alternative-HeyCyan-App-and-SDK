@@ -3,7 +3,7 @@
     <string name="mentra_miniapps_title">Miniapps Mentra</string>
     <string name="mentra_miniapps_listening">Une miniapp écoute la parole</string>
     <string name="mentra_miniapps_stop_all">Arrêter les miniapps</string>
-    <string name="mentra_miniapps_intro">Les miniapps sont de petites applications pour lunettes connectées, créées avec le SDK ouvert de Mentra. CyanBridge les exécute sur les lunettes que vous avez sélectionnées : le texte s\'affiche sur leur écran, et elles entendent le microphone de votre téléphone ou de vos lunettes si vous l\'autorisez. Les fonctions qui nécessitent un compte Mentra ou le cloud de Mentra (traduction, photos, cartes) ne sont pas disponibles.</string>
+    <string name="mentra_miniapps_intro">Les miniapps sont de petites applications pour lunettes connectées, créées avec le SDK ouvert de Mentra. LensLink les exécute sur les lunettes que vous avez sélectionnées : le texte s\'affiche sur leur écran, et elles entendent le microphone de votre téléphone ou de vos lunettes si vous l\'autorisez. Les fonctions qui nécessitent un compte Mentra ou le cloud de Mentra (traduction, photos, cartes) ne sont pas disponibles.</string>
     <string name="mentra_miniapps_trust_note">Une miniapp est du code fourni par son éditeur. Son bac à sable n\'a pas accès à vos fichiers ni aux autres applications, mais elle peut envoyer sur Internet ce qu\'elle entend ou ce que vous y saisissez. N\'installez que des miniapps de confiance.</string>
     <string name="mentra_miniapps_url_label">URL de la miniapp</string>
     <string name="mentra_miniapps_url_hint">https://example.com/my-miniapp/</string>
@@ -46,7 +46,7 @@
     <string name="mentra_miniapps_permission_title">%1$s demande</string>
     <string name="mentra_miniapps_permission_required">Requise</string>
     <string name="mentra_miniapps_permission_optional">Facultative</string>
-    <string name="mentra_miniapps_permission_unsupported">Pas encore disponible dans CyanBridge ; l\'accorder ne change rien.</string>
+    <string name="mentra_miniapps_permission_unsupported">Pas encore disponible dans LensLink ; l\'accorder ne change rien.</string>
     <string name="mentra_miniapps_allow">Autoriser la sélection</string>
     <string name="mentra_miniapps_cancel">Annuler</string>
     <string name="mentra_miniapps_back">Retour</string>

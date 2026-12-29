@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">The assistant's answers appear on the glasses.</string>
     <string name="ios_other_display_show_test">Show test text</string>
     <string name="ios_other_display_clear">Clear display</string>
-    <string name="ios_other_display_test_text">CyanBridge is connected to %1$s. The assistant's answers appear here.</string>
+    <string name="ios_other_display_test_text">LensLink is connected to %1$s. The assistant's answers appear here.</string>
 </resources>

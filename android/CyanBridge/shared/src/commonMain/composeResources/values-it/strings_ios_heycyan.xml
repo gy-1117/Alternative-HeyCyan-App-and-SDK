@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">Attivazione non riuscita</string>
     <string name="ios_heycyan_failed_message">Gli occhiali non hanno accettato l’attivazione. Controlla che iPhone imposti data e ora automaticamente, ricollega gli occhiali e riprova.</string>
     <string name="ios_heycyan_unavailable_title">Gli occhiali richiedono l’attivazione online</string>
-    <string name="ios_heycyan_unavailable_message">Questi occhiali bloccano foto, video e sincronizzazione finché non vengono attivati online. L’attivazione non è disponibile in questa versione di CyanBridge. L’audio Bluetooth funziona comunque.</string>
+    <string name="ios_heycyan_unavailable_message">Questi occhiali bloccano foto, video e sincronizzazione finché non vengono attivati online. L’attivazione non è disponibile in questa versione di LensLink. L’audio Bluetooth funziona comunque.</string>
     <string name="ios_heycyan_no_address_message">Questi occhiali richiedono l’attivazione online, ma non hanno comunicato l’indirizzo Bluetooth necessario. Riavviali, ricollegali e riprova.</string>
     <string name="ios_heycyan_connection_title">Attivazione non completata</string>
     <string name="ios_heycyan_connection_message">Controlla la connessione a internet, tieni vicini gli occhiali, ricollegali e riprova.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">La sincronizzazione è in corso. Chiedi di nuovo quando è finita.</string>
     <string name="ios_heycyan_service_title">Sembrano occhiali %1$s</string>
     <string name="ios_heycyan_service_unknown_title">Questi non sono occhiali HeyCyan</string>
-    <string name="ios_heycyan_service_reason">Sono configurati come HeyCyan, ma non hanno il servizio Bluetooth di quegli occhiali, quindi ignorano i comandi di CyanBridge.</string>
+    <string name="ios_heycyan_service_reason">Sono configurati come HeyCyan, ma non hanno il servizio Bluetooth di quegli occhiali, quindi ignorano i comandi di LensLink.</string>
     <string name="ios_heycyan_service_switch_message">Passa a %1$s per sincronizzarli.</string>
     <string name="ios_heycyan_service_switch">Passa a %1$s</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge non riconosce ancora questo modello, quindi la sincronizzazione non funzionerà.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink non riconosce ancora questo modello, quindi la sincronizzazione non funzionerà.</string>
     <string name="ios_heycyan_not_now">Non ora</string>
     <string name="ios_heycyan_ok">OK</string>
     <string name="ios_heycyan_live_connect">Collega prima gli occhiali HeyCyan.</string>
-    <string name="ios_heycyan_live_foreground">Tieni CyanBridge aperto sullo schermo per avviare il video.</string>
+    <string name="ios_heycyan_live_foreground">Tieni LensLink aperto sullo schermo per avviare il video.</string>
     <string name="ios_heycyan_live_no_hotspot">Gli occhiali non hanno avviato il Wi-Fi per il video. Riavviali e riprova.</string>
     <string name="ios_heycyan_live_join_failed">iPhone non è riuscito a collegarsi al Wi-Fi %1$s degli occhiali. Accetta la richiesta di iPhone e riprova.</string>
     <string name="ios_heycyan_live_lost">La connessione con gli occhiali è stata persa.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">La batteria degli occhiali è troppo scarica per sincronizzare (30% o meno). Caricali e sincronizza di nuovo.</string>
     <string name="ios_heycyan_moyoung_busy">Gli occhiali sono ancora occupati. Dopo una sincronizzazione serve fino a un minuto. Aspetta un momento e riprova.</string>
     <string name="ios_heycyan_moyoung_phone_full">Il telefono è quasi pieno, quindi la sincronizzazione si è fermata. Gli altri file sono ancora sugli occhiali. Libera spazio e sincronizza di nuovo.</string>
-    <string name="ios_heycyan_moyoung_not_stored">Scaricato, ma non salvato: %1$s. CyanBridge conserva una copia e riproverà alla prossima sincronizzazione.</string>
+    <string name="ios_heycyan_moyoung_not_stored">Scaricato, ma non salvato: %1$s. LensLink conserva una copia e riproverà alla prossima sincronizzazione.</string>
 </resources>

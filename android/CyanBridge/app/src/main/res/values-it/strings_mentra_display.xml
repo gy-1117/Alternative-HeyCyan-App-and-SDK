@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">Cancella display</string>
     <string name="mentra_display_forward_notifications_on">Inoltro notifiche attivo</string>
     <string name="mentra_display_forward_notifications_off">Inoltra notifiche</string>
-    <string name="mentra_display_test_text">CyanBridge è connesso a %1$s.\nLe risposte dell\'assistente e le notifiche appaiono qui.</string>
-    <string name="mentra_display_notification_access_needed">Consenti a CyanBridge l\'accesso alle notifiche per inoltrare a %1$s le notifiche del telefono.</string>
+    <string name="mentra_display_test_text">LensLink è connesso a %1$s.\nLe risposte dell\'assistente e le notifiche appaiono qui.</string>
+    <string name="mentra_display_notification_access_needed">Consenti a LensLink l\'accesso alle notifiche per inoltrare a %1$s le notifiche del telefono.</string>
 </resources>

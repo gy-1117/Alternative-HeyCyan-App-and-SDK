@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">The settings of the glasses could not be read.</string>
     <string name="ios_shell_live_walking_aid">Gemini Live is off while the Walking Aid is running.</string>
     <string name="ios_shell_update_title">Update available</string>
-    <string name="ios_shell_update_message">CyanBridge %1$s is in the App Store. You have %2$s.</string>
+    <string name="ios_shell_update_message">LensLink %1$s is in the App Store. You have %2$s.</string>
     <string name="ios_shell_update_open">Open the App Store</string>
     <string name="ios_shell_update_later">Later</string>
     <string name="ios_shell_faq_local_models">In Settings, tap Configure local models, choose a model and download it to this iPhone.</string>

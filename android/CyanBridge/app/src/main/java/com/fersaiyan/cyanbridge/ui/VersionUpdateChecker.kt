@@ -216,7 +216,7 @@ object VersionUpdateChecker {
         val httpsUrl = if (url.startsWith("http")) url else PLAY_STORE_FALLBACK_URL
         val marketUrl = when {
             httpsUrl.contains("play.google.com/store/apps/details") -> {
-                val id = Uri.parse(httpsUrl).getQueryParameter("id") ?: "com.fersaiyan.cyanbridge"
+                val id = Uri.parse(httpsUrl).getQueryParameter("id") ?: context.packageName
                 "market://details?id=$id"
             }
             httpsUrl.startsWith("market://") -> httpsUrl

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">CyanBridge</string>
+    <string name="app_name">LensLink</string>
     <string name="language_system_default">Системный язык</string>
     <string name="language_selection_title">Выберите язык приложения</string>
     <string name="action_cancel">Отмена</string>
@@ -20,21 +20,21 @@
     <string name="walking_aid_not_connected">Walking Aid: Очки не подключены. Сначала подключите очки.</string>
     <string name="walking_aid_meeting_active">Walking Aid: Идет запись встречи. Остановите запись перед включением Walking Aid.</string>
     <string name="meta_diagnostics_title">Диагностика Meta Ray-Ban</string>
-    <string name="meta_diagnostics_description">CyanBridge соберёт последнее состояние Meta DAT, ошибки, сведения об устройстве и отфильтрованные записи logcat для расследования проблемы.</string>
+    <string name="meta_diagnostics_description">LensLink соберёт последнее состояние Meta DAT, ошибки, сведения об устройстве и отфильтрованные записи logcat для расследования проблемы.</string>
     <string name="nav_transcriptions_recordings">Медиа</string>
     <string name="text_10">Сопряжение по BT</string>
     <string name="text_11">Зарегистрировать обработчик отчётов</string>
     <string name="text_16">Вывести информацию об OTA-сервере</string>
     <string name="text_17">Проверить OTA в режиме pull (writeIpToSoc)</string>
 
-    <string name="battery_opt_title">Не закрывать CyanBridge</string>
+    <string name="battery_opt_title">Не закрывать LensLink</string>
     <string name="battery_opt_not_supported">Настройки оптимизации батареи недоступны в этой версии Android.</string>
     <string name="battery_opt_cant_open_settings">Не удалось открыть настройки на этом устройстве.</string>
 
 
 
     <string name="onboarding_accessibility_disclosure_title">Информация о доступе к специальным возможностям</string>
-    <string name="onboarding_accessibility_disclosure_body">У CyanBridge нет собственной службы специальных возможностей. Память экрана и локальный агент работают через Tasker и AutoInput: служба специальных возможностей AutoInput читает текст и структуру интерфейса приложения на экране и позволяет локальному агенту нажимать, вводить текст, прокручивать и перемещаться по экрану от вашего имени. Специальные возможности AutoInput включаете вы сами; CyanBridge никогда не включает их. Содержимое экрана хранится локально для функции памяти экрана. Когда вы просите локального агента что-то сделать, текущее содержимое экрана может обрабатываться выбранным вами поставщиком ИИ, включая облачного поставщика, если вы его выбрали. Снимки экрана необязательны и по умолчанию выключены. Они включаются в профиле Tasker CyanBridge Local Agent; после этого каждый снимок для планирования отправляется выбранному планировщику, в том числе облачному или Pro. Приложения, заблокированные в Tasker, пропускаются. Вы можете в любой момент отключить специальные возможности AutoInput, память экрана или локального агента.</string>
+    <string name="onboarding_accessibility_disclosure_body">У LensLink нет собственной службы специальных возможностей. Память экрана и локальный агент работают через Tasker и AutoInput: служба специальных возможностей AutoInput читает текст и структуру интерфейса приложения на экране и позволяет локальному агенту нажимать, вводить текст, прокручивать и перемещаться по экрану от вашего имени. Специальные возможности AutoInput включаете вы сами; LensLink никогда не включает их. Содержимое экрана хранится локально для функции памяти экрана. Когда вы просите локального агента что-то сделать, текущее содержимое экрана может обрабатываться выбранным вами поставщиком ИИ, включая облачного поставщика, если вы его выбрали. Снимки экрана необязательны и по умолчанию выключены. Они включаются в профиле Tasker LensLink Local Agent; после этого каждый снимок для планирования отправляется выбранному планировщику, в том числе облачному или Pro. Приложения, заблокированные в Tasker, пропускаются. Вы можете в любой момент отключить специальные возможности AutoInput, память экрана или локального агента.</string>
     <string name="meta_pairing_title">Сопрячь очки Meta</string>
 
 
@@ -47,8 +47,8 @@
     <string name="donation_intro_open_button">Открыть форму оплаты Asaas</string>
     <string name="meta_registration_channel_name">Подключение очков Meta</string>
     <string name="meta_registration_lost_title">Очки Meta отключены</string>
-    <string name="meta_registration_lost_dev_mode_text">CyanBridge больше не подключён в Meta AI. Вероятно, режим разработчика был выключен. Включите его снова в Meta AI, затем зарегистрируйте CyanBridge снова.</string>
-    <string name="meta_registration_lost_invite_text">CyanBridge больше не подключён в Meta AI. Оставьте режим разработчика выключенным и зарегистрируйте CyanBridge снова.</string>
+    <string name="meta_registration_lost_dev_mode_text">LensLink больше не подключён в Meta AI. Вероятно, режим разработчика был выключен. Включите его снова в Meta AI, затем зарегистрируйте LensLink снова.</string>
+    <string name="meta_registration_lost_invite_text">LensLink больше не подключён в Meta AI. Оставьте режим разработчика выключенным и зарегистрируйте LensLink снова.</string>
     <string name="meta_registration_register_again">Зарегистрировать снова</string>
     <string name="voice_profile_status_none">Не настроен.</string>
     <string name="voice_profile_status_enrolled">Настроен %1$s.</string>
@@ -59,7 +59,7 @@
     <string name="voice_profile_delete_body">С этого телефона будут удалены записанные фразы и шаблоны вашего голоса.</string>
     <string name="voice_profile_delete_confirm">Удалить</string>
     <string name="plugin_voices_section">Голоса</string>
-    <string name="plugin_voice_profile_hint">Настройте голосовой профиль, чтобы CyanBridge отличал ваш голос от голосов других людей.</string>
+    <string name="plugin_voice_profile_hint">Настройте голосовой профиль, чтобы LensLink отличал ваш голос от голосов других людей.</string>
     <string name="plugin_voice_profile_setup">Настроить голосовой профиль</string>
     <string name="translator_own_voice_note">Ваш собственный голос не переводится.</string>
     <string name="captions_own_voice_note">Ваш собственный голос не попадает в субтитры.</string>

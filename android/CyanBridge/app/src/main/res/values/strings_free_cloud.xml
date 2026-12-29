@@ -8,5 +8,5 @@
     <string name="free_cloud_offer_qwen">Download Qwen 0.8B (smaller, %1$s GB)</string>
     <string name="free_cloud_offer_trial">Start the 30-day free trial</string>
     <string name="free_cloud_offer_later">Later</string>
-    <string name="relay_free_cloud_daily_limit">You\'ve used today\'s %1$d free cloud answers. Download a local model in CyanBridge to keep asking for free, or start the free trial.</string>
+    <string name="relay_free_cloud_daily_limit">You\'ve used today\'s %1$d free cloud answers. Download a local model in LensLink to keep asking for free, or start the free trial.</string>
 </resources>

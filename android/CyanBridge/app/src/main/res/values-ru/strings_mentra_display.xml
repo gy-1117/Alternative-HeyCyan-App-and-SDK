@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">Очистить дисплей</string>
     <string name="mentra_display_forward_notifications_on">Уведомления пересылаются</string>
     <string name="mentra_display_forward_notifications_off">Пересылать уведомления</string>
-    <string name="mentra_display_test_text">CyanBridge подключён к %1$s.\nЗдесь появляются ответы ассистента и уведомления.</string>
-    <string name="mentra_display_notification_access_needed">Разрешите CyanBridge доступ к уведомлениям, чтобы пересылать уведомления телефона на %1$s.</string>
+    <string name="mentra_display_test_text">LensLink подключён к %1$s.\nЗдесь появляются ответы ассистента и уведомления.</string>
+    <string name="mentra_display_notification_access_needed">Разрешите LensLink доступ к уведомлениям, чтобы пересылать уведомления телефона на %1$s.</string>
 </resources>

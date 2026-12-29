@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">Очки не успели включить камеру. Проверьте их заряд и повторите.</string>
     <string name="i18n_ios_live_video_error_interrupted">Видео остановилось: очки отключились или понадобились для другой задачи.</string>
     <string name="i18n_ios_live_video_error_no_video">Видео с очков не пришло. Будьте рядом с ними и повторите.</string>
-    <string name="i18n_ios_live_video_local_network">Разрешите CyanBridge доступ к локальной сети: Настройки iPhone, Конфиденциальность и безопасность, Локальная сеть.</string>
+    <string name="i18n_ios_live_video_local_network">Разрешите LensLink доступ к локальной сети: Настройки iPhone, Конфиденциальность и безопасность, Локальная сеть.</string>
     <string name="i18n_ios_live_video_no_mobile_data">На этом iPhone сейчас нет мобильных данных, поэтому онлайн-функции не работают, пока идёт видео.</string>
     <string name="i18n_ios_live_video_used_by_live">Это видео использует Gemini Live.</string>
     <string name="i18n_ios_live_video_picture">Видео с очков в реальном времени</string>

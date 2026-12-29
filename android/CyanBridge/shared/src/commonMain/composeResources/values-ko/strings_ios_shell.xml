@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">안경의 설정을 읽을 수 없습니다.</string>
     <string name="ios_shell_live_walking_aid">걷기 보조가 실행 중일 때는 Gemini Live가 꺼집니다.</string>
     <string name="ios_shell_update_title">업데이트 가능</string>
-    <string name="ios_shell_update_message">App Store에 CyanBridge %1$s 버전이 있습니다. 현재 버전은 %2$s입니다.</string>
+    <string name="ios_shell_update_message">App Store에 LensLink %1$s 버전이 있습니다. 현재 버전은 %2$s입니다.</string>
     <string name="ios_shell_update_open">App Store 열기</string>
     <string name="ios_shell_update_later">나중에</string>
     <string name="ios_shell_faq_local_models">설정에서 로컬 모델 구성을 누르고 모델을 선택해 이 iPhone에 다운로드하세요.</string>

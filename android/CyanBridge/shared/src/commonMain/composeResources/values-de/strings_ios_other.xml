@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">Die Antworten des Assistenten erscheinen auf der Brille.</string>
     <string name="ios_other_display_show_test">Testtext anzeigen</string>
     <string name="ios_other_display_clear">Anzeige leeren</string>
-    <string name="ios_other_display_test_text">CyanBridge ist mit %1$s verbunden. Die Antworten des Assistenten erscheinen hier.</string>
+    <string name="ios_other_display_test_text">LensLink ist mit %1$s verbunden. Die Antworten des Assistenten erscheinen hier.</string>
 </resources>

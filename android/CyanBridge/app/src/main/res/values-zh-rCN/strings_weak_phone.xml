@@ -8,6 +8,6 @@
     <string name="weak_phone_use_local">仍然使用手机上的 AI</string>
     <string name="weak_phone_settings_times">在这里，手机上的 AI 回答一个问题大约需要 %1$d 秒，需要照片时大约需要 %2$d 秒。</string>
     <string name="weak_phone_settings_cloud_desc">每天 %1$d 个免费问题，以及 Gemini Live。用完后由手机上的 AI 回答。</string>
-    <string name="weak_phone_notification_text">点按以选择 CyanBridge 如何回答眼镜提出的问题。</string>
+    <string name="weak_phone_notification_text">点按以选择 LensLink 如何回答眼镜提出的问题。</string>
     <string name="relay_free_cloud_limit_local">你今天的 %1$d 次免费云端回答已用完。再问一次，手机上的 AI 就会回答。</string>
 </resources>

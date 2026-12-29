@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">어시스턴트의 답변이 안경에 표시됩니다.</string>
     <string name="ios_other_display_show_test">테스트 텍스트 표시</string>
     <string name="ios_other_display_clear">화면 지우기</string>
-    <string name="ios_other_display_test_text">CyanBridge가 %1$s에 연결되었습니다. 어시스턴트의 답변이 여기에 표시됩니다.</string>
+    <string name="ios_other_display_test_text">LensLink가 %1$s에 연결되었습니다. 어시스턴트의 답변이 여기에 표시됩니다.</string>
 </resources>

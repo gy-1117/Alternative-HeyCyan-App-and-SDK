@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">활성화하지 못했어요</string>
     <string name="ios_heycyan_failed_message">안경이 활성화를 받아들이지 않았어요. iPhone의 날짜와 시간이 자동으로 설정되는지 확인하고, 안경을 다시 연결해 시도하세요.</string>
     <string name="ios_heycyan_unavailable_title">안경을 온라인으로 활성화해야 해요</string>
-    <string name="ios_heycyan_unavailable_message">이 안경은 온라인으로 활성화하기 전까지 사진, 동영상, 미디어 동기화를 막아요. 이 버전의 CyanBridge에서는 활성화할 수 없어요. Bluetooth 오디오는 계속 사용할 수 있어요.</string>
+    <string name="ios_heycyan_unavailable_message">이 안경은 온라인으로 활성화하기 전까지 사진, 동영상, 미디어 동기화를 막아요. 이 버전의 LensLink에서는 활성화할 수 없어요. Bluetooth 오디오는 계속 사용할 수 있어요.</string>
     <string name="ios_heycyan_no_address_message">이 안경은 온라인 활성화가 필요하지만 필요한 Bluetooth 주소를 알려주지 않았어요. 안경을 다시 시작하고 연결한 뒤 다시 시도하세요.</string>
     <string name="ios_heycyan_connection_title">활성화를 마치지 못했어요</string>
     <string name="ios_heycyan_connection_message">인터넷 연결을 확인하고 안경을 가까이 둔 채 다시 연결해 시도하세요.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">미디어 동기화 중이에요. 끝난 뒤 다시 물어보세요.</string>
     <string name="ios_heycyan_service_title">%1$s 안경인 것 같아요</string>
     <string name="ios_heycyan_service_unknown_title">HeyCyan 안경이 아니에요</string>
-    <string name="ios_heycyan_service_reason">HeyCyan으로 설정되어 있지만 HeyCyan 안경의 Bluetooth 서비스가 없어서 CyanBridge의 명령을 무시해요.</string>
+    <string name="ios_heycyan_service_reason">HeyCyan으로 설정되어 있지만 HeyCyan 안경의 Bluetooth 서비스가 없어서 LensLink의 명령을 무시해요.</string>
     <string name="ios_heycyan_service_switch_message">동기화하려면 %1$s(으)로 바꾸세요.</string>
     <string name="ios_heycyan_service_switch">%1$s(으)로 바꾸기</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge가 아직 이 모델을 인식하지 못해 미디어 동기화를 사용할 수 없어요.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink가 아직 이 모델을 인식하지 못해 미디어 동기화를 사용할 수 없어요.</string>
     <string name="ios_heycyan_not_now">나중에</string>
     <string name="ios_heycyan_ok">확인</string>
     <string name="ios_heycyan_live_connect">먼저 HeyCyan 안경을 연결하세요.</string>
-    <string name="ios_heycyan_live_foreground">동영상을 시작하려면 CyanBridge를 화면에 열어 두세요.</string>
+    <string name="ios_heycyan_live_foreground">동영상을 시작하려면 LensLink를 화면에 열어 두세요.</string>
     <string name="ios_heycyan_live_no_hotspot">안경이 동영상용 Wi-Fi를 켜지 않았어요. 다시 시작한 뒤 시도하세요.</string>
     <string name="ios_heycyan_live_join_failed">iPhone이 안경의 Wi-Fi %1$s에 연결하지 못했어요. iPhone의 요청을 수락하고 다시 시도하세요.</string>
     <string name="ios_heycyan_live_lost">안경과의 연결이 끊겼어요.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">안경 배터리가 부족해서 동기화할 수 없어요(30% 이하). 충전한 뒤 다시 동기화하세요.</string>
     <string name="ios_heycyan_moyoung_busy">안경이 아직 작업 중이에요. 동기화 후에는 최대 1분이 걸려요. 잠시 기다린 뒤 다시 시도하세요.</string>
     <string name="ios_heycyan_moyoung_phone_full">휴대전화 저장 공간이 거의 없어서 동기화를 멈췄어요. 나머지 파일은 안경에 그대로 있어요. 공간을 확보한 뒤 다시 동기화하세요.</string>
-    <string name="ios_heycyan_moyoung_not_stored">다운로드했지만 저장하지 못했어요: %1$s. CyanBridge가 사본을 보관하고 다음 동기화 때 다시 시도해요.</string>
+    <string name="ios_heycyan_moyoung_not_stored">다운로드했지만 저장하지 못했어요: %1$s. LensLink가 사본을 보관하고 다음 동기화 때 다시 시도해요.</string>
 </resources>

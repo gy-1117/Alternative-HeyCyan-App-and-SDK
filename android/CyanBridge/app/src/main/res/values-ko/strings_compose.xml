@@ -25,7 +25,7 @@
     <string name="compose_local_agent_provider_description">AI 제공자와 로컬 모델 설정은 설정에서 관리합니다.</string>
     <string name="compose_open_settings">설정 열기</string>
     <string name="compose_local_agent_screenshot_planning">스크린샷 계획</string>
-    <string name="compose_local_agent_screenshot_description">스크린샷은 기본적으로 꺼져 있습니다. 플래너가 화면을 보게 하려면 CyanBridge Local Agent Tasker 프로필에서 Tasker 변수 CB_LocalAgentScreenshot을 1로 설정하세요. 그러면 Tasker가 관찰할 때마다 스크린샷을 보내고, CyanBridge는 계획 단계가 끝나면 이를 삭제합니다. 클라우드 또는 Pro 플래너를 사용하면 스크린샷이 해당 제공업체로 전송됩니다.</string>
+    <string name="compose_local_agent_screenshot_description">스크린샷은 기본적으로 꺼져 있습니다. 플래너가 화면을 보게 하려면 LensLink Local Agent Tasker 프로필에서 Tasker 변수 CB_LocalAgentScreenshot을 1로 설정하세요. 그러면 Tasker가 관찰할 때마다 스크린샷을 보내고, LensLink는 계획 단계가 끝나면 이를 삭제합니다. 클라우드 또는 Pro 플래너를 사용하면 스크린샷이 해당 제공업체로 전송됩니다.</string>
     <string name="compose_local_agent_screenshot_status">스크린샷 상태: %1$s</string>
     <string name="compose_local_agent_runtime_safety">런타임 및 안전</string>
     <string name="compose_local_agent_runtime_description">에이전트는 접근 가능한 앱 UI를 확인하고 탭, 입력, 양식 제출, 스크롤 및 앱 열기를 수행할 수 있습니다. 통화, SMS 및 이메일은 기본 다이얼러나 작성기를 열며 기본 승인 정책에서 고위험 작업으로 처리됩니다. 휴대전화가 잠겨 있거나 비활성 상태이면 휴대전화 제어와 스크린샷 계획이 중지됩니다.</string>
@@ -48,7 +48,7 @@
     <string name="compose_grant_access">액세스 허용</string>
     <string name="compose_shizuku_status">Shizuku 상태: %1$s</string>
     <string name="compose_local_agent_notification">알림 소리 내어 읽기</string>
-    <string name="compose_local_agent_notification_description">Android 알림 액세스를 사용하면 휴대전화가 잠금 해제된 동안 수신된 WhatsApp 알림 텍스트를 CyanBridge가 소리 내어 읽을 수 있습니다. WhatsApp 데이터베이스를 읽거나 휴대전화가 잠긴 동안 알림을 말하지 않습니다.</string>
+    <string name="compose_local_agent_notification_description">Android 알림 액세스를 사용하면 휴대전화가 잠금 해제된 동안 수신된 WhatsApp 알림 텍스트를 LensLink가 소리 내어 읽을 수 있습니다. WhatsApp 데이터베이스를 읽거나 휴대전화가 잠긴 동안 알림을 말하지 않습니다.</string>
     <string name="compose_notification_access">알림 액세스</string>
     <string name="compose_read_whatsapp_aloud">WhatsApp 알림 소리 내어 읽기</string>
     <string name="compose_action_status">상태</string>

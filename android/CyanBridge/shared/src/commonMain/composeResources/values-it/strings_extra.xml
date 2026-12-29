@@ -151,7 +151,7 @@
     <string name="media_empty">Nessuna foto o video sincronizzato.</string>
     <string name="media_video">Video</string>
     <string name="media_selected_content_description">Selezionato</string>
-    <string name="media_folder_hint">File scaricati da CyanBridge</string>
+    <string name="media_folder_hint">File scaricati da LensLink</string>
 
     <string name="sync_flow_title">Scegli flusso di sincronizzazione</string>
     <string name="device_class_heycyan">HeyCyan</string>
@@ -199,7 +199,7 @@
     <string name="publish_submit">Invia plugin</string>
 
     <string name="pro_subscription_title">Abbonamento Pro</string>
-    <string name="pro_intro">Usa CyanBridge gratuitamente con i modelli locali. Pro è opzionale: IA cloud, suoni e parole di attivazione personalizzati per gli occhiali.</string>
+    <string name="pro_intro">Usa LensLink gratuitamente con i modelli locali. Pro è opzionale: IA cloud, suoni e parole di attivazione personalizzati per gli occhiali.</string>
     <string name="pro_choose_plan">Scegli un piano</string>
     <string name="pro_google_play_price">Google Play: %1$s</string>
     <string name="pro_google_play_checkout_price">Il prezzo Google Play viene mostrato al checkout</string>
@@ -354,7 +354,7 @@
     <string name="dashboard_meizu_title">Meizu MYVU / Star Air</string>
     <string name="dashboard_protocol">Protocollo: %1$s</string>
     <string name="dashboard_device">Dispositivo: %1$s</string>
-    <string name="dashboard_meizu_description">MYVU usa il proprio scambio chiavi BLE e un relay RFCOMM. Associalo prima nelle impostazioni Bluetooth Android, quindi forza l'arresto dell'app MYVU ufficiale mentre usi CyanBridge.</string>
+    <string name="dashboard_meizu_description">MYVU usa il proprio scambio chiavi BLE e un relay RFCOMM. Associalo prima nelle impostazioni Bluetooth Android, quindi forza l'arresto dell'app MYVU ufficiale mentre usi LensLink.</string>
     <string name="dashboard_connect">Connetti</string>
     <string name="dashboard_test_notification">Prova notifica</string>
     <string name="dashboard_show_text">Mostra testo</string>
@@ -398,12 +398,12 @@
     <string name="dashboard_ota_source_body_one">Usa solo file creati per questo modello di occhiali. Con entrambi, il chip della fotocamera va per primo; se fallisce, il chip Bluetooth non viene modificato.</string>
     <string name="dashboard_ota_acknowledge">Ho verificato che questa immagine corrisponde al modello degli occhiali e al chip di destinazione.</string>
     <string name="dashboard_request_patch">Richiedi patch firmware</string>
-    <string name="dashboard_patch_body_one">CyanBridge scarica solo firmware patchato creato dalla versione esatta comunicata da ogni chip di destinazione. Lo sviluppatore non puo verificare quali versioni dei chip Wi-Fi e Bluetooth siano compatibili, quindi non vengono mai offerte versioni miste o non verificate.</string>
+    <string name="dashboard_patch_body_one">LensLink scarica solo firmware patchato creato dalla versione esatta comunicata da ogni chip di destinazione. Lo sviluppatore non puo verificare quali versioni dei chip Wi-Fi e Bluetooth siano compatibili, quindi non vengono mai offerte versioni miste o non verificate.</string>
     <string name="dashboard_patch_body_two">Alcune versioni vecchie o molto recenti potrebbero non essere ancora disponibili. Invia una richiesta per questa versione esatta e lo sviluppatore ti contattera all'e-mail seguente, probabilmente entro 48 ore.</string>
     <string name="dashboard_requested">Richiesto: %1$s\nHardware: %2$s\nFirmware: %3$s</string>
     <string name="dashboard_contact_email">E-mail di contatto</string>
     <string name="dashboard_valid_email">Inserisci un indirizzo e-mail valido</string>
-    <string name="dashboard_email_supporting">Dettagli versione e diagnostica OTA saranno inviati a CyanBridge.</string>
+    <string name="dashboard_email_supporting">Dettagli versione e diagnostica OTA saranno inviati a LensLink.</string>
     <string name="dashboard_sending">Invio...</string>
     <string name="dashboard_send_request">Invia richiesta</string>
     <string name="dashboard_ota_done">Fatto</string>
@@ -415,7 +415,7 @@
     <string name="sync_flow_official_title">Flusso app HeyCyan</string>
     <string name="sync_flow_official_description">Sincronizzazione BLE + P2P rigorosa come il provider</string>
     <string name="sync_flow_custom_title">Flusso personalizzato</string>
-    <string name="sync_flow_custom_description">Resolver CyanBridge: prima l'IP segnalato dagli occhiali, poi gli indirizzi Wi-Fi Direct abituali</string>
+    <string name="sync_flow_custom_description">Resolver LensLink: prima l'IP segnalato dagli occhiali, poi gli indirizzi Wi-Fi Direct abituali</string>
     <string name="sync_flow_adaptive_title">Flusso adattivo</string>
     <string name="sync_flow_adaptive_description">Ripristino a checkpoint che impara il percorso affidabile per questo telefono e questi occhiali; se l'IP segnalato non risponde, scansiona la rete Wi-Fi Direct e ricorda l'indirizzo</string>
     <string name="sync_flow_hotspot_title">Flusso hotspot</string>
@@ -472,8 +472,8 @@
     <string name="settings_voice_filter_unfiltered">Le domande inviate a Tasker o all’assistente del telefono non vengono verificate.</string>
     <string name="settings_voice_filter">Rispondi solo alla mia voce</string>
     <string name="voice_enroll_agree_record">Accetta e registra</string>
-    <string name="voice_enroll_title">Insegna la tua voce a CyanBridge</string>
-    <string name="voice_enroll_desc">Pronuncia tre frasi brevi perché CyanBridge risponda solo alla tua voce.</string>
+    <string name="voice_enroll_title">Insegna la tua voce a LensLink</string>
+    <string name="voice_enroll_desc">Pronuncia tre frasi brevi perché LensLink risponda solo alla tua voce.</string>
     <string name="voice_enroll_privacy">Il tuo profilo vocale è un dato biometrico. Resta su questo telefono e puoi eliminarlo nelle Impostazioni.</string>
     <string name="voice_enroll_mic_grant">Consenti microfono</string>
     <string name="voice_enroll_phrase_progress">Frase %1$d di %2$d</string>
@@ -485,7 +485,7 @@
     <string name="voice_enroll_retry_clipped">Troppo forte. Riprova parlando un po’ più piano.</string>
     <string name="voice_enroll_retry_inconsistent">Questa suonava diversa. Ripetila in un posto tranquillo.</string>
     <string name="voice_enroll_error">Registrazione non riuscita: %1$s</string>
-    <string name="voice_enroll_done_ready">Fatto. Ora CyanBridge risponde solo alla tua voce.</string>
+    <string name="voice_enroll_done_ready">Fatto. Ora LensLink risponde solo alla tua voce.</string>
     <string name="voice_enroll_done_pending">Salvato. Il riconoscimento della voce parte quando il modello vocale è installato.</string>
     <string name="voice_enroll_skip">Salta</string>
     <string name="voice_enroll_continue">Continua</string>
@@ -508,7 +508,7 @@
     <string name="notes_save">Salva</string>
     <string name="notes_new_title">Nuova nota</string>
     <string name="notes_edit_title">Modifica nota</string>
-    <string name="notes_source_app">Creata in CyanBridge</string>
+    <string name="notes_source_app">Creata in LensLink</string>
     <string name="notes_source_meeting">Riepilogo di riunione o trascrizione</string>
     <string name="notes_source_obsidian">Salvata in Obsidian</string>
     <string name="action_copy">Copia</string>

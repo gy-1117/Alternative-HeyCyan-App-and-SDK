@@ -8,14 +8,14 @@
     <string name="family_ota_camera">Camera firmware %1$s</string>
     <string name="family_ota_camera_chip">Camera chip %1$s · firmware %2$s</string>
     <string name="family_ota_unknown">unknown</string>
-    <string name="family_ota_warning">Keep the glasses switched on, out of the case and next to the phone until the update finishes. Do not turn them off or close CyanBridge. The battery must be at least %1$s.</string>
+    <string name="family_ota_warning">Keep the glasses switched on, out of the case and next to the phone until the update finishes. Do not turn them off or close LensLink. The battery must be at least %1$s.</string>
     <string name="family_ota_check">Check for updates</string>
     <string name="family_ota_install_official">Update to %1$s</string>
     <string name="family_ota_install_file">Install a firmware file</string>
-    <string name="family_ota_official_unavailable_tunebuds">Official TuneBuds updates are not available in CyanBridge: the vendor's update server needs a project number the glasses do not report. You can install the firmware file from the CyanBridge email.</string>
+    <string name="family_ota_official_unavailable_tunebuds">Official TuneBuds updates are not available in LensLink: the vendor's update server needs a project number the glasses do not report. You can install the firmware file from the LensLink email.</string>
     <string name="family_ota_up_to_date">These glasses have the latest official firmware.</string>
     <string name="family_ota_update_available">Official firmware %1$s is available.</string>
-    <string name="family_ota_wifi_part_note">The vendor's package also updates the camera (Wi-Fi) chip. CyanBridge installs only the Bluetooth part; the camera keeps its current firmware.</string>
+    <string name="family_ota_wifi_part_note">The vendor's package also updates the camera (Wi-Fi) chip. LensLink installs only the Bluetooth part; the camera keeps its current firmware.</string>
     <string name="family_ota_stage_checking">Checking for updates…</string>
     <string name="family_ota_stage_preparing">Preparing the update…</string>
     <string name="family_ota_stage_downloading">Downloading the firmware…</string>
@@ -30,11 +30,11 @@
     <string name="family_ota_blocked_busy">Stop the media sync or live preview first.</string>
     <string name="family_ota_blocked_audio">Wait until the voice question, Gemini Live or recording ends.</string>
     <string name="family_ota_confirm_title">Before you update</string>
-    <string name="family_ota_confirm_file_eyevue">Pick a .ufw file or the .zip from the CyanBridge firmware email. CyanBridge checks the file and that it is for this glasses model before sending anything.</string>
-    <string name="family_ota_confirm_file_tunebuds">Pick the .zip from the CyanBridge firmware email. CyanBridge checks the file and that it was built for the firmware these glasses run before sending anything.</string>
-    <string name="family_ota_confirm_official">CyanBridge downloads firmware %1$s from the EyeVue update server, checks its size, checksum and model, and installs it.</string>
+    <string name="family_ota_confirm_file_eyevue">Pick a .ufw file or the .zip from the LensLink firmware email. LensLink checks the file and that it is for this glasses model before sending anything.</string>
+    <string name="family_ota_confirm_file_tunebuds">Pick the .zip from the LensLink firmware email. LensLink checks the file and that it was built for the firmware these glasses run before sending anything.</string>
+    <string name="family_ota_confirm_official">LensLink downloads firmware %1$s from the EyeVue update server, checks its size, checksum and model, and installs it.</string>
     <string name="family_ota_acknowledge">I understand that a failed update can leave the glasses unusable until the firmware is installed again.</string>
     <string name="family_ota_continue">Continue</string>
     <string name="family_ota_dismiss">Dismiss</string>
-    <string name="family_ota_recovery">If the glasses stop responding: charge them, reconnect them in CyanBridge and install the same firmware again.</string>
+    <string name="family_ota_recovery">If the glasses stop responding: charge them, reconnect them in LensLink and install the same firmware again.</string>
 </resources>

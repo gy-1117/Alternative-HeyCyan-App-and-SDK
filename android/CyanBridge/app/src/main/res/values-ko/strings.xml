@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">CyanBridge</string>
+    <string name="app_name">LensLink</string>
     <string name="language_system_default">시스템 기본값</string>
     <string name="language_selection_title">앱 언어 선택</string>
     <string name="action_cancel">취소</string>
@@ -10,7 +10,7 @@
     <string name="text_16">OTA 서버 정보 내보내기</string>
     <string name="text_17">풀 모드 OTA 테스트 (writeIpToSoc)</string>
 
-    <string name="battery_opt_title">CyanBridge 계속 실행</string>
+    <string name="battery_opt_title">LensLink 계속 실행</string>
     <string name="battery_opt_not_supported">이 Android 버전에서는 배터리 최적화 설정을 사용할 수 없습니다.</string>
     <string name="battery_opt_cant_open_settings">이 기기에서 설정을 열 수 없습니다.</string>
 
@@ -20,9 +20,9 @@
 
 
     <string name="onboarding_accessibility_disclosure_title">접근성 액세스 안내</string>
-    <string name="onboarding_accessibility_disclosure_body">CyanBridge에는 자체 접근성 서비스가 없습니다. 화면 기억과 로컬 에이전트는 Tasker와 AutoInput을 통해 작동합니다. AutoInput의 접근성 서비스가 화면에 표시된 앱의 텍스트와 인터페이스 구조를 읽고, 로컬 에이전트가 사용자를 대신해 탭하고, 입력하고, 스크롤하고, 탐색하도록 합니다. AutoInput 접근성은 사용자가 직접 활성화하며 CyanBridge는 절대 자동으로 켜지 않습니다. 화면 콘텐츠는 화면 기억을 위해 로컬에 저장됩니다. 로컬 에이전트에 작업을 요청하면 현재 화면 콘텐츠가 선택한 AI 제공업체에서 처리될 수 있으며, 클라우드 제공업체를 선택한 경우 해당 업체가 포함될 수 있습니다. 스크린샷은 선택 사항이며 기본적으로 꺼져 있습니다. CyanBridge Local Agent Tasker 프로필에서 켤 수 있으며, 켠 뒤에는 각 계획 스크린샷이 선택한 플래너로 전송됩니다. 클라우드 또는 Pro 플래너도 포함됩니다. Tasker에서 차단한 앱은 건너뜁니다. 언제든지 AutoInput 접근성, 화면 기억 또는 로컬 에이전트를 끌 수 있습니다.</string>
+    <string name="onboarding_accessibility_disclosure_body">LensLink에는 자체 접근성 서비스가 없습니다. 화면 기억과 로컬 에이전트는 Tasker와 AutoInput을 통해 작동합니다. AutoInput의 접근성 서비스가 화면에 표시된 앱의 텍스트와 인터페이스 구조를 읽고, 로컬 에이전트가 사용자를 대신해 탭하고, 입력하고, 스크롤하고, 탐색하도록 합니다. AutoInput 접근성은 사용자가 직접 활성화하며 LensLink는 절대 자동으로 켜지 않습니다. 화면 콘텐츠는 화면 기억을 위해 로컬에 저장됩니다. 로컬 에이전트에 작업을 요청하면 현재 화면 콘텐츠가 선택한 AI 제공업체에서 처리될 수 있으며, 클라우드 제공업체를 선택한 경우 해당 업체가 포함될 수 있습니다. 스크린샷은 선택 사항이며 기본적으로 꺼져 있습니다. LensLink Local Agent Tasker 프로필에서 켤 수 있으며, 켠 뒤에는 각 계획 스크린샷이 선택한 플래너로 전송됩니다. 클라우드 또는 Pro 플래너도 포함됩니다. Tasker에서 차단한 앱은 건너뜁니다. 언제든지 AutoInput 접근성, 화면 기억 또는 로컬 에이전트를 끌 수 있습니다.</string>
     <string name="meta_diagnostics_title">Meta Ray-Ban 진단</string>
-    <string name="meta_diagnostics_description">문제 조사를 위해 CyanBridge가 최근 Meta DAT 상태, 오류, 기기 세부 정보 및 필터링된 logcat 항목을 수집합니다.</string>
+    <string name="meta_diagnostics_description">문제 조사를 위해 LensLink가 최근 Meta DAT 상태, 오류, 기기 세부 정보 및 필터링된 logcat 항목을 수집합니다.</string>
     <string name="meta_pairing_title">Meta 안경 페어링</string>
 
 
@@ -54,8 +54,8 @@
     <string name="walking_aid_meeting_active">걷기 보조: 회의 녹음이 활성화되어 있습니다. 걷기 보조를 사용 설정하기 전에 회의를 중지하세요.</string>
     <string name="meta_registration_channel_name">Meta 안경 연결</string>
     <string name="meta_registration_lost_title">Meta 안경 연결 끊김</string>
-    <string name="meta_registration_lost_dev_mode_text">CyanBridge가 더 이상 Meta AI에 연결되어 있지 않습니다. 개발자 모드가 꺼진 것 같습니다. Meta AI에서 다시 켠 다음 CyanBridge에서 다시 등록하세요.</string>
-    <string name="meta_registration_lost_invite_text">CyanBridge가 더 이상 Meta AI에 연결되어 있지 않습니다. 개발자 모드를 끈 상태로 두고 CyanBridge에서 다시 등록하세요.</string>
+    <string name="meta_registration_lost_dev_mode_text">LensLink가 더 이상 Meta AI에 연결되어 있지 않습니다. 개발자 모드가 꺼진 것 같습니다. Meta AI에서 다시 켠 다음 LensLink에서 다시 등록하세요.</string>
+    <string name="meta_registration_lost_invite_text">LensLink가 더 이상 Meta AI에 연결되어 있지 않습니다. 개발자 모드를 끈 상태로 두고 LensLink에서 다시 등록하세요.</string>
     <string name="meta_registration_register_again">다시 등록</string>
     <string name="voice_profile_status_none">설정되지 않음.</string>
     <string name="voice_profile_status_enrolled">%1$s에 설정됨.</string>
@@ -66,7 +66,7 @@
     <string name="voice_profile_delete_body">이 휴대폰에서 녹음한 문장과 음성 템플릿이 삭제됩니다.</string>
     <string name="voice_profile_delete_confirm">삭제</string>
     <string name="plugin_voices_section">목소리</string>
-    <string name="plugin_voice_profile_hint">음성 프로필을 설정하면 CyanBridge가 내 목소리와 다른 사람의 목소리를 구분합니다.</string>
+    <string name="plugin_voice_profile_hint">음성 프로필을 설정하면 LensLink가 내 목소리와 다른 사람의 목소리를 구분합니다.</string>
     <string name="plugin_voice_profile_setup">음성 프로필 설정</string>
     <string name="translator_own_voice_note">내 목소리는 번역하지 않습니다.</string>
     <string name="captions_own_voice_note">내 목소리는 자막으로 표시하지 않습니다.</string>

@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">Die Brille hat ihre Kamera nicht rechtzeitig gestartet. Prüfe ihren Akku und versuche es noch einmal.</string>
     <string name="i18n_ios_live_video_error_interrupted">Das Video wurde beendet, weil die Brille getrennt oder für etwas anderes gebraucht wurde.</string>
     <string name="i18n_ios_live_video_error_no_video">Von der Brille kam kein Video. Bleib in ihrer Nähe und versuche es noch einmal.</string>
-    <string name="i18n_ios_live_video_local_network">Erlaube CyanBridge den Zugriff auf das lokale Netzwerk in den iPhone-Einstellungen unter Datenschutz &amp; Sicherheit, Lokales Netzwerk.</string>
+    <string name="i18n_ios_live_video_local_network">Erlaube LensLink den Zugriff auf das lokale Netzwerk in den iPhone-Einstellungen unter Datenschutz &amp; Sicherheit, Lokales Netzwerk.</string>
     <string name="i18n_ios_live_video_no_mobile_data">Dieses iPhone hat gerade keine mobilen Daten. Online-Funktionen gehen erst wieder, wenn das Video endet.</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live verwendet dieses Video.</string>
     <string name="i18n_ios_live_video_picture">Live-Video von der Brille</string>

@@ -8,5 +8,5 @@
     <string name="free_cloud_offer_qwen">Qwen 0.8B 다운로드 (더 작음, %1$s GB)</string>
     <string name="free_cloud_offer_trial">30일 무료 체험 시작</string>
     <string name="free_cloud_offer_later">나중에</string>
-    <string name="relay_free_cloud_daily_limit">오늘 무료 클라우드 답변 %1$d회를 모두 사용했어요. CyanBridge에서 로컬 모델을 다운로드하면 계속 무료로 질문할 수 있고, 무료 체험을 시작할 수도 있어요.</string>
+    <string name="relay_free_cloud_daily_limit">오늘 무료 클라우드 답변 %1$d회를 모두 사용했어요. LensLink에서 로컬 모델을 다운로드하면 계속 무료로 질문할 수 있고, 무료 체험을 시작할 수도 있어요.</string>
 </resources>

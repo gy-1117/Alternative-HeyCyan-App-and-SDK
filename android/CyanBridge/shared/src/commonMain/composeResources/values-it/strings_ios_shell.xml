@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">Impossibile leggere le impostazioni degli occhiali.</string>
     <string name="ios_shell_live_walking_aid">Gemini Live è spento mentre l’Ausilio per la Camminata è attivo.</string>
     <string name="ios_shell_update_title">Aggiornamento disponibile</string>
-    <string name="ios_shell_update_message">CyanBridge %1$s è sull’App Store. Hai la versione %2$s.</string>
+    <string name="ios_shell_update_message">LensLink %1$s è sull’App Store. Hai la versione %2$s.</string>
     <string name="ios_shell_update_open">Apri l’App Store</string>
     <string name="ios_shell_update_later">Più tardi</string>
     <string name="ios_shell_faq_local_models">In Impostazioni, tocca Configura modelli locali, scegli un modello e scaricalo su questo iPhone.</string>

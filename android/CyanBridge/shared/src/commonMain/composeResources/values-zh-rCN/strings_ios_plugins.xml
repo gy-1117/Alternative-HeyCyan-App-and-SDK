@@ -15,18 +15,18 @@
     <string name="walk_said_photos_instead">视频无法使用。我改用照片，提醒会晚一些。</string>
     <string name="walk_said_not_connected">Walking Aid 已关闭：您的眼镜未连接。</string>
     <string name="walk_said_downloading">Walking Aid 还没准备好，正在下载。请几分钟后再试。</string>
-    <string name="walk_said_not_ready">Walking Aid 尚未准备好。请打开 CyanBridge 完成设置。</string>
+    <string name="walk_said_not_ready">Walking Aid 尚未准备好。请打开 LensLink 完成设置。</string>
     <string name="walk_said_failed">Walking Aid 因故障停止。请重新启动。</string>
     <string name="walk_said_no_camera">Walking Aid 无法启动：这副眼镜没有摄像头。</string>
     <string name="walk_said_meeting">录制会议时无法启动 Walking Aid。</string>
     <string name="ios_plugin_coming_soon">即将在 iPhone 上推出。</string>
     <string name="ios_meeting_paused">已暂停：其他应用或通话正在使用麦克风</string>
     <string name="ios_meeting_paused_title">会议录音已暂停</string>
-    <string name="ios_meeting_paused_body">打开 CyanBridge 继续录音。</string>
+    <string name="ios_meeting_paused_body">打开 LensLink 继续录音。</string>
     <string name="walk_starting">正在启动摄像头。能看到时我会告诉你。</string>
     <string name="walk_started">现在能看到了。Walking Aid 正在工作。</string>
-    <string name="walk_paused_locked">Walking Aid 已暂停，因为 CyanBridge 不在屏幕上。我现在无法提醒你。请解锁 iPhone 并打开 CyanBridge 继续。</string>
-    <string name="walk_open_app">请解锁 iPhone 并打开 CyanBridge 以启动 Walking Aid。</string>
+    <string name="walk_paused_locked">Walking Aid 已暂停，因为 LensLink 不在屏幕上。我现在无法提醒你。请解锁 iPhone 并打开 LensLink 继续。</string>
+    <string name="walk_open_app">请解锁 iPhone 并打开 LensLink 以启动 Walking Aid。</string>
     <string name="walk_downloaded">Walking Aid 已就绪，现在可以启动。</string>
     <string name="walk_download_failed">无法下载 Walking Aid。请检查网络连接后重试。</string>
     <string name="walk_model_title">物体检测器</string>
@@ -41,7 +41,7 @@
     <string name="walk_camera_photos">照片</string>
     <string name="walk_camera_video_help">实时视频能更早提醒你。iPhone 会加入眼镜的 Wi-Fi，iOS 可能会请你确认。</string>
     <string name="walk_camera_photos_help">每隔几秒拍一张照片。提醒会较晚，快速移动的物体可能会漏掉。</string>
-    <string name="walk_iphone_limits">只有当 CyanBridge 在屏幕上且 iPhone 已解锁时，Walking Aid 才会工作。看不到时它会告诉你。它不会通过深度检查台阶和路沿。它绝不能代替盲杖或导盲犬。</string>
+    <string name="walk_iphone_limits">只有当 LensLink 在屏幕上且 iPhone 已解锁时，Walking Aid 才会工作。看不到时它会告诉你。它不会通过深度检查台阶和路沿。它绝不能代替盲杖或导盲犬。</string>
     <string name="walk_sign_reader">朗读公交车标牌</string>
     <plurals name="walk_object_person"><item quantity="other">人</item></plurals>
     <plurals name="walk_object_bicycle"><item quantity="other">自行车</item></plurals>

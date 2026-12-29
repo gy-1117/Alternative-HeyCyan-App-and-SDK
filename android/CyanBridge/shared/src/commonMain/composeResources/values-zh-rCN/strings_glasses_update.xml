@@ -19,7 +19,7 @@
     <string name="glasses_update_done_detail">您的眼镜已是新版本。</string>
     <string name="glasses_update_unconfirmed_detail">眼镜已收到更新，但尚未报告新版本。请保持开机并重新连接以检查。</string>
     <string name="glasses_update_battery_low">请先将眼镜充电至至少 %1$s（当前 %2$s）。</string>
-    <string name="glasses_update_battery_unknown">CyanBridge 无法读取眼镜电量。更新需要至少 %1$s 的电量。</string>
+    <string name="glasses_update_battery_unknown">LensLink 无法读取眼镜电量。更新需要至少 %1$s 的电量。</string>
     <string name="glasses_update_failed_download">无法下载更新。请检查网络连接，然后重新连接眼镜再试。</string>
     <string name="glasses_update_failed_wifi_off">Wi-Fi 已关闭。请打开 Wi-Fi，然后重新连接眼镜再试。</string>
     <string name="glasses_update_failed_wifi">手机无法通过 Wi-Fi 连接到眼镜。请让眼镜靠近手机，然后重新连接再试。</string>

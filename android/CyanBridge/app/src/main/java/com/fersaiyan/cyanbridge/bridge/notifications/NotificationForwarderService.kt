@@ -6,6 +6,7 @@ import android.content.Context
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
 import android.util.Log
+import com.fersaiyan.cyanbridge.BuildConfig
 import com.fersaiyan.cyanbridge.bridge.core.GlassesBridge
 import com.fersaiyan.cyanbridge.agent.LocalAgentPrefs as AutomationPrefs
 import com.fersaiyan.cyanbridge.localagent.LocalAgentNotificationSpeaker
@@ -33,7 +34,7 @@ class NotificationForwarderService : NotificationListenerService() {
 
     companion object {
         private const val TAG = "NotificationForwarder"
-        private const val CYANBRIDGE_PACKAGE = "com.fersaiyan.cyanbridge"
+        private val CYANBRIDGE_PACKAGE = BuildConfig.APPLICATION_ID
 
         /** Global toggle — set from UI. */
         @Volatile

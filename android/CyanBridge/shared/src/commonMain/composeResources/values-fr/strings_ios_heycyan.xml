@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">Activation impossible</string>
     <string name="ios_heycyan_failed_message">Les lunettes n’ont pas accepté l’activation. Vérifiez que l’iPhone règle la date et l’heure automatiquement, reconnectez les lunettes et réessayez.</string>
     <string name="ios_heycyan_unavailable_title">Lunettes à activer en ligne</string>
-    <string name="ios_heycyan_unavailable_message">Ces lunettes bloquent les photos, la vidéo et la synchronisation tant qu’elles ne sont pas activées en ligne. L’activation n’est pas disponible dans cette version de CyanBridge. L’audio Bluetooth fonctionne toujours.</string>
+    <string name="ios_heycyan_unavailable_message">Ces lunettes bloquent les photos, la vidéo et la synchronisation tant qu’elles ne sont pas activées en ligne. L’activation n’est pas disponible dans cette version de LensLink. L’audio Bluetooth fonctionne toujours.</string>
     <string name="ios_heycyan_no_address_message">Ces lunettes doivent être activées en ligne, mais elles n’ont pas indiqué l’adresse Bluetooth nécessaire. Redémarrez-les, reconnectez-les et réessayez.</string>
     <string name="ios_heycyan_connection_title">Activation non terminée</string>
     <string name="ios_heycyan_connection_message">Vérifiez votre connexion internet, gardez les lunettes à proximité, reconnectez-les et réessayez.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">La synchronisation est en cours. Reposez la question quand elle sera terminée.</string>
     <string name="ios_heycyan_service_title">On dirait des lunettes %1$s</string>
     <string name="ios_heycyan_service_unknown_title">Ce ne sont pas des lunettes HeyCyan</string>
-    <string name="ios_heycyan_service_reason">Elles sont configurées comme HeyCyan, mais n’ont pas le service Bluetooth de ces lunettes : elles ignorent donc les commandes de CyanBridge.</string>
+    <string name="ios_heycyan_service_reason">Elles sont configurées comme HeyCyan, mais n’ont pas le service Bluetooth de ces lunettes : elles ignorent donc les commandes de LensLink.</string>
     <string name="ios_heycyan_service_switch_message">Passez à %1$s pour les synchroniser.</string>
     <string name="ios_heycyan_service_switch">Passer à %1$s</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge ne reconnaît pas encore ce modèle : la synchronisation ne fonctionnera pas.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink ne reconnaît pas encore ce modèle : la synchronisation ne fonctionnera pas.</string>
     <string name="ios_heycyan_not_now">Pas maintenant</string>
     <string name="ios_heycyan_ok">OK</string>
     <string name="ios_heycyan_live_connect">Connectez d’abord vos lunettes HeyCyan.</string>
-    <string name="ios_heycyan_live_foreground">Gardez CyanBridge ouvert à l’écran pour démarrer la vidéo.</string>
+    <string name="ios_heycyan_live_foreground">Gardez LensLink ouvert à l’écran pour démarrer la vidéo.</string>
     <string name="ios_heycyan_live_no_hotspot">Les lunettes n’ont pas démarré leur Wi-Fi vidéo. Redémarrez-les et réessayez.</string>
     <string name="ios_heycyan_live_join_failed">L’iPhone n’a pas pu rejoindre le Wi-Fi %1$s des lunettes. Acceptez la demande de l’iPhone et réessayez.</string>
     <string name="ios_heycyan_live_lost">La connexion aux lunettes a été perdue.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">La batterie des lunettes est trop faible pour synchroniser (30 % ou moins). Chargez-les, puis réessayez.</string>
     <string name="ios_heycyan_moyoung_busy">Les lunettes sont encore occupées. Après une synchronisation, il leur faut jusqu’à une minute. Attendez un instant, puis réessayez.</string>
     <string name="ios_heycyan_moyoung_phone_full">Votre téléphone est presque plein, la synchronisation s’est donc arrêtée. Les autres fichiers sont toujours sur les lunettes. Libérez de l’espace, puis réessayez.</string>
-    <string name="ios_heycyan_moyoung_not_stored">Téléchargé, mais pas enregistré : %1$s. CyanBridge garde une copie et réessaiera à la prochaine synchronisation.</string>
+    <string name="ios_heycyan_moyoung_not_stored">Téléchargé, mais pas enregistré : %1$s. LensLink garde une copie et réessaiera à la prochaine synchronisation.</string>
 </resources>

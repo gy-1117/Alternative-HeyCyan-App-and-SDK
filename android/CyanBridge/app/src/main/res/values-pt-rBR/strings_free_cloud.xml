@@ -8,5 +8,5 @@
     <string name="free_cloud_offer_qwen">Baixar Qwen 0.8B (menor, %1$s GB)</string>
     <string name="free_cloud_offer_trial">Começar o teste grátis de 30 dias</string>
     <string name="free_cloud_offer_later">Depois</string>
-    <string name="relay_free_cloud_daily_limit">Você usou as %1$d respostas grátis na nuvem de hoje. Baixe um modelo local no CyanBridge para continuar perguntando de graça, ou comece o teste grátis.</string>
+    <string name="relay_free_cloud_daily_limit">Você usou as %1$d respostas grátis na nuvem de hoje. Baixe um modelo local no LensLink para continuar perguntando de graça, ou comece o teste grátis.</string>
 </resources>

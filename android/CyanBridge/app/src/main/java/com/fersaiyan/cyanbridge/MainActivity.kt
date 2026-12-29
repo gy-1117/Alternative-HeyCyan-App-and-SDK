@@ -203,7 +203,7 @@ class MainActivity : AppCompatActivity() {
         private const val TAG = "MainActivity"
 
         /** The launcher icon: an alias of this Activity under the old launcher Activity's name, so pinned shortcuts keep working. */
-        private const val LAUNCHER_ALIAS = "com.fersaiyan.cyanbridge.ui.WelcomeActivity"
+        private const val LAUNCHER_ALIAS_SUFFIX = ".ui.WelcomeActivity"
         private var loggedLargeDataHandlerMethods = false
         /** Set once Settings were opened for a denied Bluetooth permission: coming back must not reopen them. */
         private var bluetoothSettingsOpened = false
@@ -1189,7 +1189,7 @@ class MainActivity : AppCompatActivity() {
      * old launcher Activity did), a route, or the glasses screen.
      */
     private fun openStartScreen(startIntent: Intent) {
-        if (startIntent.component?.className == LAUNCHER_ALIAS && WelcomeDestination.isNeeded(this)) {
+        if (startIntent.component?.className == packageName + LAUNCHER_ALIAS_SUFFIX && WelcomeDestination.isNeeded(this)) {
             navigator.startWithoutRoot(AppRoute.WELCOME.intent(this))
         } else {
             navigator.open(startIntent)

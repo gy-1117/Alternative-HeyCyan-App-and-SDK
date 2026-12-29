@@ -13,13 +13,13 @@
     <string name="fw_offer_failed_body">La mise à jour ne s\'est pas terminée. Gardez les lunettes chargées et près de votre téléphone, puis reconnectez-les pour réessayer.</string>
     <string name="fw_offer_ok">OK</string>
     <string name="fw_offer_sent_title">Mise à jour envoyée</string>
-    <string name="fw_offer_sent_body">Vos lunettes ont reçu la mise à jour et redémarrent. CyanBridge confirmera la nouvelle version à leur reconnexion.</string>
+    <string name="fw_offer_sent_body">Vos lunettes ont reçu la mise à jour et redémarrent. LensLink confirmera la nouvelle version à leur reconnexion.</string>
     <string name="fw_offer_battery_title">Chargez d\'abord vos lunettes</string>
-    <string name="fw_offer_battery_body">Vos lunettes sont à %1$d %%. La mise à jour demande au moins %2$d %%. CyanBridge la proposera de nouveau quand la batterie sera prête.</string>
-    <string name="fw_offer_battery_unknown_body">CyanBridge n\'a pas pu lire la batterie de vos lunettes. La mise à jour demande au moins %1$d %%. CyanBridge la proposera de nouveau quand la batterie sera prête.</string>
+    <string name="fw_offer_battery_body">Vos lunettes sont à %1$d %%. La mise à jour demande au moins %2$d %%. LensLink la proposera de nouveau quand la batterie sera prête.</string>
+    <string name="fw_offer_battery_unknown_body">LensLink n\'a pas pu lire la batterie de vos lunettes. La mise à jour demande au moins %1$d %%. LensLink la proposera de nouveau quand la batterie sera prête.</string>
     <!-- The camera chip's offer; the results are the same. -->
     <string name="fw_camera_offer_title">Mettre à jour vos lunettes ?</string>
-    <string name="fw_camera_offer_body">Ce firmware CyanBridge rend le Livestream plus stable pendant que vous parlez. Cela prend quelques minutes. Gardez les lunettes à proximité. Vous pouvez utiliser d\'autres applis en attendant.</string>
+    <string name="fw_camera_offer_body">Ce firmware LensLink rend le Livestream plus stable pendant que vous parlez. Cela prend quelques minutes. Gardez les lunettes à proximité. Vous pouvez utiliser d\'autres applis en attendant.</string>
     <string name="fw_camera_offer_yes">Oui</string>
     <string name="fw_camera_offer_later">Me le rappeler plus tard</string>
     <string name="fw_camera_offer_wifi_off">Activez le Wi-Fi pour cette mise à jour.</string>

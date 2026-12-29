@@ -13,13 +13,13 @@
     <string name="fw_offer_failed_body">La actualización no terminó. Mantén las gafas cargadas y cerca del teléfono, y vuelve a conectarlas para intentarlo de nuevo.</string>
     <string name="fw_offer_ok">Aceptar</string>
     <string name="fw_offer_sent_title">Actualización enviada</string>
-    <string name="fw_offer_sent_body">Tus gafas recibieron la actualización y se están reiniciando. CyanBridge confirmará la nueva versión cuando se vuelvan a conectar.</string>
+    <string name="fw_offer_sent_body">Tus gafas recibieron la actualización y se están reiniciando. LensLink confirmará la nueva versión cuando se vuelvan a conectar.</string>
     <string name="fw_offer_battery_title">Carga primero tus gafas</string>
-    <string name="fw_offer_battery_body">Tus gafas están al %1$d%%. La actualización necesita al menos un %2$d%%. CyanBridge la ofrecerá de nuevo cuando la batería esté lista.</string>
-    <string name="fw_offer_battery_unknown_body">CyanBridge no pudo leer la batería de tus gafas. La actualización necesita al menos un %1$d%%. CyanBridge la ofrecerá de nuevo cuando la batería esté lista.</string>
+    <string name="fw_offer_battery_body">Tus gafas están al %1$d%%. La actualización necesita al menos un %2$d%%. LensLink la ofrecerá de nuevo cuando la batería esté lista.</string>
+    <string name="fw_offer_battery_unknown_body">LensLink no pudo leer la batería de tus gafas. La actualización necesita al menos un %1$d%%. LensLink la ofrecerá de nuevo cuando la batería esté lista.</string>
     <!-- The camera chip's offer; the results are the same. -->
     <string name="fw_camera_offer_title">¿Actualizar tus gafas?</string>
-    <string name="fw_camera_offer_body">Este firmware de CyanBridge hace que Livestream sea más estable mientras hablas. Tarda unos minutos. Mantén las gafas cerca. Mientras tanto puedes usar otras apps.</string>
+    <string name="fw_camera_offer_body">Este firmware de LensLink hace que Livestream sea más estable mientras hablas. Tarda unos minutos. Mantén las gafas cerca. Mientras tanto puedes usar otras apps.</string>
     <string name="fw_camera_offer_yes">Sí</string>
     <string name="fw_camera_offer_later">Recordármelo más tarde</string>
     <string name="fw_camera_offer_wifi_off">Activa el Wi-Fi para esta actualización.</string>

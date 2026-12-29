@@ -8,6 +8,6 @@
     <string name="weak_phone_use_local">Trotzdem die KI auf dem Telefon nutzen</string>
     <string name="weak_phone_settings_times">Hier braucht die KI auf dem Telefon etwa %1$d Sekunden, um eine Frage zu beantworten, und etwa %2$d Sekunden, wenn sie ein Foto braucht.</string>
     <string name="weak_phone_settings_cloud_desc">%1$d kostenlose Fragen pro Tag und Gemini Live. Danach antwortet die KI auf dem Telefon.</string>
-    <string name="weak_phone_notification_text">Tippe, um zu wählen, wie CyanBridge deine Brillenfragen beantwortet.</string>
+    <string name="weak_phone_notification_text">Tippe, um zu wählen, wie LensLink deine Brillenfragen beantwortet.</string>
     <string name="relay_free_cloud_limit_local">Du hast die %1$d kostenlosen Cloud-Antworten für heute verbraucht. Frag noch einmal, dann antwortet die KI auf deinem Telefon.</string>
 </resources>

@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">Could not activate</string>
     <string name="ios_heycyan_failed_message">The glasses did not accept the activation. Check that your iPhone sets its date and time automatically, then reconnect the glasses and try again.</string>
     <string name="ios_heycyan_unavailable_title">Glasses need online activation</string>
-    <string name="ios_heycyan_unavailable_message">These glasses block photos, video and media sync until they are activated online. Activation is not available in this version of CyanBridge. Bluetooth audio still works.</string>
+    <string name="ios_heycyan_unavailable_message">These glasses block photos, video and media sync until they are activated online. Activation is not available in this version of LensLink. Bluetooth audio still works.</string>
     <string name="ios_heycyan_no_address_message">These glasses need online activation, but they did not report the Bluetooth address it needs. Restart the glasses, reconnect them and try again.</string>
     <string name="ios_heycyan_connection_title">Activation not finished</string>
     <string name="ios_heycyan_connection_message">Check your internet connection, keep the glasses close, then reconnect them and try again.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">Media sync is running. Ask again when it has finished.</string>
     <string name="ios_heycyan_service_title">These look like %1$s glasses</string>
     <string name="ios_heycyan_service_unknown_title">These are not HeyCyan glasses</string>
-    <string name="ios_heycyan_service_reason">They are set up as HeyCyan, but they do not have the Bluetooth service HeyCyan glasses use, so they ignore the commands CyanBridge sends.</string>
+    <string name="ios_heycyan_service_reason">They are set up as HeyCyan, but they do not have the Bluetooth service HeyCyan glasses use, so they ignore the commands LensLink sends.</string>
     <string name="ios_heycyan_service_switch_message">Switch to %1$s to sync them.</string>
     <string name="ios_heycyan_service_switch">Switch to %1$s</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge does not recognise their model yet, so media sync will not work with them.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink does not recognise their model yet, so media sync will not work with them.</string>
     <string name="ios_heycyan_not_now">Not now</string>
     <string name="ios_heycyan_ok">OK</string>
     <string name="ios_heycyan_live_connect">Connect your HeyCyan glasses first.</string>
-    <string name="ios_heycyan_live_foreground">Keep CyanBridge open on the screen to start the video.</string>
+    <string name="ios_heycyan_live_foreground">Keep LensLink open on the screen to start the video.</string>
     <string name="ios_heycyan_live_no_hotspot">The glasses did not start their video Wi-Fi. Restart them and try again.</string>
     <string name="ios_heycyan_live_join_failed">The iPhone could not join the glasses' Wi-Fi %1$s. Accept the question from the iPhone and try again.</string>
     <string name="ios_heycyan_live_lost">The connection to the glasses was lost.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">The battery of the glasses is too low for a sync (30% or less). Charge them, then sync again.</string>
     <string name="ios_heycyan_moyoung_busy">The glasses are still busy. After a sync they need up to a minute. Wait a moment, then try again.</string>
     <string name="ios_heycyan_moyoung_phone_full">Your phone is almost full, so the sync stopped. The other files are still on your glasses. Free up some space, then sync again.</string>
-    <string name="ios_heycyan_moyoung_not_stored">Downloaded, but not saved: %1$s. CyanBridge keeps a copy and tries again at the next sync.</string>
+    <string name="ios_heycyan_moyoung_not_stored">Downloaded, but not saved: %1$s. LensLink keeps a copy and tries again at the next sync.</string>
 </resources>

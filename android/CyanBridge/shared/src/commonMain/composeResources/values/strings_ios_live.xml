@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">The glasses did not start their camera in time. Check their battery and try again.</string>
     <string name="i18n_ios_live_video_error_interrupted">The video stopped because the glasses disconnected or were needed for something else.</string>
     <string name="i18n_ios_live_video_error_no_video">No video came from the glasses. Stay close to them and try again.</string>
-    <string name="i18n_ios_live_video_local_network">Allow CyanBridge to use the local network in iPhone Settings, Privacy &amp; Security, Local Network.</string>
+    <string name="i18n_ios_live_video_local_network">Allow LensLink to use the local network in iPhone Settings, Privacy &amp; Security, Local Network.</string>
     <string name="i18n_ios_live_video_no_mobile_data">This iPhone has no mobile data now, so online features do not work until the video stops.</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live is using this video.</string>
     <string name="i18n_ios_live_video_picture">Live video from the glasses</string>

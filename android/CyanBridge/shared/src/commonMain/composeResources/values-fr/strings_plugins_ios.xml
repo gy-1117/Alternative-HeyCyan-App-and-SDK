@@ -21,7 +21,7 @@
     <string name="plugin_keep_running_off_hint">Désactivé : s'arrête seul après %1$d minutes.</string>
     <string name="plugin_session_auto_stopped">%1$s arrêté après %2$d minutes.</string>
     <string name="plugin_voices_section">Voix</string>
-    <string name="plugin_voice_profile_hint">Configurez un profil vocal pour que CyanBridge distingue votre voix de celle des autres.</string>
+    <string name="plugin_voice_profile_hint">Configurez un profil vocal pour que LensLink distingue votre voix de celle des autres.</string>
     <string name="plugin_voice_profile_setup">Configurer le profil vocal</string>
     <string name="translator_own_voice_note">Votre propre voix n’est pas traduite.</string>
     <string name="captions_own_voice_note">Votre propre voix n’est pas sous-titrée.</string>
@@ -81,7 +81,7 @@
     <string name="plugin_remind_me_delete">Supprimer</string>
     <string name="plugin_remind_me_spoken_reminder">Rappel : %1$s.</string>
     <string name="plugin_remind_me_save_to">Enregistrer les rappels avec heure dans</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (dit dans les lunettes)</string>
+    <string name="plugin_remind_me_target_app">LensLink (dit dans les lunettes)</string>
     <string name="plugin_voice_name_walk">Aide à la Marche</string>
     <string name="plugin_voice_name_captions">Sous-titres</string>
     <string name="plugin_voice_name_translate">Traducteur</string>
@@ -92,8 +92,8 @@
     <string name="plugin_voice_already_on">%1$s est déjà activé.</string>
     <string name="plugin_voice_turn_on_first">Activez d'abord %1$s dans Plugins.</string>
     <string name="plugin_voice_unsupported">%1$s ne fonctionne pas avec ces lunettes.</string>
-    <string name="plugin_voice_needs_mic">Ouvrez CyanBridge et autorisez le micro pour %1$s.</string>
-    <string name="plugin_voice_finish_setup">Ouvrez %1$s dans CyanBridge une fois pour terminer la configuration.</string>
+    <string name="plugin_voice_needs_mic">Ouvrez LensLink et autorisez le micro pour %1$s.</string>
+    <string name="plugin_voice_finish_setup">Ouvrez %1$s dans LensLink une fois pour terminer la configuration.</string>
     <string name="plugin_voice_failed">Désolé, %1$s n'a pas démarré.</string>
     <string name="plugin_voice_no_task">Je n'ai pas compris la tâche. Répétez-la, s'il vous plaît.</string>
     <string name="plugin_voice_notes_summary">Je prépare vos notes de réunion.</string>

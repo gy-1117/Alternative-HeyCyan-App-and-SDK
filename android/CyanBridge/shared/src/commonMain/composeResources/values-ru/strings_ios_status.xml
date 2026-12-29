@@ -9,5 +9,5 @@
     <string name="ios_status_model_ready_title">Модель готова</string>
     <string name="ios_status_model_ready_text">Модель %1$s загружена и готова к работе.</string>
     <string name="ios_status_model_failed_title">Не удалось загрузить модель</string>
-    <string name="ios_status_model_failed_text">Загрузка %1$s не завершилась. Откройте CyanBridge, чтобы повторить.</string>
+    <string name="ios_status_model_failed_text">Загрузка %1$s не завершилась. Откройте LensLink, чтобы повторить.</string>
 </resources>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="a11y_purpose_title">Come userai CyanBridge?</string>
+    <string name="a11y_purpose_title">Come userai LensLink?</string>
     <string name="a11y_purpose_vision">Sono cieco o ipovedente</string>
     <string name="a11y_purpose_standard">Ci vedo bene</string>
-    <string name="a11y_home_title">CyanBridge</string>
+    <string name="a11y_home_title">LensLink</string>
     <string name="a11y_status_connected">Occhiali %1$s connessi.</string>
     <string name="a11y_status_battery">Batteria al %1$d per cento.</string>
     <string name="a11y_status_connecting">Connessione…</string>
@@ -46,7 +46,7 @@
     <string name="a11y_help_answers_title">Risposte</string>
     <string name="a11y_help_answers">L'ultima risposta è nella schermata iniziale. Ripeti ad alta voce la riproduce di nuovo negli occhiali. Tutte le risposte conserva le ultime 30.</string>
     <string name="a11y_help_ai_title">Intelligenza artificiale</string>
-    <string name="a11y_help_ai">Il cloud CyanBridge risponde tramite internet e richiede un account Pro. Su questo telefono funziona senza internet, nulla lascia il telefono e serve un modello scaricato.</string>
+    <string name="a11y_help_ai">Il cloud LensLink risponde tramite internet e richiede un account Pro. Su questo telefono funziona senza internet, nulla lascia il telefono e serve un modello scaricato.</string>
     <string name="a11y_help_models_title">Modelli e memoria</string>
     <string name="a11y_help_models">Ogni modello indica quanta memoria (RAM) richiede. Scegline uno adatto al tuo telefono; quello consigliato è contrassegnato.</string>
     <string name="a11y_help_processor_title">Processore: GPU, CPU o NPU</string>
@@ -54,9 +54,9 @@
     <string name="a11y_help_pro_title">Abbonamento Pro</string>
     <string name="a11y_help_pro">In IA e abbonamento, tocca Abbonati a Pro per vedere i piani e accedere.</string>
     <string name="a11y_help_phone_title">Telefono in tasca</string>
-    <string name="a11y_help_phone">Apri CyanBridge una volta dopo aver acceso il telefono. Poi puoi bloccarlo e tenerlo in tasca.</string>
+    <string name="a11y_help_phone">Apri LensLink una volta dopo aver acceso il telefono. Poi puoi bloccarlo e tenerlo in tasca.</string>
     <string name="a11y_help_privacy_title">Privacy</string>
-    <string name="a11y_help_privacy">La tua risposta a Come userai CyanBridge resta solo su questo telefono. Modificala in Impostazioni, Modalità accessibile.</string>
+    <string name="a11y_help_privacy">La tua risposta a Come userai LensLink resta solo su questo telefono. Modificala in Impostazioni, Modalità accessibile.</string>
     <string name="a11y_search_title">Connetti i miei occhiali</string>
     <string name="a11y_search_running">Ricerca…</string>
     <string name="a11y_search_none">Nessun occhiale trovato.</string>
@@ -69,7 +69,7 @@
     <string name="a11y_type_title">Che dispositivo è?</string>
     <string name="a11y_type_audio">Auricolari o occhiali audio</string>
     <string name="a11y_settings_ai">Intelligenza artificiale</string>
-    <string name="a11y_provider_cloud">Cloud CyanBridge</string>
+    <string name="a11y_provider_cloud">Cloud LensLink</string>
     <string name="a11y_provider_local">Su questo telefono</string>
     <string name="a11y_provider_tasker">Tasker</string>
     <string name="a11y_settings_local_models">Modelli su questo telefono</string>
@@ -171,7 +171,7 @@
     <string name="a11y_notice_no_photo">Gli occhiali non hanno inviato la foto.</string>
     <string name="a11y_notice_answer_failed">L'IA non ha risposto. Riprova.</string>
     <string name="a11y_help_audio_title">Audio degli occhiali</string>
-    <string name="a11y_help_audio">CyanBridge connette gli occhiali da solo, ma il loro audio e microfono vanno associati una volta sul telefono: Impostazioni, Bluetooth, tocca il nome degli occhiali. Senza l'associazione, il microfono del telefono sente la tua domanda e la risposta viene riprodotta sul telefono.</string>
+    <string name="a11y_help_audio">LensLink connette gli occhiali da solo, ma il loro audio e microfono vanno associati una volta sul telefono: Impostazioni, Bluetooth, tocca il nome degli occhiali. Senza l'associazione, il microfono del telefono sente la tua domanda e la risposta viene riprodotta sul telefono.</string>
     <string name="a11y_action_live">Modalità live</string>
     <string name="a11y_settings_live">Modalità live</string>
     <string name="a11y_live_first_photo">Solo la prima foto</string>

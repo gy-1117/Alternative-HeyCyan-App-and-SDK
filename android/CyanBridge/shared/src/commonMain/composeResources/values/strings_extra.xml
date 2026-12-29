@@ -22,7 +22,7 @@
     <string name="notes_save">Save</string>
     <string name="notes_new_title">New note</string>
     <string name="notes_edit_title">Edit note</string>
-    <string name="notes_source_app">Created in CyanBridge</string>
+    <string name="notes_source_app">Created in LensLink</string>
     <string name="notes_source_meeting">Meeting or transcript summary</string>
     <string name="notes_source_obsidian">Stored in Obsidian</string>
     <string name="action_copy">Copy</string>
@@ -167,7 +167,7 @@
     <string name="media_empty">No synced photos or videos yet.</string>
     <string name="media_video">Video</string>
     <string name="media_selected_content_description">Selected</string>
-    <string name="media_folder_hint">Files downloaded by CyanBridge</string>
+    <string name="media_folder_hint">Files downloaded by LensLink</string>
 
     <!-- Device and sync dialogs -->
     <string name="sync_flow_title">Choose sync flow</string>
@@ -220,7 +220,7 @@
 
     <!-- Pro subscription -->
     <string name="pro_subscription_title">Pro subscription</string>
-    <string name="pro_intro">Use CyanBridge completely free with local models. Pro is optional: cloud AI, custom glasses sounds and wake words.</string>
+    <string name="pro_intro">Use LensLink completely free with local models. Pro is optional: cloud AI, custom glasses sounds and wake words.</string>
     <string name="pro_choose_plan">Choose a plan</string>
     <string name="pro_google_play_price">Google Play: %1$s</string>
     <string name="pro_google_play_checkout_price">Google Play price shown at checkout</string>
@@ -389,8 +389,8 @@
     <string name="live_quality_bitrate_limit">Up to %1$s at this frame rate</string>
     <string name="live_quality_load">Wi-Fi load</string>
     <string name="live_quality_load_value">%1$d% of the original stream</string>
-    <string name="live_quality_status_unknown">Applied when the video starts. Needs CyanBridge camera firmware.</string>
-    <string name="live_quality_status_unsupported">These glasses use their own quality. Changing it needs CyanBridge camera firmware.</string>
+    <string name="live_quality_status_unknown">Applied when the video starts. Needs LensLink camera firmware.</string>
+    <string name="live_quality_status_unsupported">These glasses use their own quality. Changing it needs LensLink camera firmware.</string>
     <string name="live_quality_status_refused">The glasses kept %1$s.</string>
     <string name="live_quality_status_active">On the glasses: %1$s</string>
     <string name="live_quality_status_measured">Receiving %1$s</string>
@@ -424,7 +424,7 @@
     <string name="dashboard_meizu_title">Meizu MYVU / Star Air</string>
     <string name="dashboard_protocol">Protocol: %1$s</string>
     <string name="dashboard_device">Device: %1$s</string>
-    <string name="dashboard_meizu_description">MYVU uses its own BLE key exchange and RFCOMM relay. Pair it in Android Bluetooth settings first, then force-stop the official MYVU app while using CyanBridge.</string>
+    <string name="dashboard_meizu_description">MYVU uses its own BLE key exchange and RFCOMM relay. Pair it in Android Bluetooth settings first, then force-stop the official MYVU app while using LensLink.</string>
     <string name="dashboard_connect">Connect</string>
     <string name="dashboard_test_notification">Test notification</string>
     <string name="dashboard_show_text">Show text</string>
@@ -474,12 +474,12 @@
     <string name="dashboard_ota_source_body_one">Use only files made for this glasses model. With both, the camera chip goes first; if it fails, the Bluetooth chip is left alone.</string>
     <string name="dashboard_ota_acknowledge">I verified this image matches this glasses model and chip target.</string>
     <string name="dashboard_request_patch">Request firmware patch</string>
-    <string name="dashboard_patch_body_one">CyanBridge only downloads patched firmware built from the exact version reported by each target chip. The developer cannot verify which Wi-Fi and Bluetooth chip versions are compatible, so mixed or unverified versions are never offered.</string>
+    <string name="dashboard_patch_body_one">LensLink only downloads patched firmware built from the exact version reported by each target chip. The developer cannot verify which Wi-Fi and Bluetooth chip versions are compatible, so mixed or unverified versions are never offered.</string>
     <string name="dashboard_patch_body_two">Some old or very recent versions may not be available yet. Send a request for this exact version and the developer will contact you at the email below to assist, probably within 48 hours.</string>
     <string name="dashboard_requested">Requested: %1$s\nHardware: %2$s\nFirmware: %3$s</string>
     <string name="dashboard_contact_email">Contact email</string>
     <string name="dashboard_valid_email">Enter a valid email address</string>
-    <string name="dashboard_email_supporting">Version details and OTA diagnostics will be sent to CyanBridge.</string>
+    <string name="dashboard_email_supporting">Version details and OTA diagnostics will be sent to LensLink.</string>
     <string name="dashboard_sending">Sending...</string>
     <string name="dashboard_send_request">Send request</string>
     <string name="dashboard_ota_done">Done</string>
@@ -492,7 +492,7 @@
     <string name="sync_flow_official_title">HeyCyan app flow</string>
     <string name="sync_flow_official_description">Vendor-like strict BLE + P2P sync</string>
     <string name="sync_flow_custom_title">Custom flow</string>
-    <string name="sync_flow_custom_description">CyanBridge resolver: the glasses-reported IP first, then the usual Wi-Fi Direct addresses</string>
+    <string name="sync_flow_custom_description">LensLink resolver: the glasses-reported IP first, then the usual Wi-Fi Direct addresses</string>
     <string name="sync_flow_adaptive_title">Adaptive flow</string>
     <string name="sync_flow_adaptive_description">Checkpoint recovery that learns the reliable route for this phone and glasses; if the reported IP does not answer, it scans the Wi-Fi Direct network and remembers the address</string>
     <string name="sync_flow_hotspot_title">Hotspot flow</string>
@@ -557,8 +557,8 @@
     <string name="settings_voice_filter_unfiltered">Questions sent to Tasker or the phone assistant are not checked.</string>
     <string name="settings_voice_filter">Answer only my voice</string>
     <string name="voice_enroll_agree_record">Agree and record</string>
-    <string name="voice_enroll_title">Teach CyanBridge your voice</string>
-    <string name="voice_enroll_desc">Say three short phrases so CyanBridge answers only your voice.</string>
+    <string name="voice_enroll_title">Teach LensLink your voice</string>
+    <string name="voice_enroll_desc">Say three short phrases so LensLink answers only your voice.</string>
     <string name="voice_enroll_privacy">Your voice profile is biometric data. It stays on this phone, and you can delete it in Settings.</string>
     <string name="voice_enroll_mic_grant">Allow microphone</string>
     <string name="voice_enroll_phrase_progress">Phrase %1$d of %2$d</string>
@@ -570,7 +570,7 @@
     <string name="voice_enroll_retry_clipped">Too loud. Try again, speaking a little more softly.</string>
     <string name="voice_enroll_retry_inconsistent">This one sounded different. Say it again somewhere quiet.</string>
     <string name="voice_enroll_error">Recording failed: %1$s</string>
-    <string name="voice_enroll_done_ready">Done. CyanBridge now answers only your voice.</string>
+    <string name="voice_enroll_done_ready">Done. LensLink now answers only your voice.</string>
     <string name="voice_enroll_done_pending">Saved. Voice matching starts once the voice model is installed.</string>
     <string name="voice_enroll_skip">Skip</string>
     <string name="voice_enroll_continue">Continue</string>

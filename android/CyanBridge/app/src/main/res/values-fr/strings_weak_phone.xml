@@ -8,6 +8,6 @@
     <string name="weak_phone_use_local">Utiliser quand même l\'IA du téléphone</string>
     <string name="weak_phone_settings_times">Ici, l\'IA du téléphone met environ %1$d secondes à répondre à une question, et environ %2$d secondes quand elle a besoin d\'une photo.</string>
     <string name="weak_phone_settings_cloud_desc">%1$d questions gratuites par jour, et Gemini Live. Ensuite, l\'IA du téléphone répond.</string>
-    <string name="weak_phone_notification_text">Touchez pour choisir comment CyanBridge répond aux questions de vos lunettes.</string>
+    <string name="weak_phone_notification_text">Touchez pour choisir comment LensLink répond aux questions de vos lunettes.</string>
     <string name="relay_free_cloud_limit_local">Vous avez utilisé les %1$d réponses gratuites dans le cloud d\'aujourd\'hui. Reposez la question et l\'IA de votre téléphone répondra.</string>
 </resources>

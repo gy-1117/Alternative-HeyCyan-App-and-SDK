@@ -1,6 +1,6 @@
 <resources>
     <string name="onboarding_glasses_connection_title">Brille verbinden</string>
-    <string name="onboarding_glasses_connection_desc">Erlauben Sie CyanBridge, Ihre Brille in der Nähe zu finden und zu verbinden.</string>
+    <string name="onboarding_glasses_connection_desc">Erlauben Sie LensLink, Ihre Brille in der Nähe zu finden und zu verbinden.</string>
     <string name="onboarding_glasses_connection_details">Bluetooth wird nur verwendet, um Ihre Brille zu finden und mit ihr zu kommunizieren. Sie können es auch später erlauben.</string>
     <string name="onboarding_local_model_title">Lokale KI auswählen</string>
     <string name="onboarding_local_model_desc">Wählen Sie ein Modell. Es wird im Hintergrund geladen, während Sie die Einrichtung abschließen. Seine Antworten sind kostenlos und unbegrenzt; bis es bereit ist, erhalten Sie 10 kostenlose Cloud-Antworten pro Tag.</string>
@@ -18,7 +18,7 @@
     <string name="onboarding_device_ram">Dieses Gerät: %1$s GB RAM</string>
     <string name="onboarding_ram_warning_title">Begrenzter Speicher</string>
     <string name="onboarding_bluetooth_skip_title">Ohne Bluetooth fortfahren?</string>
-    <string name="onboarding_bluetooth_skip_body">Sie können diese Berechtigung später erteilen. Bis dahin kann CyanBridge Ihre Brille nicht finden, koppeln oder verbinden.</string>
+    <string name="onboarding_bluetooth_skip_body">Sie können diese Berechtigung später erteilen. Bis dahin kann LensLink Ihre Brille nicht finden, koppeln oder verbinden.</string>
     <string name="onboarding_bluetooth_skip_confirm">Trotzdem fortfahren</string>
     <string name="onboarding_bluetooth_skip_cancel">Zurück</string>
     <string name="onboarding_find_glasses">Verfügbare Brillen suchen</string>

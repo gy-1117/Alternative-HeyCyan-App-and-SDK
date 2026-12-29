@@ -5,13 +5,13 @@
     <string name="ios_more_summary_today">Aujourd'hui</string>
     <string name="ios_more_summary_yesterday">Hier</string>
     <string name="ios_more_summary_overnight">L'écrire pendant la nuit</string>
-    <string name="ios_more_summary_overnight_note">Le résumé d'hier, pendant que l'iPhone se recharge. iOS décide du moment et peut sauter une nuit ; un modèle qui utilise le GPU ne marche que si CyanBridge est ouvert. Le bouton marche toujours.</string>
+    <string name="ios_more_summary_overnight_note">Le résumé d'hier, pendant que l'iPhone se recharge. iOS décide du moment et peut sauter une nuit ; un modèle qui utilise le GPU ne marche que si LensLink est ouvert. Le bouton marche toujours.</string>
     <string name="ios_more_summary_on_iphone">Écrit sur cet iPhone ; rien n'est envoyé.</string>
     <string name="ios_more_summary_in_cloud">Écrit par votre modèle cloud Pro : les faits et notes du jour lui sont envoyés.</string>
     <string name="ios_more_summary_on_server">Écrit par votre propre serveur : les faits et notes du jour lui sont envoyés.</string>
     <string name="ios_more_summary_needs_consent">Votre mémoire reste sur cet iPhone. Dans Réglages ▸ Pro, autorisez son usage avec les modèles cloud, ou choisissez un modèle sur cet iPhone.</string>
     <string name="ios_more_summary_no_model">Aucun modèle n'est prêt. Téléchargez-en un dans Réglages ▸ Local.</string>
-    <string name="ios_more_summary_needs_app">Ce modèle ne marche que si CyanBridge est ouvert. Laissez l'app ouverte et réessayez.</string>
+    <string name="ios_more_summary_needs_app">Ce modèle ne marche que si LensLink est ouvert. Laissez l'app ouverte et réessayez.</string>
     <string name="ios_more_summary_question_first">Arrêté : une question avait besoin du modèle. Réessayez.</string>
     <string name="ios_more_summary_nothing">Rien n'est encore enregistré pour ce jour : ni fait confirmé, ni note, ni photo du journal.</string>
     <string name="ios_more_diary_name">Journal visuel</string>
@@ -20,7 +20,7 @@
     <string name="ios_more_diary_enabled">Journal visuel activé</string>
     <string name="ios_more_diary_interval">Une photo environ toutes les</string>
     <string name="ios_more_diary_minutes">%1$s min</string>
-    <string name="ios_more_diary_honest">La durée est approximative. iOS met en pause les apps que vous n'utilisez pas : les photos peuvent arriver en retard ou s'arrêter jusqu'à ce que vous ouvriez CyanBridge ou utilisiez les lunettes. Une question, un enregistrement, la vidéo en direct, une synchronisation ou une batterie faible passent toujours avant ; la photo attend.</string>
+    <string name="ios_more_diary_honest">La durée est approximative. iOS met en pause les apps que vous n'utilisez pas : les photos peuvent arriver en retard ou s'arrêter jusqu'à ce que vous ouvriez LensLink ou utilisiez les lunettes. Une question, un enregistrement, la vidéo en direct, une synchronisation ou une batterie faible passent toujours avant ; la photo attend.</string>
     <string name="ios_more_diary_private">Les photos sont décrites sur cet iPhone, puis supprimées. Elles ne vont jamais dans le cloud. Les phrases attendent votre accord dans la revue des faits du jour.</string>
     <string name="ios_more_diary_now">Prendre une photo maintenant</string>
     <string name="ios_more_diary_prompt">Comment décrire la photo (facultatif)</string>
@@ -31,7 +31,7 @@
     <string name="ios_more_diary_low_battery">En pause : la batterie des lunettes est faible.</string>
     <string name="ios_more_diary_busy">En attente : les lunettes sont occupées.</string>
     <string name="ios_more_diary_photo_failed">Les lunettes n'ont pas envoyé la photo. Nouvel essai la prochaine fois.</string>
-    <string name="ios_more_diary_open_app">%1$s photos attendent une description : ouvrez CyanBridge pour que le modèle fonctionne.</string>
+    <string name="ios_more_diary_open_app">%1$s photos attendent une description : ouvrez LensLink pour que le modèle fonctionne.</string>
     <string name="ios_more_diary_needs_model">Le journal visuel a besoin, sur cet iPhone, d'un modèle capable de voir les photos. Téléchargez-en un dans Réglages ▸ Local.</string>
     <string name="ios_more_diary_last">Dernière : %1$s</string>
     <string name="ios_more_ride_title">La voiture de votre course</string>
@@ -49,8 +49,8 @@
     <string name="ios_more_ride_match_described">Votre course est là : %1$s, plaque %2$s, %3$s.</string>
     <string name="ios_more_ride_reader_off">Activez d'abord la lecture des girouettes de bus ; elle lit aussi les plaques.</string>
     <string name="ios_more_ride_auto_title">Le remplir automatiquement (iOS 27 ou plus récent)</string>
-    <string name="ios_more_ride_auto_help">L'app Raccourcis peut transmettre à CyanBridge la notification de votre app de transport. 1 : Dans Raccourcis, ouvrez Automatisation et ajoutez-en une. 2 : Choisissez Notification, puis votre app, par exemple Uber ou 99. 3 : Désactivez la confirmation avant exécution. 4 : Ajoutez l'action CyanBridge Définir ma course et donnez-lui le message de la notification ; titre et sous-titre sont facultatifs. 5 : Dans les infos du raccourci, sous Confidentialité, autorisez l'exécution sur écran verrouillé. Cela ne peut marcher que si l'app envoie une notification normale avec la plaque, et toutes ne le font pas. Un texte sans plaque ne change rien.</string>
+    <string name="ios_more_ride_auto_help">L'app Raccourcis peut transmettre à LensLink la notification de votre app de transport. 1 : Dans Raccourcis, ouvrez Automatisation et ajoutez-en une. 2 : Choisissez Notification, puis votre app, par exemple Uber ou 99. 3 : Désactivez la confirmation avant exécution. 4 : Ajoutez l'action LensLink Définir ma course et donnez-lui le message de la notification ; titre et sous-titre sont facultatifs. 5 : Dans les infos du raccourci, sous Confidentialité, autorisez l'exécution sur écran verrouillé. Cela ne peut marcher que si l'app envoie une notification normale avec la plaque, et toutes ne le font pas. Un texte sans plaque ne change rien.</string>
     <string name="ios_more_mentra_video_failed">Mentra Live n'a pas démarré la vidéo. Réessayez.</string>
-    <string name="ios_more_status_stale">Pas à jour : ouvrez CyanBridge</string>
+    <string name="ios_more_status_stale">Pas à jour : ouvrez LensLink</string>
     <string name="ios_more_import_choose_export">Choisissez le fichier ZIP de votre export %1$s, ou le conversations.json qu'il contient.</string>
 </resources>

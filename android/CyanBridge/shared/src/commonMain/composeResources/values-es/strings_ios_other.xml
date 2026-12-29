@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">Las respuestas del asistente aparecen en las gafas.</string>
     <string name="ios_other_display_show_test">Mostrar texto de prueba</string>
     <string name="ios_other_display_clear">Borrar pantalla</string>
-    <string name="ios_other_display_test_text">CyanBridge está conectado a %1$s. Las respuestas del asistente aparecen aquí.</string>
+    <string name="ios_other_display_test_text">LensLink está conectado a %1$s. Las respuestas del asistente aparecen aquí.</string>
 </resources>

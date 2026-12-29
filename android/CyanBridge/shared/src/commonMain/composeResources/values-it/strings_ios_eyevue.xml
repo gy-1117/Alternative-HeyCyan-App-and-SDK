@@ -9,7 +9,7 @@
     <string name="i18n_ios_eyevue_wifi_no_name">Gli occhiali non hanno acceso il Wi-Fi. Spegnili e riaccendili, poi riprova.</string>
     <string name="i18n_ios_eyevue_wifi_unreachable">L'iPhone non ha trovato gli occhiali sulla rete Wi-Fi %1$s. Riprova e tocca Accedi quando l'iPhone lo chiede.</string>
     <string name="i18n_ios_eyevue_wifi_in_use">Il Wi-Fi degli occhiali è già in uso. Ferma prima la sincronizzazione o il video dal vivo.</string>
-    <string name="i18n_ios_eyevue_join_instructions">Apri Impostazioni, poi Wi-Fi, e accedi alla rete %1$s con la password %2$s. Poi torna in CyanBridge.</string>
+    <string name="i18n_ios_eyevue_join_instructions">Apri Impostazioni, poi Wi-Fi, e accedi alla rete %1$s con la password %2$s. Poi torna in LensLink.</string>
     <string name="i18n_ios_eyevue_sync_empty">Sugli occhiali non ci sono foto, video o registrazioni.</string>
     <string name="i18n_ios_eyevue_sync_cleared">È tutto su questo iPhone. Agli occhiali è stato chiesto di liberare la memoria.</string>
     <string name="i18n_ios_eyevue_sync_kept">I file sono ancora anche sugli occhiali.</string>

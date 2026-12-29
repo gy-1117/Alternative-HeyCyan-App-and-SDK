@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">CyanBridge</string>
+    <string name="app_name">LensLink</string>
     <string name="language_system_default">跟随系统</string>
     <string name="language_selection_title">选择应用语言</string>
     <string name="action_cancel">取消</string>
@@ -20,21 +20,21 @@
     <string name="walking_aid_not_connected">Walking Aid：眼镜未连接。请先连接您的眼镜。</string>
     <string name="walking_aid_meeting_active">Walking Aid：会议录音已激活。请在启用Walking Aid前停止会议。</string>
     <string name="meta_diagnostics_title">Meta Ray-Ban 诊断</string>
-    <string name="meta_diagnostics_description">CyanBridge 将收集最近的 Meta DAT 状态、错误、设备详情和筛选后的 logcat 日志，以便调查问题。</string>
+    <string name="meta_diagnostics_description">LensLink 将收集最近的 Meta DAT 状态、错误、设备详情和筛选后的 logcat 日志，以便调查问题。</string>
     <string name="nav_transcriptions_recordings">媒体</string>
     <string name="text_10">蓝牙配对</string>
     <string name="text_11">注册报告监听器</string>
     <string name="text_16">导出 OTA 服务器信息</string>
     <string name="text_17">测试拉取模式 OTA (writeIpToSoc)</string>
 
-    <string name="battery_opt_title">保持 CyanBridge 运行</string>
+    <string name="battery_opt_title">保持 LensLink 运行</string>
     <string name="battery_opt_not_supported">此 Android 版本不提供电池优化设置。</string>
     <string name="battery_opt_cant_open_settings">无法在此设备上打开设置。</string>
 
 
 
     <string name="onboarding_accessibility_disclosure_title">无障碍访问说明</string>
-    <string name="onboarding_accessibility_disclosure_body">CyanBridge 没有自己的无障碍服务。屏幕记忆和本地智能体通过 Tasker 和 AutoInput 工作：AutoInput 的无障碍服务读取屏幕上应用的文字和界面结构，并让本地智能体代您点按、输入、滚动和导航。AutoInput 的无障碍功能由您自行开启，CyanBridge 绝不会自动开启。屏幕内容会在本地存储，用于屏幕记忆。当您请本地智能体执行操作时，当前屏幕内容可能会由您选择的 AI 提供商处理；如果您选择了云端提供商，也可能由云端处理。屏幕截图是可选的，默认关闭。您可以在 CyanBridge Local Agent 的 Tasker 配置文件中开启；开启后，每张用于规划的截图都会发送给您选择的规划器，包括云端或 Pro 规划器。您在 Tasker 中屏蔽的应用会被跳过。您可以随时关闭 AutoInput 的无障碍功能、屏幕记忆或本地智能体。</string>
+    <string name="onboarding_accessibility_disclosure_body">LensLink 没有自己的无障碍服务。屏幕记忆和本地智能体通过 Tasker 和 AutoInput 工作：AutoInput 的无障碍服务读取屏幕上应用的文字和界面结构，并让本地智能体代您点按、输入、滚动和导航。AutoInput 的无障碍功能由您自行开启，LensLink 绝不会自动开启。屏幕内容会在本地存储，用于屏幕记忆。当您请本地智能体执行操作时，当前屏幕内容可能会由您选择的 AI 提供商处理；如果您选择了云端提供商，也可能由云端处理。屏幕截图是可选的，默认关闭。您可以在 LensLink Local Agent 的 Tasker 配置文件中开启；开启后，每张用于规划的截图都会发送给您选择的规划器，包括云端或 Pro 规划器。您在 Tasker 中屏蔽的应用会被跳过。您可以随时关闭 AutoInput 的无障碍功能、屏幕记忆或本地智能体。</string>
     <string name="meta_pairing_title">配对 Meta 眼镜</string>
 
 
@@ -47,8 +47,8 @@
     <string name="donation_intro_open_button">打开 Asaas 银行卡表单</string>
     <string name="meta_registration_channel_name">Meta 眼镜连接</string>
     <string name="meta_registration_lost_title">Meta 眼镜已断开</string>
-    <string name="meta_registration_lost_dev_mode_text">CyanBridge 已不再连接到 Meta AI。可能是开发者模式被关闭了。请在 Meta AI 中重新开启，然后在 CyanBridge 中重新注册。</string>
-    <string name="meta_registration_lost_invite_text">CyanBridge 已不再连接到 Meta AI。请保持开发者模式关闭，然后在 CyanBridge 中重新注册。</string>
+    <string name="meta_registration_lost_dev_mode_text">LensLink 已不再连接到 Meta AI。可能是开发者模式被关闭了。请在 Meta AI 中重新开启，然后在 LensLink 中重新注册。</string>
+    <string name="meta_registration_lost_invite_text">LensLink 已不再连接到 Meta AI。请保持开发者模式关闭，然后在 LensLink 中重新注册。</string>
     <string name="meta_registration_register_again">重新注册</string>
     <string name="voice_profile_status_none">尚未设置。</string>
     <string name="voice_profile_status_enrolled">设置于 %1$s。</string>
@@ -59,7 +59,7 @@
     <string name="voice_profile_delete_body">这会从这部手机上删除你录制的句子和声纹模板。</string>
     <string name="voice_profile_delete_confirm">删除</string>
     <string name="plugin_voices_section">声音</string>
-    <string name="plugin_voice_profile_hint">设置声纹档案后，CyanBridge 就能区分你的声音和其他人的声音。</string>
+    <string name="plugin_voice_profile_hint">设置声纹档案后，LensLink 就能区分你的声音和其他人的声音。</string>
     <string name="plugin_voice_profile_setup">设置声纹档案</string>
     <string name="translator_own_voice_note">不翻译你自己的声音。</string>
     <string name="captions_own_voice_note">不为你自己的声音生成字幕。</string>

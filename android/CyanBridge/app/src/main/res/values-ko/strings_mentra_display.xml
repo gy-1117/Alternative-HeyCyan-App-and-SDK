@@ -15,6 +15,6 @@
     <string name="mentra_display_clear_display">화면 지우기</string>
     <string name="mentra_display_forward_notifications_on">알림 전달 중</string>
     <string name="mentra_display_forward_notifications_off">알림 전달</string>
-    <string name="mentra_display_test_text">CyanBridge가 %1$s에 연결되었습니다.\n어시스턴트 답변과 알림이 여기에 표시됩니다.</string>
-    <string name="mentra_display_notification_access_needed">휴대전화 알림을 %1$s(으)로 전달하려면 CyanBridge의 알림 접근을 허용하세요.</string>
+    <string name="mentra_display_test_text">LensLink가 %1$s에 연결되었습니다.\n어시스턴트 답변과 알림이 여기에 표시됩니다.</string>
+    <string name="mentra_display_notification_access_needed">휴대전화 알림을 %1$s(으)로 전달하려면 LensLink의 알림 접근을 허용하세요.</string>
 </resources>

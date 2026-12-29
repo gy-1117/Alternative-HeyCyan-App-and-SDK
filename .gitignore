@@ -19,6 +19,12 @@ captures/
 *.dex
 *.class
 
+# Release signing material (kept only in GitHub Actions Secrets)
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
 # Binaries and SDKs
 # Keep the SDK needed for the build
 # !glasses_sdk_*.aar 

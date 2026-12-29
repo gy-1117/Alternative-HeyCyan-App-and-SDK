@@ -1,6 +1,6 @@
 <resources>
     <string name="onboarding_glasses_connection_title">Conecta tus gafas</string>
-    <string name="onboarding_glasses_connection_desc">Permite que CyanBridge encuentre y conecte tus gafas cercanas.</string>
+    <string name="onboarding_glasses_connection_desc">Permite que LensLink encuentre y conecte tus gafas cercanas.</string>
     <string name="onboarding_glasses_connection_details">El Bluetooth solo se usa para encontrar tus gafas y comunicarse con ellas. También puedes permitirlo más tarde.</string>
     <string name="onboarding_local_model_title">Elige tu IA en el dispositivo</string>
     <string name="onboarding_local_model_desc">Elige un modelo. Se descarga en segundo plano mientras terminas la configuración. Sus respuestas son gratis e ilimitadas; hasta que esté listo, tienes 10 respuestas gratis en la nube al día.</string>
@@ -18,7 +18,7 @@
     <string name="onboarding_device_ram">Dieses Gerät: %1$s GB RAM</string>
     <string name="onboarding_ram_warning_title">Begrenzter Speicher</string>
     <string name="onboarding_bluetooth_skip_title">Ohne Bluetooth fortfahren?</string>
-    <string name="onboarding_bluetooth_skip_body">Sie können diese Berechtigung später erteilen. Bis dahin kann CyanBridge Ihre Brille nicht finden, koppeln oder verbinden.</string>
+    <string name="onboarding_bluetooth_skip_body">Sie können diese Berechtigung später erteilen. Bis dahin kann LensLink Ihre Brille nicht finden, koppeln oder verbinden.</string>
     <string name="onboarding_bluetooth_skip_confirm">Trotzdem fortfahren</string>
     <string name="onboarding_bluetooth_skip_cancel">Zurück</string>
     <string name="onboarding_find_glasses">Verfügbare Brillen suchen</string>

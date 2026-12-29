@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">无法激活</string>
     <string name="ios_heycyan_failed_message">眼镜未接受激活。请确认 iPhone 已自动设置日期和时间，然后重新连接眼镜再试。</string>
     <string name="ios_heycyan_unavailable_title">眼镜需要在线激活</string>
-    <string name="ios_heycyan_unavailable_message">这款眼镜在在线激活之前会禁用拍照、录像和媒体同步。此版本的 CyanBridge 无法进行激活。蓝牙音频仍可使用。</string>
+    <string name="ios_heycyan_unavailable_message">这款眼镜在在线激活之前会禁用拍照、录像和媒体同步。此版本的 LensLink 无法进行激活。蓝牙音频仍可使用。</string>
     <string name="ios_heycyan_no_address_message">这款眼镜需要在线激活，但没有提供所需的蓝牙地址。请重启眼镜，重新连接后再试。</string>
     <string name="ios_heycyan_connection_title">激活未完成</string>
     <string name="ios_heycyan_connection_message">请检查网络连接，将眼镜放在附近，重新连接后再试。</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">正在同步媒体。请在完成后再提问。</string>
     <string name="ios_heycyan_service_title">这看起来是 %1$s 眼镜</string>
     <string name="ios_heycyan_service_unknown_title">这不是 HeyCyan 眼镜</string>
-    <string name="ios_heycyan_service_reason">它们被设置为 HeyCyan，但没有 HeyCyan 眼镜使用的蓝牙服务，因此会忽略 CyanBridge 发送的命令。</string>
+    <string name="ios_heycyan_service_reason">它们被设置为 HeyCyan，但没有 HeyCyan 眼镜使用的蓝牙服务，因此会忽略 LensLink 发送的命令。</string>
     <string name="ios_heycyan_service_switch_message">请切换为 %1$s 后再同步。</string>
     <string name="ios_heycyan_service_switch">切换为 %1$s</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge 暂不支持识别此型号，因此无法同步媒体。</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink 暂不支持识别此型号，因此无法同步媒体。</string>
     <string name="ios_heycyan_not_now">暂不</string>
     <string name="ios_heycyan_ok">好</string>
     <string name="ios_heycyan_live_connect">请先连接 HeyCyan 眼镜。</string>
-    <string name="ios_heycyan_live_foreground">请将 CyanBridge 保持在屏幕上以启动视频。</string>
+    <string name="ios_heycyan_live_foreground">请将 LensLink 保持在屏幕上以启动视频。</string>
     <string name="ios_heycyan_live_no_hotspot">眼镜没有开启视频 Wi-Fi。请重启后再试。</string>
     <string name="ios_heycyan_live_join_failed">iPhone 无法加入眼镜的 Wi-Fi %1$s。请接受 iPhone 的询问后再试。</string>
     <string name="ios_heycyan_live_lost">与眼镜的连接已断开。</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">眼镜电量过低，无法同步（30% 或以下）。请充电后再同步。</string>
     <string name="ios_heycyan_moyoung_busy">眼镜仍在忙。同步结束后最多需要一分钟。请稍等片刻再试。</string>
     <string name="ios_heycyan_moyoung_phone_full">手机存储空间几乎已满，同步已停止。其余文件仍在眼镜上。请释放空间后再同步。</string>
-    <string name="ios_heycyan_moyoung_not_stored">已下载但未能保存：%1$s。CyanBridge 会保留副本，并在下次同步时重试。</string>
+    <string name="ios_heycyan_moyoung_not_stored">已下载但未能保存：%1$s。LensLink 会保留副本，并在下次同步时重试。</string>
 </resources>

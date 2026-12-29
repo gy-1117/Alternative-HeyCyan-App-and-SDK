@@ -11,8 +11,8 @@
     <string name="plugin_voice_already_on">%1$s 이미 켜져 있어요.</string>
     <string name="plugin_voice_turn_on_first">먼저 플러그인에서 %1$s 켜 주세요.</string>
     <string name="plugin_voice_unsupported">%1$s 이 안경에서 작동하지 않아요.</string>
-    <string name="plugin_voice_needs_mic">CyanBridge를 열고 %1$s에 마이크를 허용해 주세요.</string>
-    <string name="plugin_voice_finish_setup">CyanBridge에서 %1$s 한 번 열어 설정을 마쳐 주세요.</string>
+    <string name="plugin_voice_needs_mic">LensLink를 열고 %1$s에 마이크를 허용해 주세요.</string>
+    <string name="plugin_voice_finish_setup">LensLink에서 %1$s 한 번 열어 설정을 마쳐 주세요.</string>
     <string name="plugin_voice_failed">죄송해요, %1$s 시작되지 않았어요.</string>
     <string name="plugin_voice_no_task">할 일을 못 알아들었어요. 다시 말해 주세요.</string>
     <string name="plugin_voice_notes_summary">회의 노트를 만들고 있어요.</string>
@@ -42,7 +42,7 @@
     <string name="plugin_remind_me_tap_alarm">눌러서 %1$s 알람 맞추기</string>
     <string name="plugin_remind_me_tap_timer">눌러서 타이머 시작</string>
     <string name="plugin_remind_me_save_to">시간이 있는 알림 저장 위치</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (안경에서 읽어 줌)</string>
+    <string name="plugin_remind_me_target_app">LensLink (안경에서 읽어 줌)</string>
     <string name="plugin_remind_me_target_calendar">내 캘린더</string>
     <string name="plugin_remind_me_no_calendar">일정을 추가할 수 있는 캘린더가 없어요.</string>
     <string name="plugin_remind_me_exact_label">정확한 시간에 알림</string>

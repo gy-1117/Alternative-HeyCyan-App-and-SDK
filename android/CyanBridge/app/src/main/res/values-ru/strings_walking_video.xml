@@ -8,7 +8,7 @@
     <string name="walking_aid_tunebuds_video">Непрерывное видео TuneBuds</string>
     <string name="walking_aid_video_source_help">Выберите источник камеры, затем включите «Помощник ходьбы». Перед сменой источника остановите «Помощник ходьбы». Живое видео обрабатывается YOLO локально по последнему кадру; интервал фото относится только к периодическим фото.</string>
     <string name="walking_aid_meta_setup_title">Настройка камеры очков Meta</string>
-    <string name="walking_aid_meta_setup_message">Подключите очки, зарегистрируйте CyanBridge и разрешите доступ к камере в настройке Meta. Затем вернитесь сюда и включите «Помощник ходьбы».</string>
+    <string name="walking_aid_meta_setup_message">Подключите очки, зарегистрируйте LensLink и разрешите доступ к камере в настройке Meta. Затем вернитесь сюда и включите «Помощник ходьбы».</string>
     <string name="walking_aid_open_meta_setup">Открыть настройку Meta</string>
     <string name="walking_aid_wifi_permission_title">Разрешите видео по Wi-Fi с очков</string>
     <string name="walking_aid_wifi_permission_message">Для получения непрерывного видео с очков EyeVue, HeyCyan, Mentra Live или TuneBuds нужно разрешение «Устройства Wi-Fi поблизости» (или «Местоположение» в старых версиях Android).</string>

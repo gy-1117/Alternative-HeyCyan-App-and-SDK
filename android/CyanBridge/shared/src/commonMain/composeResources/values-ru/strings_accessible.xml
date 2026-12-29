@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="a11y_purpose_title">Как вы будете использовать CyanBridge?</string>
+    <string name="a11y_purpose_title">Как вы будете использовать LensLink?</string>
     <string name="a11y_purpose_vision">Я незрячий или слабовидящий</string>
     <string name="a11y_purpose_standard">Я хорошо вижу</string>
-    <string name="a11y_home_title">CyanBridge</string>
+    <string name="a11y_home_title">LensLink</string>
     <string name="a11y_status_connected">Очки %1$s подключены.</string>
     <string name="a11y_status_battery">Заряд батареи: %1$d процентов.</string>
     <string name="a11y_status_connecting">Подключение…</string>
@@ -46,7 +46,7 @@
     <string name="a11y_help_answers_title">Ответы</string>
     <string name="a11y_help_answers">Последний ответ — на главном экране. «Повторить вслух» воспроизводит его снова в очках. В разделе «Все ответы» хранятся последние 30.</string>
     <string name="a11y_help_ai_title">Искусственный интеллект</string>
-    <string name="a11y_help_ai">Облако CyanBridge отвечает через интернет и требует аккаунта Pro. Вариант «На этом телефоне» работает без интернета, данные не покидают телефон, но нужна скачанная модель.</string>
+    <string name="a11y_help_ai">Облако LensLink отвечает через интернет и требует аккаунта Pro. Вариант «На этом телефоне» работает без интернета, данные не покидают телефон, но нужна скачанная модель.</string>
     <string name="a11y_help_models_title">Модели и память</string>
     <string name="a11y_help_models">У каждой модели указано, сколько памяти (ОЗУ) ей нужно. Выберите подходящую для вашего телефона; рекомендуемая отмечена.</string>
     <string name="a11y_help_processor_title">Процессор: GPU, CPU или NPU</string>
@@ -54,9 +54,9 @@
     <string name="a11y_help_pro_title">Подписка Pro</string>
     <string name="a11y_help_pro">В разделе «ИИ и подписка» нажмите «Оформить Pro», чтобы посмотреть тарифы и войти.</string>
     <string name="a11y_help_phone_title">Телефон в кармане</string>
-    <string name="a11y_help_phone">Один раз откройте CyanBridge после включения телефона. Затем его можно заблокировать и держать в кармане.</string>
+    <string name="a11y_help_phone">Один раз откройте LensLink после включения телефона. Затем его можно заблокировать и держать в кармане.</string>
     <string name="a11y_help_privacy_title">Конфиденциальность</string>
-    <string name="a11y_help_privacy">Ваш ответ на вопрос «Как вы будете использовать CyanBridge?» хранится только на этом телефоне. Изменить его можно в разделе «Настройки», «Специальный режим».</string>
+    <string name="a11y_help_privacy">Ваш ответ на вопрос «Как вы будете использовать LensLink?» хранится только на этом телефоне. Изменить его можно в разделе «Настройки», «Специальный режим».</string>
     <string name="a11y_search_title">Подключить мои очки</string>
     <string name="a11y_search_running">Поиск…</string>
     <string name="a11y_search_none">Очки не найдены.</string>
@@ -69,7 +69,7 @@
     <string name="a11y_type_title">Что это за устройство?</string>
     <string name="a11y_type_audio">Наушники или аудиоочки</string>
     <string name="a11y_settings_ai">Искусственный интеллект</string>
-    <string name="a11y_provider_cloud">Облако CyanBridge</string>
+    <string name="a11y_provider_cloud">Облако LensLink</string>
     <string name="a11y_provider_local">На этом телефоне</string>
     <string name="a11y_provider_tasker">Tasker</string>
     <string name="a11y_settings_local_models">Модели на этом телефоне</string>
@@ -181,7 +181,7 @@
     <string name="a11y_notice_no_photo">Очки не прислали фото.</string>
     <string name="a11y_notice_answer_failed">ИИ не ответил. Попробуйте ещё раз.</string>
     <string name="a11y_help_audio_title">Звук очков</string>
-    <string name="a11y_help_audio">CyanBridge подключает очки сам, но их звук и микрофон нужно один раз сопрячь с телефоном: «Настройки», «Bluetooth», нажмите на название очков. Без этого ваш вопрос слышит микрофон телефона, а ответ звучит на телефоне.</string>
+    <string name="a11y_help_audio">LensLink подключает очки сам, но их звук и микрофон нужно один раз сопрячь с телефоном: «Настройки», «Bluetooth», нажмите на название очков. Без этого ваш вопрос слышит микрофон телефона, а ответ звучит на телефоне.</string>
     <string name="a11y_action_live">Живой режим</string>
     <string name="a11y_settings_live">Живой режим</string>
     <string name="a11y_live_first_photo">Только первое фото</string>

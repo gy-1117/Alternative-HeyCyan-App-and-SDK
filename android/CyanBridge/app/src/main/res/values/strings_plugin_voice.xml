@@ -11,8 +11,8 @@
     <string name="plugin_voice_already_on">%1$s is already on.</string>
     <string name="plugin_voice_turn_on_first">Turn on %1$s in Plugins first.</string>
     <string name="plugin_voice_unsupported">%1$s doesn\'t work with these glasses.</string>
-    <string name="plugin_voice_needs_mic">Open CyanBridge and allow the microphone for %1$s.</string>
-    <string name="plugin_voice_finish_setup">Open %1$s in CyanBridge once to finish its setup.</string>
+    <string name="plugin_voice_needs_mic">Open LensLink and allow the microphone for %1$s.</string>
+    <string name="plugin_voice_finish_setup">Open %1$s in LensLink once to finish its setup.</string>
     <string name="plugin_voice_failed">Sorry, %1$s didn\'t start.</string>
     <string name="plugin_voice_no_task">I didn\'t catch the task. Please say it again.</string>
     <string name="plugin_voice_notes_summary">Making your meeting notes.</string>
@@ -42,7 +42,7 @@
     <string name="plugin_remind_me_tap_alarm">Tap to set the %1$s alarm</string>
     <string name="plugin_remind_me_tap_timer">Tap to start the timer</string>
     <string name="plugin_remind_me_save_to">Save timed reminders to</string>
-    <string name="plugin_remind_me_target_app">CyanBridge (spoken on the glasses)</string>
+    <string name="plugin_remind_me_target_app">LensLink (spoken on the glasses)</string>
     <string name="plugin_remind_me_target_calendar">My calendar</string>
     <string name="plugin_remind_me_no_calendar">No calendar you can add events to was found.</string>
     <string name="plugin_remind_me_exact_label">Ring reminders exactly on time</string>

@@ -16,7 +16,7 @@
     <string name="ios_shell_settings_unread">Не удалось прочитать настройки очков.</string>
     <string name="ios_shell_live_walking_aid">Gemini Live выключен, пока работает помощник при ходьбе.</string>
     <string name="ios_shell_update_title">Доступно обновление</string>
-    <string name="ios_shell_update_message">CyanBridge %1$s есть в App Store. У вас версия %2$s.</string>
+    <string name="ios_shell_update_message">LensLink %1$s есть в App Store. У вас версия %2$s.</string>
     <string name="ios_shell_update_open">Открыть App Store</string>
     <string name="ios_shell_update_later">Позже</string>
     <string name="ios_shell_faq_local_models">В настройках нажмите «Настроить локальные модели», выберите модель и загрузите её на этот iPhone.</string>

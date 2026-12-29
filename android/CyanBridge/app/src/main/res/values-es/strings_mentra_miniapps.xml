@@ -3,7 +3,7 @@
     <string name="mentra_miniapps_title">Mentra-Miniapps</string>
     <string name="mentra_miniapps_listening">Eine Miniapp hört auf Sprache</string>
     <string name="mentra_miniapps_stop_all">Miniapps beenden</string>
-    <string name="mentra_miniapps_intro">Miniapps sind kleine Apps für Smart Glasses, entwickelt mit dem offenen SDK von Mentra. CyanBridge führt sie auf der ausgewählten Brille aus: Text erscheint auf deren Display, und sie hören das Mikrofon Ihres Handys oder Ihrer Brille, wenn Sie es erlauben. Funktionen, die ein Mentra-Konto oder die Mentra-Cloud benötigen (Übersetzung, Fotos, Karten), sind nicht verfügbar.</string>
+    <string name="mentra_miniapps_intro">Miniapps sind kleine Apps für Smart Glasses, entwickelt mit dem offenen SDK von Mentra. LensLink führt sie auf der ausgewählten Brille aus: Text erscheint auf deren Display, und sie hören das Mikrofon Ihres Handys oder Ihrer Brille, wenn Sie es erlauben. Funktionen, die ein Mentra-Konto oder die Mentra-Cloud benötigen (Übersetzung, Fotos, Karten), sind nicht verfügbar.</string>
     <string name="mentra_miniapps_trust_note">Eine Miniapp ist Code ihres Herausgebers. Ihre Sandbox hat keinen Zugriff auf Ihre Dateien oder andere Apps, kann aber das, was sie hört oder was Sie eingeben, ins Internet senden. Installieren Sie nur Miniapps, denen Sie vertrauen.</string>
     <string name="mentra_miniapps_url_label">Miniapp-URL</string>
     <string name="mentra_miniapps_url_hint">https://example.com/my-miniapp/</string>
@@ -46,7 +46,7 @@
     <string name="mentra_miniapps_permission_title">%1$s fordert an</string>
     <string name="mentra_miniapps_permission_required">Erforderlich</string>
     <string name="mentra_miniapps_permission_optional">Optional</string>
-    <string name="mentra_miniapps_permission_unsupported">In CyanBridge noch nicht verfügbar; das Erteilen bewirkt nichts.</string>
+    <string name="mentra_miniapps_permission_unsupported">In LensLink noch nicht verfügbar; das Erteilen bewirkt nichts.</string>
     <string name="mentra_miniapps_allow">Auswahl erlauben</string>
     <string name="mentra_miniapps_cancel">Abbrechen</string>
     <string name="mentra_miniapps_back">Zurück</string>

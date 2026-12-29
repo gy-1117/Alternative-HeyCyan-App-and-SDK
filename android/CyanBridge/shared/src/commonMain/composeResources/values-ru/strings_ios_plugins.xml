@@ -15,18 +15,18 @@
     <string name="walk_said_photos_instead">Видео не работает. Я использую фото, поэтому предупреждения будут позже.</string>
     <string name="walk_said_not_connected">Walking Aid выключен: очки не подключены.</string>
     <string name="walk_said_downloading">Walking Aid ещё не готов. Идёт загрузка. Попробуйте через несколько минут.</string>
-    <string name="walk_said_not_ready">Walking Aid не готов. Откройте CyanBridge, чтобы закончить настройку.</string>
+    <string name="walk_said_not_ready">Walking Aid не готов. Откройте LensLink, чтобы закончить настройку.</string>
     <string name="walk_said_failed">Walking Aid остановился из-за ошибки. Запустите его снова.</string>
     <string name="walk_said_no_camera">Walking Aid не может запуститься: у этих очков нет камеры.</string>
     <string name="walk_said_meeting">Walking Aid не может запуститься во время записи встречи.</string>
     <string name="ios_plugin_coming_soon">Скоро на iPhone.</string>
     <string name="ios_meeting_paused">Пауза: микрофон занят другим приложением или звонком</string>
     <string name="ios_meeting_paused_title">Запись встречи приостановлена</string>
-    <string name="ios_meeting_paused_body">Откройте CyanBridge, чтобы продолжить запись.</string>
+    <string name="ios_meeting_paused_body">Откройте LensLink, чтобы продолжить запись.</string>
     <string name="walk_starting">Включаю камеру. Скажу, когда начну видеть.</string>
     <string name="walk_started">Теперь я вижу. Walking Aid работает.</string>
-    <string name="walk_paused_locked">Walking Aid приостановлен: CyanBridge не на экране. Сейчас я не могу вас предупреждать. Разблокируйте iPhone и откройте CyanBridge, чтобы продолжить.</string>
-    <string name="walk_open_app">Разблокируйте iPhone и откройте CyanBridge, чтобы запустить Walking Aid.</string>
+    <string name="walk_paused_locked">Walking Aid приостановлен: LensLink не на экране. Сейчас я не могу вас предупреждать. Разблокируйте iPhone и откройте LensLink, чтобы продолжить.</string>
+    <string name="walk_open_app">Разблокируйте iPhone и откройте LensLink, чтобы запустить Walking Aid.</string>
     <string name="walk_downloaded">Walking Aid готов. Теперь его можно запустить.</string>
     <string name="walk_download_failed">Не удалось скачать Walking Aid. Проверьте интернет и попробуйте ещё раз.</string>
     <string name="walk_model_title">Распознавание объектов</string>
@@ -41,7 +41,7 @@
     <string name="walk_camera_photos">Фото</string>
     <string name="walk_camera_video_help">Живое видео предупреждает раньше. iPhone подключается к Wi-Fi очков, и iOS может попросить подтверждение.</string>
     <string name="walk_camera_photos_help">Одно фото раз в несколько секунд. Предупреждения приходят позже, быстрое можно пропустить.</string>
-    <string name="walk_iphone_limits">Walking Aid работает, только когда CyanBridge на экране, а iPhone разблокирован. Он сообщает, когда перестаёт видеть. Он не проверяет ступени и бордюры по глубине. Он никогда не заменяет трость или собаку-поводыря.</string>
+    <string name="walk_iphone_limits">Walking Aid работает, только когда LensLink на экране, а iPhone разблокирован. Он сообщает, когда перестаёт видеть. Он не проверяет ступени и бордюры по глубине. Он никогда не заменяет трость или собаку-поводыря.</string>
     <string name="walk_sign_reader">Читать таблички автобусов</string>
     <plurals name="walk_object_person"><item quantity="one">человек</item><item quantity="few">человека</item><item quantity="many">человек</item><item quantity="other">человека</item></plurals>
     <plurals name="walk_object_bicycle"><item quantity="one">велосипед</item><item quantity="few">велосипеда</item><item quantity="many">велосипедов</item><item quantity="other">велосипеда</item></plurals>

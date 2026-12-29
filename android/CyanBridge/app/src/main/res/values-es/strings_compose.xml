@@ -25,7 +25,7 @@ Ultima version: %2$s</string>
     <string name="compose_local_agent_provider_description">El proveedor de IA y la configuracion de modelos locales se administran en Ajustes.</string>
     <string name="compose_open_settings">Abrir Ajustes</string>
     <string name="compose_local_agent_screenshot_planning">Planificacion con capturas</string>
-    <string name="compose_local_agent_screenshot_description">Las capturas están desactivadas de forma predeterminada. Para que el planificador vea la pantalla, pon la variable de Tasker CB_LocalAgentScreenshot en 1 en el perfil CyanBridge Local Agent. Tasker enviará entonces una captura con cada observación, y CyanBridge la eliminará después del paso de planificación. Con un planificador en la nube o Pro, la captura se envía a ese proveedor.</string>
+    <string name="compose_local_agent_screenshot_description">Las capturas están desactivadas de forma predeterminada. Para que el planificador vea la pantalla, pon la variable de Tasker CB_LocalAgentScreenshot en 1 en el perfil LensLink Local Agent. Tasker enviará entonces una captura con cada observación, y LensLink la eliminará después del paso de planificación. Con un planificador en la nube o Pro, la captura se envía a ese proveedor.</string>
     <string name="compose_local_agent_screenshot_status">Estado de captura: %1$s</string>
     <string name="compose_local_agent_runtime_safety">Runtime y seguridad</string>
     <string name="compose_local_agent_runtime_description">El agente puede inspeccionar la interfaz accesible, tocar, escribir, enviar formularios, desplazarse y abrir aplicaciones. Las llamadas, SMS y correos abren el marcador o redactor nativo y son de alto riesgo segun la politica de aprobacion predeterminada. El control del telefono y la planificacion con capturas se detienen cuando el telefono esta bloqueado o inactivo.</string>
@@ -48,7 +48,7 @@ Ultima version: %2$s</string>
     <string name="compose_grant_access">Conceder acceso</string>
     <string name="compose_shizuku_status">Estado de Shizuku: %1$s</string>
     <string name="compose_local_agent_notification">Leer notificaciones en voz alta</string>
-    <string name="compose_local_agent_notification_description">Con acceso a notificaciones, CyanBridge puede leer en voz alta el texto entrante de WhatsApp mientras el telefono esta desbloqueado. Nunca lee la base de datos de WhatsApp ni anuncia notificaciones con el telefono bloqueado.</string>
+    <string name="compose_local_agent_notification_description">Con acceso a notificaciones, LensLink puede leer en voz alta el texto entrante de WhatsApp mientras el telefono esta desbloqueado. Nunca lee la base de datos de WhatsApp ni anuncia notificaciones con el telefono bloqueado.</string>
     <string name="compose_notification_access">Acceso a notificaciones</string>
     <string name="compose_read_whatsapp_aloud">Leer notificaciones de WhatsApp en voz alta</string>
     <string name="compose_action_status">Estado</string>

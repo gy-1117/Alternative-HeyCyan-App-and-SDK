@@ -12,7 +12,7 @@
     <string name="ios_heycyan_failed_title">No se pudo activar</string>
     <string name="ios_heycyan_failed_message">Las gafas no aceptaron la activación. Comprueba que el iPhone ajuste la fecha y la hora automáticamente, vuelve a conectar las gafas e inténtalo de nuevo.</string>
     <string name="ios_heycyan_unavailable_title">Las gafas necesitan activación en línea</string>
-    <string name="ios_heycyan_unavailable_message">Estas gafas bloquean las fotos, el vídeo y la sincronización hasta que se activan en línea. La activación no está disponible en esta versión de CyanBridge. El audio Bluetooth sigue funcionando.</string>
+    <string name="ios_heycyan_unavailable_message">Estas gafas bloquean las fotos, el vídeo y la sincronización hasta que se activan en línea. La activación no está disponible en esta versión de LensLink. El audio Bluetooth sigue funcionando.</string>
     <string name="ios_heycyan_no_address_message">Estas gafas necesitan activación en línea, pero no indicaron la dirección Bluetooth necesaria. Reinicia las gafas, vuelve a conectarlas e inténtalo de nuevo.</string>
     <string name="ios_heycyan_connection_title">Activación sin terminar</string>
     <string name="ios_heycyan_connection_message">Comprueba tu conexión a internet, mantén las gafas cerca, vuelve a conectarlas e inténtalo de nuevo.</string>
@@ -33,14 +33,14 @@
     <string name="ios_heycyan_during_sync">La sincronización está en curso. Vuelve a preguntar cuando termine.</string>
     <string name="ios_heycyan_service_title">Parecen unas gafas %1$s</string>
     <string name="ios_heycyan_service_unknown_title">Estas no son gafas HeyCyan</string>
-    <string name="ios_heycyan_service_reason">Están configuradas como HeyCyan, pero no tienen el servicio Bluetooth de esas gafas, así que ignoran los comandos de CyanBridge.</string>
+    <string name="ios_heycyan_service_reason">Están configuradas como HeyCyan, pero no tienen el servicio Bluetooth de esas gafas, así que ignoran los comandos de LensLink.</string>
     <string name="ios_heycyan_service_switch_message">Cambia a %1$s para sincronizarlas.</string>
     <string name="ios_heycyan_service_switch">Cambiar a %1$s</string>
-    <string name="ios_heycyan_service_unknown_message">CyanBridge todavía no reconoce este modelo, así que la sincronización no funcionará.</string>
+    <string name="ios_heycyan_service_unknown_message">LensLink todavía no reconoce este modelo, así que la sincronización no funcionará.</string>
     <string name="ios_heycyan_not_now">Ahora no</string>
     <string name="ios_heycyan_ok">Aceptar</string>
     <string name="ios_heycyan_live_connect">Conecta primero tus gafas HeyCyan.</string>
-    <string name="ios_heycyan_live_foreground">Mantén CyanBridge abierto en pantalla para iniciar el vídeo.</string>
+    <string name="ios_heycyan_live_foreground">Mantén LensLink abierto en pantalla para iniciar el vídeo.</string>
     <string name="ios_heycyan_live_no_hotspot">Las gafas no activaron el wifi del vídeo. Reinícialas e inténtalo de nuevo.</string>
     <string name="ios_heycyan_live_join_failed">El iPhone no pudo unirse al wifi %1$s de las gafas. Acepta la pregunta del iPhone e inténtalo de nuevo.</string>
     <string name="ios_heycyan_live_lost">Se perdió la conexión con las gafas.</string>
@@ -51,5 +51,5 @@
     <string name="ios_heycyan_moyoung_low_battery">La batería de las gafas está demasiado baja para sincronizar (30 % o menos). Cárgalas y sincroniza de nuevo.</string>
     <string name="ios_heycyan_moyoung_busy">Las gafas siguen ocupadas. Después de una sincronización necesitan hasta un minuto. Espera un momento e inténtalo de nuevo.</string>
     <string name="ios_heycyan_moyoung_phone_full">El teléfono está casi lleno y la sincronización se detuvo. Los demás archivos siguen en las gafas. Libera espacio y sincroniza de nuevo.</string>
-    <string name="ios_heycyan_moyoung_not_stored">Descargado, pero no guardado: %1$s. CyanBridge conserva una copia y lo intentará de nuevo en la próxima sincronización.</string>
+    <string name="ios_heycyan_moyoung_not_stored">Descargado, pero no guardado: %1$s. LensLink conserva una copia y lo intentará de nuevo en la próxima sincronización.</string>
 </resources>

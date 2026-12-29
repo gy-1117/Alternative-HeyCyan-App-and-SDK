@@ -15,18 +15,18 @@
     <string name="walk_said_photos_instead">Das Video funktioniert nicht. Ich nutze stattdessen Fotos, Warnungen kommen also später.</string>
     <string name="walk_said_not_connected">Walking Aid ist aus: Deine Brille ist nicht verbunden.</string>
     <string name="walk_said_downloading">Walking Aid ist noch nicht bereit. Es wird heruntergeladen. Versuche es in ein paar Minuten noch einmal.</string>
-    <string name="walk_said_not_ready">Walking Aid ist nicht bereit. Öffne CyanBridge, um die Einrichtung abzuschließen.</string>
+    <string name="walk_said_not_ready">Walking Aid ist nicht bereit. Öffne LensLink, um die Einrichtung abzuschließen.</string>
     <string name="walk_said_failed">Walking Aid wurde wegen eines Problems beendet. Starte es noch einmal.</string>
     <string name="walk_said_no_camera">Walking Aid kann nicht starten: Diese Brille hat keine Kamera.</string>
     <string name="walk_said_meeting">Walking Aid kann nicht starten, während eine Besprechung aufgenommen wird.</string>
     <string name="ios_plugin_coming_soon">Bald auf dem iPhone verfügbar.</string>
     <string name="ios_meeting_paused">Pausiert: Eine andere App oder ein Anruf nutzt das Mikrofon</string>
     <string name="ios_meeting_paused_title">Aufnahme des Meetings pausiert</string>
-    <string name="ios_meeting_paused_body">Öffne CyanBridge, um weiter aufzunehmen.</string>
+    <string name="ios_meeting_paused_body">Öffne LensLink, um weiter aufzunehmen.</string>
     <string name="walk_starting">Die Kamera startet. Ich sage dir, wenn ich sehen kann.</string>
     <string name="walk_started">Ich kann jetzt sehen. Walking Aid läuft.</string>
-    <string name="walk_paused_locked">Walking Aid ist pausiert, weil CyanBridge nicht auf dem Bildschirm ist. Ich kann dich jetzt nicht warnen. Entsperre das iPhone und öffne CyanBridge, um fortzufahren.</string>
-    <string name="walk_open_app">Entsperre das iPhone und öffne CyanBridge, um Walking Aid zu starten.</string>
+    <string name="walk_paused_locked">Walking Aid ist pausiert, weil LensLink nicht auf dem Bildschirm ist. Ich kann dich jetzt nicht warnen. Entsperre das iPhone und öffne LensLink, um fortzufahren.</string>
+    <string name="walk_open_app">Entsperre das iPhone und öffne LensLink, um Walking Aid zu starten.</string>
     <string name="walk_downloaded">Walking Aid ist bereit. Du kannst es jetzt starten.</string>
     <string name="walk_download_failed">Walking Aid konnte nicht heruntergeladen werden. Prüfe deine Internetverbindung und versuche es erneut.</string>
     <string name="walk_model_title">Objekterkennung</string>
@@ -41,7 +41,7 @@
     <string name="walk_camera_photos">Fotos</string>
     <string name="walk_camera_video_help">Live-Video warnt dich früher. Das iPhone verbindet sich mit dem WLAN der Brille, und iOS fragt eventuell nach.</string>
     <string name="walk_camera_photos_help">Alle paar Sekunden ein Foto. Warnungen kommen später, und Schnelles kann übersehen werden.</string>
-    <string name="walk_iphone_limits">Walking Aid funktioniert nur, wenn CyanBridge auf dem Bildschirm und das iPhone entsperrt ist. Es sagt dir, wenn es nichts mehr sieht. Es prüft Stufen und Bordsteine nicht über die Tiefe. Es ersetzt nie deinen Langstock oder Blindenhund.</string>
+    <string name="walk_iphone_limits">Walking Aid funktioniert nur, wenn LensLink auf dem Bildschirm und das iPhone entsperrt ist. Es sagt dir, wenn es nichts mehr sieht. Es prüft Stufen und Bordsteine nicht über die Tiefe. Es ersetzt nie deinen Langstock oder Blindenhund.</string>
     <string name="walk_sign_reader">Busschilder vorlesen</string>
     <plurals name="walk_object_person"><item quantity="one">Person</item><item quantity="other">Personen</item></plurals>
     <plurals name="walk_object_bicycle"><item quantity="one">Fahrrad</item><item quantity="other">Fahrräder</item></plurals>

@@ -14,7 +14,7 @@
     <string name="i18n_ios_live_video_error_start">眼镜未能及时启动摄像头。请检查眼镜电量后重试。</string>
     <string name="i18n_ios_live_video_error_interrupted">视频已停止，因为眼镜断开了连接或被用于其他任务。</string>
     <string name="i18n_ios_live_video_error_no_video">没有收到眼镜的视频。请靠近眼镜后重试。</string>
-    <string name="i18n_ios_live_video_local_network">请在 iPhone 的“设置”“隐私与安全性”“本地网络”中允许 CyanBridge。</string>
+    <string name="i18n_ios_live_video_local_network">请在 iPhone 的“设置”“隐私与安全性”“本地网络”中允许 LensLink。</string>
     <string name="i18n_ios_live_video_no_mobile_data">这部 iPhone 现在没有蜂窝数据，视频停止前在线功能无法使用。</string>
     <string name="i18n_ios_live_video_used_by_live">Gemini Live 正在使用此视频。</string>
     <string name="i18n_ios_live_video_picture">来自眼镜的实时视频</string>

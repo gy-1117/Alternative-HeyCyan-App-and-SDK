@@ -19,7 +19,7 @@
     <string name="glasses_update_done_detail">I tuoi occhiali hanno la nuova versione.</string>
     <string name="glasses_update_unconfirmed_detail">I tuoi occhiali hanno ricevuto l'aggiornamento, ma non hanno ancora comunicato la nuova versione. Tienili accesi e ricollegali per verificare.</string>
     <string name="glasses_update_battery_low">Carica prima gli occhiali almeno al %1$s (ora %2$s).</string>
-    <string name="glasses_update_battery_unknown">CyanBridge non è riuscito a leggere la batteria degli occhiali. L'aggiornamento richiede almeno il %1$s.</string>
+    <string name="glasses_update_battery_unknown">LensLink non è riuscito a leggere la batteria degli occhiali. L'aggiornamento richiede almeno il %1$s.</string>
     <string name="glasses_update_failed_download">Impossibile scaricare l'aggiornamento. Controlla la connessione a internet, poi ricollega gli occhiali per riprovare.</string>
     <string name="glasses_update_failed_wifi_off">Il Wi-Fi è disattivato. Attivalo, poi ricollega gli occhiali per riprovare.</string>
     <string name="glasses_update_failed_wifi">Il telefono non è riuscito a raggiungere gli occhiali tramite Wi-Fi. Tienili vicini, poi ricollegali per riprovare.</string>

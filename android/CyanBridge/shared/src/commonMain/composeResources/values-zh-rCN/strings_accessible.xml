@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="a11y_purpose_title">你将如何使用 CyanBridge？</string>
+    <string name="a11y_purpose_title">你将如何使用 LensLink？</string>
     <string name="a11y_purpose_vision">我是盲人或视力低下</string>
     <string name="a11y_purpose_standard">我视力正常</string>
-    <string name="a11y_home_title">CyanBridge</string>
+    <string name="a11y_home_title">LensLink</string>
     <string name="a11y_status_connected">%1$s 眼镜已连接。</string>
     <string name="a11y_status_battery">电量 %1$d%%。</string>
     <string name="a11y_status_connecting">正在连接…</string>
@@ -46,7 +46,7 @@
     <string name="a11y_help_answers_title">回答</string>
     <string name="a11y_help_answers">上一条回答显示在主屏幕上。“朗读一遍”会通过眼镜再次播放。“所有回答”保留最近 30 条。</string>
     <string name="a11y_help_ai_title">人工智能</string>
-    <string name="a11y_help_ai">CyanBridge 云端通过互联网回答，需要 Pro 账号。“在此手机上”无需联网，数据不会离开手机，但需要先下载模型。</string>
+    <string name="a11y_help_ai">LensLink 云端通过互联网回答，需要 Pro 账号。“在此手机上”无需联网，数据不会离开手机，但需要先下载模型。</string>
     <string name="a11y_help_models_title">模型和内存</string>
     <string name="a11y_help_models">每个模型都会标明所需的内存（RAM）。请选择适合你手机的模型；推荐的模型有标记。</string>
     <string name="a11y_help_processor_title">处理器：GPU、CPU 或 NPU</string>
@@ -54,9 +54,9 @@
     <string name="a11y_help_pro_title">Pro 订阅</string>
     <string name="a11y_help_pro">在“AI 和订阅”中，点按“订阅 Pro”查看套餐并登录。</string>
     <string name="a11y_help_phone_title">手机放在口袋里</string>
-    <string name="a11y_help_phone">开机后请先打开一次 CyanBridge。之后你就可以锁屏并把手机放进口袋。</string>
+    <string name="a11y_help_phone">开机后请先打开一次 LensLink。之后你就可以锁屏并把手机放进口袋。</string>
     <string name="a11y_help_privacy_title">隐私</string>
-    <string name="a11y_help_privacy">你对“你将如何使用 CyanBridge？”的回答只保存在此手机上。可在“设置”的“无障碍模式”中更改。</string>
+    <string name="a11y_help_privacy">你对“你将如何使用 LensLink？”的回答只保存在此手机上。可在“设置”的“无障碍模式”中更改。</string>
     <string name="a11y_search_title">连接我的眼镜</string>
     <string name="a11y_search_running">正在搜索…</string>
     <string name="a11y_search_none">未找到眼镜。</string>
@@ -69,7 +69,7 @@
     <string name="a11y_type_title">这是什么设备？</string>
     <string name="a11y_type_audio">耳机或音频眼镜</string>
     <string name="a11y_settings_ai">人工智能</string>
-    <string name="a11y_provider_cloud">CyanBridge 云端</string>
+    <string name="a11y_provider_cloud">LensLink 云端</string>
     <string name="a11y_provider_local">在此手机上</string>
     <string name="a11y_provider_tasker">Tasker</string>
     <string name="a11y_settings_local_models">此手机上的模型</string>
@@ -151,7 +151,7 @@
     <string name="a11y_notice_no_photo">眼镜没有发送照片。</string>
     <string name="a11y_notice_answer_failed">AI 没有回答。请重试。</string>
     <string name="a11y_help_audio_title">眼镜音频</string>
-    <string name="a11y_help_audio">CyanBridge 会自动连接眼镜，但眼镜的声音和麦克风需要先在手机上配对一次：设置、蓝牙，点按眼镜名称。否则会由手机麦克风听取你的问题，回答也会在手机上播放。</string>
+    <string name="a11y_help_audio">LensLink 会自动连接眼镜，但眼镜的声音和麦克风需要先在手机上配对一次：设置、蓝牙，点按眼镜名称。否则会由手机麦克风听取你的问题，回答也会在手机上播放。</string>
     <string name="a11y_action_live">实时模式</string>
     <string name="a11y_settings_live">实时模式</string>
     <string name="a11y_live_first_photo">仅第一张照片</string>

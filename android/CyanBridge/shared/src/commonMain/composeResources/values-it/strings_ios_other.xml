@@ -17,5 +17,5 @@
     <string name="ios_other_display_description">Le risposte dell'assistente appaiono sugli occhiali.</string>
     <string name="ios_other_display_show_test">Mostra testo di prova</string>
     <string name="ios_other_display_clear">Cancella display</string>
-    <string name="ios_other_display_test_text">CyanBridge è connesso a %1$s. Le risposte dell'assistente appaiono qui.</string>
+    <string name="ios_other_display_test_text">LensLink è connesso a %1$s. Le risposte dell'assistente appaiono qui.</string>
 </resources>

@@ -9,5 +9,5 @@
     <string name="ios_status_model_ready_title">Modelo pronto</string>
     <string name="ios_status_model_ready_text">%1$s foi baixado e está pronto para usar.</string>
     <string name="ios_status_model_failed_title">Falha ao baixar o modelo</string>
-    <string name="ios_status_model_failed_text">O download de %1$s não terminou. Abra o CyanBridge para tentar de novo.</string>
+    <string name="ios_status_model_failed_text">O download de %1$s não terminou. Abra o LensLink para tentar de novo.</string>
 </resources>

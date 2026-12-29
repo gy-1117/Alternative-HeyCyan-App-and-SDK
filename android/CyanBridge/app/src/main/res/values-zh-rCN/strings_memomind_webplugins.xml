@@ -3,10 +3,10 @@
     <string name="memomind_webplugins_entry">Web 插件</string>
     <string name="memomind_webplugins_title">MemoMind Web 插件</string>
     <string name="memomind_webplugins_install">安装 .mmpkg</string>
-    <string name="memomind_webplugins_trust_note">Web 插件是由开发者编写的网页。CyanBridge 无法验证软件包的制作者（MemoMind 未发布签名密钥）。请仅安装你信任的插件：每个插件都在沙盒中运行，只获得你允许的权限。</string>
+    <string name="memomind_webplugins_trust_note">Web 插件是由开发者编写的网页。LensLink 无法验证软件包的制作者（MemoMind 未发布签名密钥）。请仅安装你信任的插件：每个插件都在沙盒中运行，只获得你允许的权限。</string>
     <string name="memomind_webplugins_empty">尚未安装 Web 插件。请使用 MemoMind PhoneSDK 开发一个，并安装其 .mmpkg 文件。</string>
     <string name="memomind_webplugins_not_connected">MemoMind 未连接。插件仍可打开，但显示屏、眼镜消息和麦克风需要连接眼镜。</string>
-    <string name="memomind_webplugins_bridge_missing">眼镜上没有运行 Web Bridge 插件。只有官方 MemoMind 应用能启动眼镜插件：请在其中启动 Web Bridge（或该插件自带的眼镜插件），强行停止官方应用，然后重新连接 CyanBridge。在此之前，插件文字会显示在原生提词器上，图片、画面和眼镜按键不可用。</string>
+    <string name="memomind_webplugins_bridge_missing">眼镜上没有运行 Web Bridge 插件。只有官方 MemoMind 应用能启动眼镜插件：请在其中启动 Web Bridge（或该插件自带的眼镜插件），强行停止官方应用，然后重新连接 LensLink。在此之前，插件文字会显示在原生提词器上，图片、画面和眼镜按键不可用。</string>
     <string name="memomind_webplugins_bridge_running">眼镜上正在运行 Web Bridge。</string>
     <string name="memomind_webplugins_version">版本 %1$s · %2$s</string>
     <string name="memomind_webplugins_needs_glasses_plugin">需要眼镜插件 %1$s，只有官方 MemoMind 应用能安装并启动它。</string>
@@ -37,7 +37,7 @@
     <string name="memomind_webplugins_close">关闭插件</string>
     <string name="memomind_webplugins_crashed">插件页面意外停止。</string>
     <string name="memomind_webplugins_perm_storage">保存自己的少量数据</string>
-    <string name="memomind_webplugins_perm_files">打开你选择的文件（CyanBridge 中不可用）</string>
+    <string name="memomind_webplugins_perm_files">打开你选择的文件（LensLink 中不可用）</string>
     <string name="memomind_webplugins_perm_display">在眼镜显示屏上绘制内容</string>
     <string name="memomind_webplugins_perm_device_info">读取眼镜型号、固件和电量</string>
     <string name="memomind_webplugins_perm_device_events">接收眼镜按键和头部手势</string>
@@ -45,5 +45,5 @@
     <string name="memomind_webplugins_perm_audio_capture">使用眼镜麦克风录音</string>
     <string name="memomind_webplugins_perm_audio_playback">在手机上播放声音</string>
     <string name="memomind_webplugins_perm_network">使用互联网</string>
-    <string name="memomind_webplugins_perm_location">使用你的位置（CyanBridge 中不可用）</string>
+    <string name="memomind_webplugins_perm_location">使用你的位置（LensLink 中不可用）</string>
 </resources>
