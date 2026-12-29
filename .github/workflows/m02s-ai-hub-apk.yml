@@ -17,8 +17,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-debug-apk:
-    name: Build installable Galaxy APK
+  build-signed-apk:
+    name: Build signed LensLink APK
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -54,7 +54,31 @@ jobs:
       - name: Configure Gradle caching
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build ARM64 debug APK
+      - name: Write release signing material from GitHub Secrets
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::Missing repository secret: $name"
+              exit 1
+            fi
+          done
+          umask 077
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > android/CyanBridge/app/lenslink-release.jks
+          {
+            echo "storeFile=lenslink-release.jks"
+            echo "storePassword=$ANDROID_KEYSTORE_PASSWORD"
+            echo "keyAlias=$ANDROID_KEY_ALIAS"
+            echo "keyPassword=$ANDROID_KEY_PASSWORD"
+          } > android/CyanBridge/keystore.properties
+          chmod 600 android/CyanBridge/app/lenslink-release.jks android/CyanBridge/keystore.properties
+
+      - name: Build signed ARM64 release APK
         working-directory: android/CyanBridge
         env:
           # Keep the hosted runner within its memory budget; the Galaxy target is ARM64.
@@ -64,12 +88,48 @@ jobs:
             -Porg.gradle.jvmargs="-Xmx4g -XX:+UseParallelGC -Dfile.encoding=UTF-8" \
             -Pkotlin.daemon.jvmargs="-Xmx2g -XX:+UseParallelGC" \
             -PtestAbi=arm64-v8a \
-            :app:assembleDebug
+            -PreleaseWithoutNpu=true \
+            :app:assembleRelease
 
-      - name: Upload APK
+      - name: Verify package name, label and release signature
+        working-directory: android/CyanBridge
+        run: |
+          set -euo pipefail
+          APK="$(ls app/build/outputs/apk/release/*.apk | head -n 1)"
+          echo "APK: $APK"
+          TOOLS="${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools/36.0.0"
+          BADGING="$("$TOOLS/aapt2" dump badging "$APK")"
+          echo "$BADGING" | grep -E "^package:|^application-label:"
+          PKG="$(echo "$BADGING" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")"
+          LABEL="$(echo "$BADGING" | sed -n "s/^application-label:'\([^']*\)'.*/\1/p")"
+          if [ "$PKG" != "io.github.gy1117.lenslink" ]; then
+            echo "::error::Unexpected package name: $PKG"
+            exit 1
+          fi
+          if [ "$LABEL" != "LensLink" ]; then
+            echo "::error::Unexpected application label: $LABEL"
+            exit 1
+          fi
+          CERTS="$("$TOOLS/apksigner" verify --print-certs "$APK")"
+          echo "$CERTS" | grep -E "Signer #1 certificate (DN|SHA-256 digest)"
+          if echo "$CERTS" | grep -q "CN=Android Debug"; then
+            echo "::error::APK is signed with the Android debug certificate"
+            exit 1
+          fi
+          if ! echo "$CERTS" | grep -q "CN=LensLink"; then
+            echo "::error::APK is not signed with the LensLink release certificate"
+            exit 1
+          fi
+          echo "Verified: package=$PKG label=$LABEL certificate=CN=LensLink"
+
+      - name: Upload signed APK
         uses: actions/upload-artifact@v4
         with:
-          name: m02s-ai-hub-debug-arm64
-          path: android/CyanBridge/app/build/outputs/apk/debug/*.apk
+          name: lenslink-signed-arm64
+          path: android/CyanBridge/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 7
+
+      - name: Remove decoded signing material
+        if: always()
+        run: rm -f android/CyanBridge/app/lenslink-release.jks android/CyanBridge/keystore.properties
