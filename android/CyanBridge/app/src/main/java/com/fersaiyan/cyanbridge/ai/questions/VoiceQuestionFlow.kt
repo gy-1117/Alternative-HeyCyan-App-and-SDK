@@ -9,6 +9,10 @@ import androidx.core.content.ContextCompat
 import com.fersaiyan.cyanbridge.agent.LocalAgentPrefs as AutomationPrefs
 import com.fersaiyan.cyanbridge.agent.ProSubscriptionAiPrefs
 import com.fersaiyan.cyanbridge.ai.image.GlassesQuestionTestHooks
+import com.fersaiyan.cyanbridge.ai.hub.AiHubPreferences
+import com.fersaiyan.cyanbridge.ai.hub.AiHubSecrets
+import com.fersaiyan.cyanbridge.ai.hub.AiHubSpokenQuestionBrain
+import com.fersaiyan.cyanbridge.shared.assistant.SpokenQuestionBrain
 import com.fersaiyan.cyanbridge.ai.router.AssistantIntent
 import com.fersaiyan.cyanbridge.ai.router.AssistantRequest
 import com.fersaiyan.cyanbridge.ai.router.AssistantRequestSource
@@ -417,11 +421,19 @@ internal class VoiceQuestionFlow(
             requestPhoto = ::requestDecisionPhoto,
             startLocalAgent = ::startLocalAgentFromVoice,
         )
+        val aiHubEnabled = AiHubPreferences.useForGlassesQuestions(context)
+        val brain: SpokenQuestionBrain = if (aiHubEnabled) {
+            val selected = AiHubPreferences.selectedProvider(context)
+            AiHubSpokenQuestionBrain(context, selected, AiHubSecrets(context).get(selected))
+        } else {
+            ports
+        }
+        Log.i("AIHijack", "Spoken question brain=${brain.name} transcript=${brain.requiresTranscript}")
         val flow = SpokenQuestionFlow(
             generationScope = env.scope,
             generationContext = Dispatchers.IO,
             microphone = microphone,
-            brain = ports,
+            brain = brain,
             actions = ports,
             speech = ports,
             events = GlassesQuestionTestHooks::emit,
